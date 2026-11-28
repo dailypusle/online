@@ -4,12 +4,12 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>2 earthquakes, aftershocks shake Los Angeles area</title>
+<title>2 earthquakes, aftershocks shake Los Angeles</title>
 <link>https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975</link>
 <guid isPermaLink="false">63b4d61d5f267e6724f2d4f9d165d62fb759ca4e6ad8b9c407d0273c8d55d7a3</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Sat, 28 Nov 2026 20:28:48 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 21:47:52 +0000</pubDate>
 <description>Magnitude 5 and 4.6 earthquakes were reported near Manhattan Beach, California, on Saturday.</description>
 <enclosure url="https://s.abcnews.com/images/US/airport-gty-jt-261128_1795895661805_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/airport-gty-jt-261128_1795895661805_hpMain_16x9_1600.jpg" medium="image"/>
@@ -24,17 +24,6 @@
 <description>France and seven other countries including the UK and Canada on Saturday urged the Palestinian Authority to hold its delayed parliamentary and presidential votes by the end of March 2027. They criticised Mahmoud Abbas's move to push both back to September and made their continued support for the PA conditional on democratic reform.</description>
 <enclosure url="https://s.france24.com/media/display/7e496a74-eb66-11f1-b168-77d069279b82/w:1024/p:16x9/AFP-20050109-PAR2005010927432-v1-HighRes-ItalyPalestineElections.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/7e496a74-eb66-11f1-b168-77d069279b82/w:1024/p:16x9/AFP-20050109-PAR2005010927432-v1-HighRes-ItalyPalestineElections.jpg" medium="image"/>
-</item>
-<item>
-<title>Feds say lead levels in drinking water have not increased after Army detonation</title>
-<link>https://abcnews.com/US/feds-find-levels-lead-drinking-water-after-iowa/story?id=138500795</link>
-<guid isPermaLink="false">444042d755f13a28051096c543ed0d66b989b45101f96cca9e87df153ad9d8a8</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sat, 28 Nov 2026 20:00:38 +0000</pubDate>
-<description>The U.S. Environmental Protection Agency released its preliminary report Saturday on the water conditions following the controlled blast at an Iowa munitions plant.</description>
-<enclosure url="https://s.abcnews.com/images/US/epa-water-testing-ht-jt-261128_1795887821861_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/epa-water-testing-ht-jt-261128_1795887821861_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>‘Pacman’ of the French Presidential Race</title>
@@ -125,6 +114,17 @@
 <media:content url="https://s.france24.com/media/display/3782d5d2-eb37-11f1-abb4-f9cf020caef6/w:1024/p:16x9/EN-20261128-150124-150310-CS.jpg" medium="image"/>
 </item>
 <item>
+<title>Millions clean up after massive Thanksgiving storms on East Coast</title>
+<link>https://abcnews.com/US/millions-clean-after-massive-thanksgiving-storms-flood-streets/story?id=138484179</link>
+<guid isPermaLink="false">0325d3fec72fb606519beac3973b1f1af8eae47dde29aabd0d99ddcc427b49bb</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 28 Nov 2026 14:29:14 +0000</pubDate>
+<description>The East Coast is recovering from the massive Thanksgiving Day storms that flooded streets, toppled trees and left tens of thousands of homes without power.</description>
+<enclosure url="https://s.abcnews.com/images/US/nj-flooding-01-rt-jt-261127_1795803356714_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/nj-flooding-01-rt-jt-261127_1795803356714_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
 <title>COP31 climate talks fail to reach an agreement on fossil fuel language</title>
 <link>https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart</link>
 <guid isPermaLink="false">9a4b5b0019792d05a1faa78ed44b043d570d3b4874a89be46c5f405ab1925c50</guid>
@@ -143,8 +143,8 @@
 <category>world</category>
 <pubDate>Sat, 28 Nov 2026 14:09:00 +0000</pubDate>
 <description>A man arrested on suspicion of murdering a 16-year-old girl in east London was on bail at the time of the alleged attack, Sky News understands.</description>
-<enclosure url="https://e3.365dm.com/26/08/1920x1080/skynews-stansted-airport_7314577.jpg?20260805134748" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/08/1920x1080/skynews-stansted-airport_7314577.jpg?20260805134748" medium="image"/>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-newham-east-london_7418770.jpg?20261128160355" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-newham-east-london_7418770.jpg?20261128160355" medium="image"/>
 </item>
 <item>
 <title>France holds nationwide protests against violence towards women</title>

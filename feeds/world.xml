@@ -147,7 +147,7 @@
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4007x2671+0+0/resize/4007x2671!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fc7%2Fc29cb7ef4ed28f536dbb8f2a223f%2Fap26324395910618.jpg" medium="image"/>
 </item>
 <item>
-<title>Man arrested on suspicion of murdering 16-year-old girl was on police bail, Sky News understands</title>
+<title>Man held on suspicion of murdering 16-year-old girl was on police bail, Sky News understands</title>
 <link>https://news.sky.com/story/man-arrested-on-suspicion-of-murdering-16-year-old-girl-in-east-london-13617507</link>
 <guid isPermaLink="false">2b2ed35382fd94d680bf121db5b61968f27c013528fba3526ff44957e9109e7e</guid>
 <source>Sky News Home</source>
@@ -233,6 +233,17 @@
 <description>Local officials said the blast appeared to have originated in a neighboring depot for mining explosives. (Image credit: Shafiullah Kakar)</description>
 <enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2Fc6%2F4beced57455cb8ff17967d24abb2%2Fap26332491052304.jpg" type="image/jpeg"/>
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2Fc6%2F4beced57455cb8ff17967d24abb2%2Fap26332491052304.jpg" medium="image"/>
+</item>
+<item>
+<title>Police arrest 33 people in child sexual exploitation investigation</title>
+<link>https://news.sky.com/story/33-people-arrested-in-child-sexual-exploitation-investigation-in-southampton-13617451</link>
+<guid isPermaLink="false">6a2b61fee3ea6daedadba05de30c8a463ad8db33ce145a6eb6c0800ce83d2a7b</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Sat, 28 Nov 2026 11:27:00 +0000</pubDate>
+<description>Police investigating suspected child sexual exploitation involving "men who were in contact with teenage girls" in Southampton have made dozens of arrests.</description>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-police-car-police-siren_7418461.jpg?20261128114741" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-police-car-police-siren_7418461.jpg?20261128114741" medium="image"/>
 </item>
 <item>
 <title>Israeli strike kills two Doctors Without Borders staff in Gaza</title>
@@ -411,17 +422,6 @@
 <media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-msf-gaza_7418803.jpg?20261128162846" medium="image"/>
 </item>
 <item>
-<title>UK makes demand to Argentina after court rejects Milei's bid to block Falklands oil project</title>
-<link>https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287</link>
-<guid isPermaLink="false">9ffbf6f245e366e3baf55a73462e57e230dbf53f8f68ca7a72c053b4fea7ed8c</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sat, 28 Nov 2026 00:01:00 +0000</pubDate>
-<description>Argentina's president has claimed the Falklands "are Argentine" after an international court rejected his bid to block oil drilling off the disputed islands.</description>
-<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-javier-milei-argentina_7418532.jpg?20261128132530" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-javier-milei-argentina_7418532.jpg?20261128132530" medium="image"/>
-</item>
-<item>
 <title>Woman, 21, dies after crash following police pursuit</title>
 <link>https://news.sky.com/story/woman-21-dies-after-crash-following-police-pursuit-in-staffordshire-13615286</link>
 <guid isPermaLink="false">d2e6dd2dec0304da588228617196b580e1d68cf87c25c7457563bee9b9910138</guid>
@@ -431,6 +431,17 @@
 <description>A 21-year-old woman has died after a crash following a police pursuit - with the actions of two police forces prior to the collision under investigation.</description>
 <enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-staffordshire-hednesford_7418783.jpg?20261128161257" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-staffordshire-hednesford_7418783.jpg?20261128161257" medium="image"/>
+</item>
+<item>
+<title>UK makes demand to Argentina after court rejects Milei's bid to block Falklands oil project</title>
+<link>https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287</link>
+<guid isPermaLink="false">9ffbf6f245e366e3baf55a73462e57e230dbf53f8f68ca7a72c053b4fea7ed8c</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Sat, 28 Nov 2026 00:01:00 +0000</pubDate>
+<description>Argentina's president has claimed the Falklands "are Argentine" after an international court rejected his bid to block oil drilling off the disputed islands.</description>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-javier-milei-argentina_7418532.jpg?20261128132530" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-javier-milei-argentina_7418532.jpg?20261128132530" medium="image"/>
 </item>
 <item>
 <title>NY Senate leader Andrea Stewart-Cousins, first woman in the role, dies at 76</title>

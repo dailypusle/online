@@ -4,6 +4,50 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Mike Love, founding member of The Beach Boys, dies at 85</title>
+<link>https://abcnews.com/GMA/Culture/mike-love-founding-member-beach-boys-dies-85/story?id=137717877</link>
+<guid isPermaLink="false">5218dcbee87773d7beaad55fa8d748c672fec5af6de4365e944ea3877025d344</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sun, 29 Nov 2026 09:49:31 +0000</pubDate>
+<description>Mike Love, who co-founded The Beach Boys in 1961, helping define an iconic 60s California pop sound and writing some of the group's most iconic hits, has died.</description>
+<enclosure url="https://s.abcnews.com/images/GMA/mike-love-file_1795944850968_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/GMA/mike-love-file_1795944850968_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Senegal's Abdallah Sima scores fives as heroic Lens rally past Angers</title>
+<link>https://www.france24.com/en/tv-shows/sports/20261129-senegal-s-abdallah-sima-scores-fives-as-heroic-lens-rally-past-angers</link>
+<guid isPermaLink="false">b14065a1d685835af78954687362ef7edee65c78c36c35e35a2d0a63976ee7ff</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sun, 29 Nov 2026 09:47:57 +0000</pubDate>
+<description>With a 2-1 deficit to overcome, Lens found a lifeline in the form of a brilliant performance by Abdallah Sima, propelling them to a resounding 5-2 victory. This triumph marked Ligue 1's first five-goal haul since 2014. Lens have regained some confidence and ended their poor run of form. Meanwhile, title holders and leaders Paris Saint-Germain secured a 2-0 victory over Lorient, consolidating their lead at the top of the table.</description>
+<enclosure url="https://s.france24.com/media/display/522f2864-eb9a-11f1-bf5d-f9cf020caef6/w:1024/p:16x9/AFP-20261128-D8WZ6UR-v1-MidRes-FblFraLigue1AngersLens.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/522f2864-eb9a-11f1-bf5d-f9cf020caef6/w:1024/p:16x9/AFP-20261128-D8WZ6UR-v1-MidRes-FblFraLigue1AngersLens.jpg" medium="image"/>
+</item>
+<item>
+<title>Spaniards vote in contentious election that could see far-right gains</title>
+<link>https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez</link>
+<guid isPermaLink="false">49d91d154c9a4b670e68c67ffae226b516731c68082b3eeded0bcaeaa4996771</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Sun, 29 Nov 2026 09:38:16 +0000</pubDate>
+<description>Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival. (Image credit: Francisco Seco)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4756x3171+0+0/resize/4756x3171!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Fe5%2Fea5e4cc141889c2aa69e0a55f084%2Fap26333312366438.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4756x3171+0+0/resize/4756x3171!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Fe5%2Fea5e4cc141889c2aa69e0a55f084%2Fap26333312366438.jpg" medium="image"/>
+</item>
+<item>
+<title>The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil</title>
+<link>https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil</link>
+<guid isPermaLink="false">05daeff86b8abddae41570186770ab1c545c6404dc106cd505f6703f4871c29d</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sun, 29 Nov 2026 09:34:24 +0000</pubDate>
+<description>From world-wide marches protesting violence against women to fresh Houthi strikes on Saudi oil refineries, a Jensen Huang lookalike contest in Canada and New York’s Thanksgiving Day Parade, FRANCE 24 looks back at some of the week’s most striking images.</description>
+<enclosure url="https://s.france24.com/media/display/b234e0d4-ea3f-11f1-ad3a-77d069279b82/w:1024/p:16x9/AP26330003426518.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/b234e0d4-ea3f-11f1-ad3a-77d069279b82/w:1024/p:16x9/AP26330003426518.jpg" medium="image"/>
+</item>
+<item>
 <title>The unlikely hobby bringing young people back into nature</title>
 <link>https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature</link>
 <guid isPermaLink="false">8b0b00e85f4bb01709e45f04d01b45fee9668d8bdc0610680cbbccaa95b9a356</guid>
@@ -32,7 +76,7 @@
 <source>France 24</source>
 <category>world</category>
 <pubDate>Sun, 29 Nov 2026 07:41:15 +0000</pubDate>
-<description>Israeli political rivals Benjamin Netanyahu and Gadi Eisenkot me Sunday morning for talks on forming a potential coalition that could see the two men alternate stints as prime minister. Neither man's political bloc won a clear majority in the October parliamentary elections.</description>
+<description>Israeli political rivals Benjamin Netanyahu and Gadi Eisenkot met Sunday morning for talks on forming a potential coalition that could see the two men alternate stints as prime minister. Neither man's political bloc won a clear majority in the October parliamentary elections.</description>
 <enclosure url="https://s.france24.com/media/display/df0787c6-dae8-11f1-a815-a575454bc579/w:1024/p:16x9/5d39f8ff9e74768e230a4b8e626ad67a4501373a.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/df0787c6-dae8-11f1-a815-a575454bc579/w:1024/p:16x9/5d39f8ff9e74768e230a4b8e626ad67a4501373a.jpg" medium="image"/>
 </item>
@@ -90,17 +134,6 @@
 <description>Mike Love performs with the Beach Boys in New York's Central Park in 2012. Pic: Reuters</description>
 <enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-mike-love-beach-boys_7419346.jpg?20261129080718" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-mike-love-beach-boys_7419346.jpg?20261129080718" medium="image"/>
-</item>
-<item>
-<title>Mike Love, founding member of The Beach Boys, dies at 85</title>
-<link>https://abcnews.com/GMA/Culture/mike-love-founding-member-beach-boys-dies-85/story?id=137717877</link>
-<guid isPermaLink="false">5218dcbee87773d7beaad55fa8d748c672fec5af6de4365e944ea3877025d344</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sun, 29 Nov 2026 05:48:49 +0000</pubDate>
-<description>Mike Love, who co-founded The Beach Boys in 1961, helping define an iconic 60s California pop sound and writing some of the group's most iconic hits, has died.</description>
-<enclosure url="https://s.abcnews.com/images/GMA/AP25163807596480_1795927243887_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/GMA/AP25163807596480_1795927243887_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Newborn baby who lost mum to Ebola survives disease</title>
@@ -180,7 +213,7 @@
 <media:content url="https://s.abcnews.com/images/US/epa-water-testing-ht-jt-261128_1795887821861_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>‘Pacman’ of the French Presidential Race</title>
+<title>David Lisnard: ‘Pacman’ of the French Presidential Race</title>
 <link>https://www.france24.com/en/tv-shows/spotlight/20261128-pacman-of-the-french-presidential-race</link>
 <guid isPermaLink="false">38d7ca68fb4c23d5ad9619caa337f28dd940511af2b73e2246bef770633feb25</guid>
 <source>France 24</source>
@@ -420,17 +453,6 @@
 <description>In the Gabonese capital, many babies are being admitted to hospitals in a state of dehydration due to diarrhea. The cause: treatment that is often delayed and inadequate.</description>
 <enclosure url="https://s.france24.com/media/display/22b7a990-eb12-11f1-89e7-174dac1c1bf0/w:1024/p:16x9/EN-20261128-081618-081808-CS.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/22b7a990-eb12-11f1-89e7-174dac1c1bf0/w:1024/p:16x9/EN-20261128-081618-081808-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>More children reunited with their families amid war in Ukraine</title>
-<link>https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine</link>
-<guid isPermaLink="false">767ec823942880b6f5b787291d8ba947030adc98b17cf3fae317abf0a00e556e</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sat, 28 Nov 2026 10:53:48 +0000</pubDate>
-<description>Nine ​additional ​children have been reunited with ​their ‌families ⁠amid ‌the war ⁠in Ukraine, bringing the ​total to ‌43 amid an ‌effort ​led by US first lady Melania ​Trump, ​the ​White House ​said on Wednesday.</description>
-<enclosure url="https://s.france24.com/media/display/4e2ca7f4-eb19-11f1-a0a4-1991d4929b54/w:1024/p:16x9/EN-20261128-080714-080923-CS-01.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/4e2ca7f4-eb19-11f1-a0a4-1991d4929b54/w:1024/p:16x9/EN-20261128-080714-080923-CS-01.jpg" medium="image"/>
 </item>
 <item>
 <title>Italy issues warning to Zelenskyy after Ukrainian attack on Russian ships in Libya</title>

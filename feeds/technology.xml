@@ -15,61 +15,6 @@
 <media:content url="https://image.theregister.com/?imageId=263181&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>How to find your Roku remote using its built-in finder</title>
-<link>https://www.engadget.com/2328800/how-to-find-roku-remote</link>
-<guid isPermaLink="false">27c95ea15f2b09fdaa7315360feb079a8034fff5adf551077ff7e841abf5b01e</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 30 Nov 2026 01:30:00 +0000</pubDate>
-<description>Losing your remote is a lot less aggravating when it can easily be located. Rokus with newer remotes can emit sounds to help you find them.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-find-your-roku-remote-using-its-built-in-finder/l-intro-1795640960.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-find-your-roku-remote-using-its-built-in-finder/l-intro-1795640960.jpg" medium="image"/>
-</item>
-<item>
-<title>What the little speedometer icon means on your Samsung Galaxy</title>
-<link>https://www.engadget.com/2328742/what-speedometer-icon-means-samsung-galaxy-enhanced-processing</link>
-<guid isPermaLink="false">210cad7f590eb946b8be27a2d917e6dfa4398380e02854866e8e06d34fa6eeb0</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 30 Nov 2026 01:00:00 +0000</pubDate>
-<description>The small speedometer icon on your Galaxy means Enhanced Processing is on. Here's what it means.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-the-little-speedometer-icon-means-on-your-samsung-galaxy/l-intro-1795628638.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-the-little-speedometer-icon-means-on-your-samsung-galaxy/l-intro-1795628638.jpg" medium="image"/>
-</item>
-<item>
-<title>6 common issues with smart home hubs</title>
-<link>https://www.engadget.com/2327188/common-issues-smart-home-hub</link>
-<guid isPermaLink="false">aaac90bd92949cf94121176e53c0e34e3f974355095835101ed86f1e06695a73</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 30 Nov 2026 00:45:00 +0000</pubDate>
-<description>Smart hubs can be helpful if your internet connection is sketchy, but they're not without their flaws. Here are some common issues.</description>
-<enclosure url="https://www.engadget.com/img/gallery/6-common-issues-with-smart-home-hubs/l-intro-1795551833.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/6-common-issues-with-smart-home-hubs/l-intro-1795551833.jpg" medium="image"/>
-</item>
-<item>
-<title>How to use Safari's Distraction Control feature to get rid of annoying pop-ups and ads</title>
-<link>https://www.engadget.com/2327158/how-to-use-safari-hide-distractions-feature</link>
-<guid isPermaLink="false">81ae756cf7303b4132792612a63ea590c5df7397f8fbf82324356455c7a3f128</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 30 Nov 2026 00:30:00 +0000</pubDate>
-<description>Safari's Distraction Control can clean up cluttered web pages on iPhone, iPad and Mac, but it has some big limits. Here's what to know before you try it.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-use-safaris-distraction-control-feature-to-get-rid-of-annoying-pop-ups-and-ads/l-intro-1795550867.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-use-safaris-distraction-control-feature-to-get-rid-of-annoying-pop-ups-and-ads/l-intro-1795550867.jpg" medium="image"/>
-</item>
-<item>
-<title>10 cool 3D printer projects that could upgrade your home</title>
-<link>https://www.engadget.com/2324757/cool-3d-printer-project-could-upgrade-home</link>
-<guid isPermaLink="false">019c5ee8633cae9f9451faf3c58428221e8b2bb35cdf52f2c4e22cc08c074488</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 30 Nov 2026 00:15:00 +0000</pubDate>
-<description>The right 3D printing project can save the money you'd spend on a dedicated device, upgrade your desk setup and much more.</description>
-<enclosure url="https://www.engadget.com/img/gallery/10-cool-3d-printer-projects-that-could-upgrade-your-home/l-intro-1794586262.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/10-cool-3d-printer-projects-that-could-upgrade-your-home/l-intro-1794586262.jpg" medium="image"/>
-</item>
-<item>
 <title>Chinese giants use only local tech on best open-weight model to date</title>
 <link>https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239</link>
 <guid isPermaLink="false">21f2f1754380b0198be4995a6b2e35aa264c137cc83630fc422d2f5787222a72</guid>
@@ -79,61 +24,6 @@
 <description>China Mobile has revealed the most capable open weight model created entirely with Chinese tech. The giant carrier’s Xingchen AGI unit, which creates open-source models, last week debuted Xing4.1 Preview – which it recommends for agentic collaboration in the office, coding tasks, deep research, and information extraction. At 285 billion parameters, 17 billion of them activated, and a one-million-token context window, the model won’t terrify other AI labs. The fact that China Mobile trained it without western hardware will raise eyebrows because it shows giant Chinese companies can build sophisticated AI without needing to shop abroad. For Xing4.1, China Mobile says it used Huawei’s MindSpore training framework and 8,192 Ascend 910C chips. The two companies also worked together to produce the model. “Targeted designs have been applied across model architecture, parallelism strategy, and token vocabulary to jointly improve model capability, training efficiency, and cluster utilization,” China Mobile says. “We adopt a hybrid sharding strategy — ‘shard within super-pods, replicate across super-pods’ — to reduce per-device memory footprint, replacing pipeline parallelism to eliminate bubble overhead,” the carrier explained. The Xingchen AI unit has also published a paper explaining its approach to model development. Australia passes ‘Digital duty of care’ laws that let citizens sue Big Tech Australia’s parliament last week passed the “Digital duty of care” law that the Minister for Communications has previously described as the beginning of a “global reckoning” for big tech companies. The law means providers of online services including social media, apps, games, and AI chatbots must ensure they don’t cause harm to users. Child protection is a focus of the law, which means online platforms must prevent the appearance of non-consensual deepfake nude images, and remove content related to child sexual exploitation, terrorism, violent extremism, or suicide and self-harm. The law also prohibits “material which simulates emotional intimacy and encourages a child’s dependence on it in place of human relationships.” Australia’s government can fine companies who break the law up to five percent of their global revenue or AUD$109.2 million ($72 million), whichever is greater. Another key element of the law allows Australian citizens to sue Big Tech companies for harms they allegedly cause, a provision that means an adult could seek redress for harms they experienced as a child. Malaysia bans Megaspeed entities The government of Malaysia last week notified [PDF] all local datacenter operators not to do business with entities related to Megaspeed, the company run by Alice Huang – a suspected Chinese spy and sometime associate of Nvidia CEO Jensen Huang. The two pariah companies are Speedmatrix Sdn Bhd and MSFusion Sdn. Bhd. Malaysia’s Ministry of Investment, Trade, and Industry says Speedmatrix Sdn Bhd is a wholly owned subsidiary of Singapore-based Megaspeed Int</description>
 <enclosure url="https://image.theregister.com/?imageId=227490&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=227490&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>How to clean your Xbox Series X without damaging it</title>
-<link>https://www.engadget.com/2327044/how-to-clean-xbox-series-x</link>
-<guid isPermaLink="false">0a2ebbc9bdbabe610295811905e27a7f3798b66d09a894afd4e1320a37a0c795</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-<description>Dust can hurt your Xbox Series X, but so can cleaning it the wrong way. Here's how to keep your console in top shape without taking any big risks.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-clean-your-xbox-series-x-without-damaging-it/l-intro-1795548641.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-clean-your-xbox-series-x-without-damaging-it/l-intro-1795548641.jpg" medium="image"/>
-</item>
-<item>
-<title>Don't fall for a scam — Here's what Apple's Threat Notifications actually look like</title>
-<link>https://www.engadget.com/2326970/what-apple-threat-notifications-look-like</link>
-<guid isPermaLink="false">c999ba6d07afc23841d7b4f287214fa4e46b19a186efebdad9158f0aebdb8973</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 23:45:00 +0000</pubDate>
-<description>Legitimate Apple warnings don't ask you to run tests or open links.</description>
-<enclosure url="https://www.engadget.com/img/gallery/dont-fall-for-a-scam-heres-what-apples-threat-notifications-actually-look-like/l-intro-1795546919.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/dont-fall-for-a-scam-heres-what-apples-threat-notifications-actually-look-like/l-intro-1795546919.jpg" medium="image"/>
-</item>
-<item>
-<title>The pros and cons of using Bose headphones</title>
-<link>https://www.engadget.com/2326954/using-bose-headphones-pros-cons</link>
-<guid isPermaLink="false">43d087ba85da0be09ee04965bc73b9e07f562924379e3f6c91911245e41573b9</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 23:30:00 +0000</pubDate>
-<description>Bose is an excellent option in this wireless era of listening and the brand has some of the best active noise canceling headphones in the business.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-bose-headphones/l-intro-1795546278.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-bose-headphones/l-intro-1795546278.jpg" medium="image"/>
-</item>
-<item>
-<title>Here's what you need to know before buying an Amazon Fire TV Stick</title>
-<link>https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying</link>
-<guid isPermaLink="false">4b75f1d7a2e258d2bd8c63dbdc6a8069f84312a6a73830c59d9f6d716d1f812a</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 23:00:00 +0000</pubDate>
-<description>Amazon doesn't make it easy to know which Fire TV Stick is best for you.</description>
-<enclosure url="https://www.engadget.com/img/gallery/heres-what-you-need-to-know-before-buying-an-amazon-fire-tv-stick/l-intro-1795545986.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/heres-what-you-need-to-know-before-buying-an-amazon-fire-tv-stick/l-intro-1795545986.jpg" medium="image"/>
-</item>
-<item>
-<title>Why does the iPhone Duo have two battery health values in Settings?</title>
-<link>https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason</link>
-<guid isPermaLink="false">7bde1e6d5d0bb6133a8eeacaca1a6379aaa9e9664241a5b9e038047c7e825a6b</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 22:30:00 +0000</pubDate>
-<description>Two battery health values on your iPhone Duo might look like a glitch. Here's what they actually tell you and when you should start paying attention.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-does-the-iphone-duo-have-two-battery-health-values-in-settings/l-intro-1795544756.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-does-the-iphone-duo-have-two-battery-health-values-in-settings/l-intro-1795544756.jpg" medium="image"/>
 </item>
 <item>
 <title>The best Cyber Monday deals you can already shop</title>
@@ -147,39 +37,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>Can you play GTA 6 on your Xbox One?</title>
-<link>https://www.engadget.com/2326790/xbox-one-owners-play-gta-6</link>
-<guid isPermaLink="false">9c181456ff8e8c8351c6cadf9ea676fa24c6afb6b2756f95173c0fabe35cee07</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 22:15:00 +0000</pubDate>
-<description>Grand Theft Auto 6 is here, but your Xbox One may not be invited. Find out if you can still play it and what it could cost you before you buy.</description>
-<enclosure url="https://www.engadget.com/img/gallery/can-you-play-gta-6-on-your-xbox-one/l-intro-1795541902.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/can-you-play-gta-6-on-your-xbox-one/l-intro-1795541902.jpg" medium="image"/>
-</item>
-<item>
-<title>This important Apple Mail security setting makes you harder to track</title>
-<link>https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track</link>
-<guid isPermaLink="false">9879d8250b346ea022f22274ac22a9fdfc385edecda971221e2cfb6159b14f90</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 22:00:00 +0000</pubDate>
-<description>It hides your IP address and privately accesses remote content.</description>
-<enclosure url="https://www.engadget.com/img/gallery/this-important-apple-mail-security-setting-makes-you-harder-to-track/l-intro-1795540302.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/this-important-apple-mail-security-setting-makes-you-harder-to-track/l-intro-1795540302.jpg" medium="image"/>
-</item>
-<item>
-<title>Why the iOS 27 MiniPlayer is a game changer for CarPlay users</title>
-<link>https://www.engadget.com/2326748/ios-27-miniplayer-carplay-game-changer</link>
-<guid isPermaLink="false">fa216d595fe943defc5feab4ccbd77348a1ffc7282536a312a73147bc286deb5</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 21:45:00 +0000</pubDate>
-<description>CarPlay's Now Playing screen has never been the most elegant solution, and iOS 27 has thankfully brought improvements to it.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-the-ios-27-miniplayer-is-a-game-changer-for-carplay-users/l-intro-1795540075.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-the-ios-27-miniplayer-is-a-game-changer-for-carplay-users/l-intro-1795540075.jpg" medium="image"/>
-</item>
-<item>
 <title>Jensen Huang scheduled to testify before Congress this week</title>
 <link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
 <guid isPermaLink="false">512e6210ed674ab4cd6294b96d9d4cd61c0a67745a283612028a08fec65cb2a5</guid>
@@ -191,50 +48,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>Why you probably shouldn't put security cameras behind a window</title>
-<link>https://www.engadget.com/2326736/why-you-shouldnt-put-security-cameras-behind-window</link>
-<guid isPermaLink="false">e5a73af32479dd788f80e3d6b1fd51611b9df5b2f4a86a4d0af09a437c216113</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 21:30:00 +0000</pubDate>
-<description>Security cameras can through windows, but there reasons to avoid doing so. Recent cameras, which attach to windows, solve some, but not all of these issues.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-you-probably-shouldnt-put-security-cameras-behind-a-window/l-intro-1795517218.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-you-probably-shouldnt-put-security-cameras-behind-a-window/l-intro-1795517218.jpg" medium="image"/>
-</item>
-<item>
-<title>Don't ditch your old home audio system — modernize it instead</title>
-<link>https://www.engadget.com/2326733/dont-ditch-old-home-audio-system-modernize-instead</link>
-<guid isPermaLink="false">f553f654d07877408f94c69cb9279199e6e1e6b56a4a672120ab1fd966c0f08f</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 21:15:00 +0000</pubDate>
-<description>Bringing older speakers online is a great way to extend their life.</description>
-<enclosure url="https://www.engadget.com/img/gallery/dont-ditch-your-old-home-audio-system-modernize-it-instead/l-intro-1795106796.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/dont-ditch-your-old-home-audio-system-modernize-it-instead/l-intro-1795106796.jpg" medium="image"/>
-</item>
-<item>
-<title>How do AI note-taking earbuds work?</title>
-<link>https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work</link>
-<guid isPermaLink="false">f365ac4d2aa58a5ed447dea96b7a368e0b351b132ec25cd6c730cf0b1cfe40fa</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 21:00:00 +0000</pubDate>
-<description>Plaud and Anker's latest earbuds double as recorders, and one doesn't even need a smartphone.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/l-intro-1795201670.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/l-intro-1795201670.jpg" medium="image"/>
-</item>
-<item>
-<title>How to use Gemini on Apple's CarPlay</title>
-<link>https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay</link>
-<guid isPermaLink="false">28139e76746492706cf307d0b8e9b8e2dde2c022882a1538e99899d9fb92fb2f</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 20:45:00 +0000</pubDate>
-<description>Since iOS 27, Apple has been more willing to let other AI assistants in, both on devices and services like CarPlay.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-use-gemini-on-apples-carplay/l-intro-1795516489.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-use-gemini-on-apples-carplay/l-intro-1795516489.jpg" medium="image"/>
-</item>
-<item>
 <title>My Frame TV died on Black Friday, so I bought a Hisense instead</title>
 <link>https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday</link>
 <guid isPermaLink="false">08658cab222f0a8c2f4ae4de05b556b18c7a08c12956365a020ccdc86bcdfb57</guid>
@@ -244,28 +57,6 @@
 <description>This 75-inch Hisense CanvasTV was an emergency replacement for a dead Samsung Frame TV. | Photo by Jennifer Pattison Tuohy / The Verge It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t uncommon. I test a lot of streaming boxes, and something’s often out of whack between the remotes and the TV. I spent a few minutes troubleshooting our Samsung Frame TV — even digging out its remote, always my last resort, since I deeply dislike its Tizen OS. Nothing, just a faint blue flicker and an ominous clicking from somewhere near the TV. Hisense CanvasTV (2026) Where to Buy: $1999.99 $897.99 at Amazon (65-inch) $2499.99 $1299.99 at Best Buy (75-inch) $2499.99 $1297.99 at Amazon (75-inch) After an hour, we’d deduced the Frame was kaput — or more specifically, its One Connect box was likely dead. This ingenious gadget holds all the TV’s cables in a black box you stow in your console, connected to the flush-mounted art TV by one thin, almost invisible wire. Brian hates seeing cables, and I hate the big black holes most TVs become when they’re off. That’s why the Frame was perfect for us when we bought it in 2021. If your TV is going to die, Black Friday is a good day for it to happen But according to the internet, failed One Connect boxes are a thing, a new one for our old TV is no longer available, and used ones might not be compatible (despite the many tempting Facebook Marketplace listings). Mild panic set in. It was an epic weekend for college football — our son was on his way back to college at Clemson to attend the annual rivalry game against South Carolina — and we couldn’t miss it. I brought my Samsung M8 down from my office to try as a substitute, but the 27-inch monitor / TV just wasn’t going to cut it. We’d already been considering a bigger 75-inch TV, with the idea of moving the 65-inch Frame into our bedroom. And if your TV is going to die, Black Friday is a good day for it to happen. But I hate making big tech purchases in a rush. Thankfully, I work at The Verge , and our TV reviewer, John Higgins, has a great Black Friday / Cyber Monday buying guide and an excellent breakdown of art TVs . That quickly narrowed our choices to a new 75-inch Samsung Frame, the Hisense CanvasTV on sale at $1,299.99 , or the 77-inch LG B6E OLED TV down to $1,499.99 (I’ve been eyeing OLED for a while). LG B6E OLED TV Despite being an entry-level variant of the B6 OLED, this model features four HDMI 2.1 ports, a 120Hz refresh rate, a capable processor, and pixel-perfect image quality and contrast for any content you want to watch. Lower brightness is likely the biggest compromise with getting a cheaper OLED. Where to Buy: $2699.99 $1499.99 at Best Buy (77-inch) Samsung Frame Pro Samsung’s latest Frame TV features a matte QLE</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Give your old iPad new purpose as a home video call station</title>
-<link>https://www.engadget.com/2326685/give-old-ipad-new-purpose-home-video-call-station</link>
-<guid isPermaLink="false">be38b3ed0b065bd788fa68d73514186ff5cd0cdfdf436f8c52324f45ef709430</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 20:30:00 +0000</pubDate>
-<description>Put an older iPad back to work by setting it up as a dedicated home video call station or a big-screen Apple TV webcam for family chats.</description>
-<enclosure url="https://www.engadget.com/img/gallery/give-your-old-ipad-new-purpose-as-a-home-video-call-station/l-intro-1795518682.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/give-your-old-ipad-new-purpose-as-a-home-video-call-station/l-intro-1795518682.jpg" medium="image"/>
-</item>
-<item>
-<title>How to check and fix your PlayStation Network connectivity issues</title>
-<link>https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity</link>
-<guid isPermaLink="false">1707911d24e6cae06fac92e313393597b80d4112220d77ef912737bd9376ce2e</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 20:15:00 +0000</pubDate>
-<description>When your PS5 can't get online, you can find out whether it's an issue with PSN or something on your end.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-check-and-fix-your-playstation-network-connectivity-issues/l-intro-1795536537.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-check-and-fix-your-playstation-network-connectivity-issues/l-intro-1795536537.jpg" medium="image"/>
 </item>
 <item>
 <title>RuneScape breached, dev says change your password ASAP</title>
@@ -288,17 +79,6 @@
 <description>Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads . As always, you can also try out the streaming service free for 30 days. So what is Qobuz, and why do I use it whenever I’m writing up some earbuds or headphones? It’s a French streaming service that’s been around since 2008 and focuses on high-resolution and lossless audio. It allows me to test the full capability of any audio product with those high-res tracks. Music can also be purchased through the service and downloaded to your music library at high-res quality. Streaming and downloads are available lossless at up to 24-bit / 192kHz quality as WAV, AIFF, ALAC, and FLAC files. MP3 and AAC lossy files are also available up to 320kbps. Maximum streaming quality can be selected in the app. Qobuz also includes original editorial articles that are accessible through the magazine tab on its app or on its website. These include music news, artist retrospectives (that are called “panoramas”), interviews, and song recommendations. Playlists are front and center on the app’s Discover tab and include new releases picked by Qobuz experts as well as curated playlists that could be artist-centric — right now my Qobuz page is suggesting playlists for Remi Wolf and Sade — or focus on different moods or music styles. The app is available on both the Apple store and Google Play , and the company has partnered with a bunch of audio brands, including Bluesound, Denon, Marantz, WiiM, Dynaudio, and Samsung. There are also PC and Mac clients, as well as a web player through the Qobuz site.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Security camera vs. video doorbell: Which is the better fit for your home?</title>
-<link>https://www.engadget.com/2326616/security-camera-vs-video-doorbell-home-needs-comparison</link>
-<guid isPermaLink="false">3679a14569f4555ca96db9e9b70726b6423502e9705dfb44ed26f5a381d13d2f</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 29 Nov 2026 20:00:00 +0000</pubDate>
-<description>Security cameras and video doorbells have a lot of the same features. Which is best for your home depends on a few factors.</description>
-<enclosure url="https://www.engadget.com/img/gallery/security-camera-vs-video-doorbell-which-is-the-better-fit-for-your-home/l-intro-1795535401.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/security-camera-vs-video-doorbell-which-is-the-better-fit-for-your-home/l-intro-1795535401.jpg" medium="image"/>
 </item>
 <item>
 <title>These are some of our favorite Cyber Monday deals under $100</title>

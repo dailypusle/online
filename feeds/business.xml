@@ -4,6 +4,72 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets</title>
+<link>https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets</link>
+<guid isPermaLink="false">6faf1ecd74f8086a4d452f9e27980be96b9ad8ff0a5281e406c7da1a37b26ae9</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Mon, 30 Nov 2026 17:11:58 +0000</pubDate>
+<description>Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-01-gID_7.png" type="image/png"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-01-gID_7.png" medium="image"/>
+</item>
+<item>
+<title>Cryptographer Says Anthropic Result Does Not Affect Bitcoin</title>
+<link>https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result</link>
+<guid isPermaLink="false">6a8f20d5db1387a494e59fcb41f4c783aaa1590563e073a2be72707c3e890263</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Mon, 30 Nov 2026 16:55:00 +0000</pubDate>
+<description>Bitcoin Magazine Cryptographer Says Anthropic Result Does Not Affect Bitcoin A cryptographer who says he has read Anthropic’s unpublished cryptanalysis paper told followers Monday that the result is real, significant and does not threaten bitcoin as it exists today. “Yes, there is a result. Yes, it’s very significant,” Nadim Kobeissi posted on X . The applied cryptographer, known for building the Cryptocat messenger and the Verifpal protocol analyzer, said Anthropic should publish within 24 hours and “definitely this week,” and that the finding “seems to have been entirely discovered by prompting Claude.” He dismissed the rumor that the paper breaks RSA as “silly to begin with.” In a second post he went further: “In order to help defuse economic uncertainty, which I think is a responsible thing to do, I will further disclose that I do not believe that this result affects major cryptocurrencies like Bitcoin or Ethereum as they are deployed today.” The remarks landed as bitcoin traded near $59,000, down about 23% in November , with a week of AI-cryptography speculation adding to pressure from ETF outflows and rate-hike bets. Anthropic has not commented. A lattice result, not an elliptic-curve one Kobeissi did not name the paper, but he posted a SHA3-256 hash of its title. Security researcher Michael Debono then posted a candidate: “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings.” The hash of that string matches the one Kobeissi shared, a calculation The Block reproduced . If the title is right, the target is lattice cryptography, the mathematical basis for the post-quantum standards NIST finalized in 2024, including ML-KEM, ML-DSA and Falcon. A quasi-polynomial quantum algorithm against structured lattices would be a serious blow to those schemes, which governments and browsers have begun adopting as replacements for RSA and elliptic curves. It would be a quantum algorithm, meaning it would require a quantum computer that does not yet exist to run. Bitcoin uses none of it. Transactions are signed with ECDSA and, since Taproot, Schnorr signatures on the secp256k1 curve, and mining relies on SHA-256. The post-quantum proposals under discussion for Bitcoin, including Blockstream’s hash-based SHRINCS scheme and the first quantum-safe transaction broadcast in August, avoid lattices in favor of hash-based signatures. Blockstream CEO Adam Back, who has called the quantum threat decades off , made the same point Sunday: “The cryptography sky is not falling!” Two weeks of rumor The speculation began around Nov. 15 with posts about an attack on digital signatures, then mutated into claims that an AI lab had factored 2,048-bit RSA. Elon Musk amplified one such post with “I’ve heard this from a few people.” On Nov. 20, Anthropic mathematician Levent Alpöge announced a Claude-assisted proof of the Riemann hypothesis, released as Lean code and still under review; a proof of the prime</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Cryptographer-Says-Anthropic-Result-Does-Not-Affect-Bitcoin.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Cryptographer-Says-Anthropic-Result-Does-Not-Affect-Bitcoin.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says</title>
+<link>https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography</link>
+<guid isPermaLink="false">2a15725c89f23268f076cb008c88e03db12dc1252d8dc0dc4d36c6b0a8511f8b</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Mon, 30 Nov 2026 16:36:27 +0000</pubDate>
+<description>Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png" type="image/png"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png" medium="image"/>
+</item>
+<item>
+<title>'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable</title>
+<link>https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable</link>
+<guid isPermaLink="false">4fea660faa84089ffc6ff663fc835077ddf57df32c531d775432589222bec9dc</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Mon, 30 Nov 2026 16:07:17 +0000</pubDate>
+<description>A new build called ReVIctory has vibe coders saying a playable GTA 6 on PC is close, despite Take-Two's takedown spree.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-vi-gta-vi-gta-6-decrypt-style-02-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-vi-gta-vi-gta-6-decrypt-style-02-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Some Scots in higher council tax bands to get £100 energy payment</title>
+<link>https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">a17c2fe3e57f93bf5f5673e366db271cdf14c063ded394b81d08907467c1b97e</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Mon, 30 Nov 2026 16:04:08 +0000</pubDate>
+<description>The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1d65/live/63f7c220-eca0-11f1-b49d-d3d9eece4b14.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1d65/live/63f7c220-eca0-11f1-b49d-d3d9eece4b14.jpg" medium="image"/>
+</item>
+<item>
+<title>Flights resume at Edinburgh Airport after EasyJet plane incident</title>
+<link>https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">90af51f5a65f98b116c3022f231645f4459a0ef5834547c2aa9f8390f689c0b6</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Mon, 30 Nov 2026 15:40:24 +0000</pubDate>
+<description>Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
+</item>
+<item>
 <title>Chancellor to advise households to consider fixing energy prices ahead of January increase</title>
 <link>https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">bdc18cf4bb158701cb5cc43cc07761268ed26f4e8644682dc9274f4868ad3f8e</guid>
@@ -24,6 +90,17 @@
 <description>Bitcoin Magazine Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022 The bitcoin price traded near $59,000 on Monday, down about 1.5% on the day and roughly 23% for November, putting the month on course to be the worst since June 2022, when the collapse of Celsius and Three Arrows Capital dragged the price below $20,000. Bitcoin price opened the month near $78,500. The decline since then has erased more than $350 billion in market value and taken the price about 53% below its October 2025 record of $126,080, according to Bloomberg. The token rose as much as 1.9% in early Asian trading to about $60,500 before giving back the gain as Wall Street futures pointed higher. The asset has closed lower for eight straight weeks, the second-longest streak on record. It has been boxed between $57,500 and $62,000 since Tuesday, and it sits below where it stood a week ago when Nvidia reinstated Jensen Huang and stocks began a rebound that the bitcoin price did not join. How November unfolded The month began with a dip below $76,000 on election night as Democrats swept Congress, then a rebound to $78,000 that held for a week. The first break came on Nov. 11, when MSCI confirmed it would delete Strategy from its indexes, and the next morning, when Nvidia said Huang had resigned. Bitcoin price fell below $72,000 that day, its lowest since August, as Nvidia shares dropped 13% at the open. The slide steepened the following week. The price lost $64,000 on Nov. 17 as Strategy shares fell below $100 , then $62,000 on Nov. 19, and touched about $55,100 over the weekend of Nov. 21-22, a two-year low. Huang’s return on Nov. 23 sent Nvidia and the Nasdaq soaring; bitcoin price spiked above $64,000 and gave it all back within hours. Nov. 25 brought the month’s sharpest session. Core PCE inflation came in at 3.3%, third-quarter GDP was revised up to 4.3%, the White House proposed Section 301 tariffs on 14 trading partners, and the Nasdaq opened down 4% . Bitcoin price fell below $57,500. It recovered to about $61,300 in Friday’s shortened session as tech futures rallied, then slipped back under $60,000 over the weekend. What drove the selling Fund withdrawals led. U.S. spot bitcoin ETFs lost $389 million on Friday, their eighth straight session of outflows, taking November’s total to $5.78 billion, a monthly record for the products with one session left. BlackRock’s IBIT bled $2 billion over nine days in the middle of the month and accounted for $327 million of Friday’s redemptions. Wells Fargo was a buyer, more than doubling its IBIT stake in the third quarter, but the 13F data predate the November slide. Macro turned against the asset. The Fed held rates at 3.75% to 4% on Oct. 28 after a September hike, and November’s data, with CPI, PCE and GDP all hotter than forecast, pushed the probability of a Dec. 9 increase to about 98%. The 10-year Treasury yield spent much of the month near 5%. Bitcoin price has traded as a high-beta technology</description>
 <enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Craters-Over-13-in-a-Week-to-65500-as-Weekend-Selling-Breaks-Fridays-Low.jpg" type="image/jpeg"/>
 <media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Craters-Over-13-in-a-Week-to-65500-as-Weekend-Selling-Breaks-Fridays-Low.jpg" medium="image"/>
+</item>
+<item>
+<title>Dive Deposits: FinCEN, StanChart and Barclays see cyber incidents</title>
+<link>https://www.bankingdive.com/news/cyber-incident-breach-fincen-standard-chartered-zodia-barclays-best-egg/875845</link>
+<guid isPermaLink="false">a5f8f0208e592d5fb2189224af29ff3e5e60fd986e36a976e24e414d81906d3b</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Mon, 30 Nov 2026 14:27:30 +0000</pubDate>
+<description>Treasury’s suspicious-activity unit took some systems offline last week while investigating an incident. One bank’s crypto unit saw a breach. And two exposures were disclosed at another lender.</description>
+<enclosure url="https://imgproxy.divecdn.com/DJwvDfevvS1Xu91DZTxCA-NBEFuwhtVEWz09Mtp0U5k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDkwOTkxMTVfMS5qcGc=.webp" type="image/webp"/>
+<media:content url="https://imgproxy.divecdn.com/DJwvDfevvS1Xu91DZTxCA-NBEFuwhtVEWz09Mtp0U5k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDkwOTkxMTVfMS5qcGc=.webp" medium="image"/>
 </item>
 <item>
 <title>Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC</title>
@@ -48,6 +125,17 @@
 <media:content url="https://bitcoinmagazine.com/wp-content/uploads/2025/11/Bitcoin-Price-Trades-Near-93000-as-Strategy-MSTR-Adds-8178-BTC-in-Largest-Purchase-Since-July.jpg" medium="image"/>
 </item>
 <item>
+<title>Here’s what happened in crypto today</title>
+<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
+<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
+<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
+</item>
+<item>
 <title>Core Scientific secures $1.125B loan for AI data center expansion</title>
 <link>https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center</link>
 <guid isPermaLink="false">0b68f921be51398b7155aceadb671d6c6502cde09c346e5d3c66edf0c3d7c1dc</guid>
@@ -68,17 +156,6 @@
 <description>MSCI is removing Strategy's shares from its benchmarks after Monday's close, which could squeeze a key source of its Bitcoin funding.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/michael-saylor-microstrategy-youtube-gID_7.png" type="image/png"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/michael-saylor-microstrategy-youtube-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Flights grounded at Edinburgh Airport after EasyJet plane incident</title>
-<link>https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">90af51f5a65f98b116c3022f231645f4459a0ef5834547c2aa9f8390f689c0b6</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 13:27:48 +0000</pubDate>
-<description>Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
 </item>
 <item>
 <title>Strategy buys 1,195 Bitcoin ahead of MSCI index removal</title>
@@ -134,17 +211,6 @@
 <description>World Liberty owed $31.2 million to a Dolomite USD1 pool with almost no funds available for withdrawals on Sunday, according to Bitquery.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg" medium="image"/>
-</item>
-<item>
-<title>Some Scots in higher council tax bands to get £100 energy payment</title>
-<link>https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">a17c2fe3e57f93bf5f5673e366db271cdf14c063ded394b81d08907467c1b97e</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 11:56:56 +0000</pubDate>
-<description>The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1d65/live/63f7c220-eca0-11f1-b49d-d3d9eece4b14.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1d65/live/63f7c220-eca0-11f1-b49d-d3d9eece4b14.jpg" medium="image"/>
 </item>
 <item>
 <title>Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI</title>
@@ -277,17 +343,6 @@
 <description>It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6835/live/760b7d60-ecbb-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6835/live/760b7d60-ecbb-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
-</item>
-<item>
-<title>Here’s what happened in crypto today</title>
-<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
-<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
 </item>
 <item>
 <title>Warm hub expecting more users after energy bill rise</title>
@@ -796,17 +851,6 @@
 <media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/ignoring-leadership-training-community-1126-g-1478310223.jpg" medium="image"/>
 </item>
 <item>
-<title>Peter St. Onge: “Massively Bullish” for Bitcoin if Fed Abandons 2% Inflation Target</title>
-<link>https://bitcoinmagazine.com/videos/peter-st-onge-massively-bullish-for-bitcoin-if-fed-abandons-2-inflation-target</link>
-<guid isPermaLink="false">8d247f37e42c92da9e2d443aae45314a6f1b0674af9af90582c0ef9bbee23fda</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Fri, 27 Nov 2026 14:45:09 +0000</pubDate>
-<description>▶ Bitcoin Magazine Peter St. Onge: “Massively Bullish” for Bitcoin if Fed Abandons 2% Inflation Target Inflation is back near 4%, the Fed is hiking, and Peter St. Onge, Senior Economist at The Heritage Foundation, says that’s “sucking all of the oxygen out of any kind of hard money assets for the moment.” He argues “Washington is addicted to inflation” after COVID and the war in Iran, and says a move to a 3% inflation target would hit savers and young people hardest. Near term, it’s a hit to Bitcoin and gold. “Long term, massively bullish for both of them.” Thanks to Plaud for sponsoring BMTV! Get 20% off the Plaud Note Pin S through November 30 → https://plaud.ai/BMTV Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 00:00 Why Bitcoin Is a Life Raft in a K-Shaped Economy 01:35 What a 3% Inflation Target Means for Savers 03:13 The Economy Is Floating on AI 04:41 $25 Minimum Wage and AI’s Hit to Young Workers 06:49 The End of Every Generation Getting Richer 07:53 Midterms and Voter Anger at Washington 08:58 Falling Commodities, Liquidity and Fed Hikes 10:47 $40 Trillion in Debt and Timing the Fiat Collapse 12:27 Why Bitcoin and Gold Could Become Money 13:41 The Risk of a 2008-Style AI Crash 15:05 Where Capital Goes After the Crash 16:39 Divided Congress and the Trump Wildcard DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Peter St. Onge: “Massively Bullish” for Bitcoin if Fed Abandons 2% Inflation Target first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
-<enclosure url="https://img.youtube.com/vi/m1MlydKvsJI/hqdefault.jpg" type="image/jpeg"/>
-<media:content url="https://img.youtube.com/vi/m1MlydKvsJI/hqdefault.jpg" medium="image"/>
-</item>
-<item>
 <title>What was Coinbase worth while Nasdaq was closed?</title>
 <link>https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed</link>
 <guid isPermaLink="false">4b637de871d6b043e48dc2509205373efcd27536143a6614e3231ebf68588cb2</guid>
@@ -1181,39 +1225,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/67c1/live/7aa1e2b0-e80b-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
 </item>
 <item>
-<title>China's Google Just Released Its Fast New AI Model for Free</title>
-<link>https://decrypt.co/384015/china-google-released-fast-new-ai-model-free-baidu-ernie</link>
-<guid isPermaLink="false">89c928b38fa9a9b9b690e6a3d085c8e7df46e410d5fe7ec5cf46cd6adee8244c</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Wed, 25 Nov 2026 22:38:09 +0000</pubDate>
-<description>Baidu has released the weights of its new high-speed reasoning model, giving developers a commercially usable alternative to proprietary AI services from OpenAI, Google, and Anthropic</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_7881566261-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_7881566261-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>What Happened to Alice Huang, the Woman at the Center of Nvidia’s Scandal?</title>
-<link>https://decrypt.co/384001/what-happened-alice-huang-nvidia-spy-scandal</link>
-<guid isPermaLink="false">2473c904596c8d1bdc3cc6345692ad537b59917037a11d7be28d7ee0973265ec</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Wed, 25 Nov 2026 21:46:02 +0000</pubDate>
-<description>U.S. intelligence found no evidence that Beijing directed Alice Huang to spy on Nvidia’s CEO, but the former Megaspeed executive still faces entry bans and scrutiny of business ties.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/11/alice-huang-decrypt-style-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/11/alice-huang-decrypt-style-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>The 1Password Breach Didn’t Touch Your Vault. The Phishing Emails Might</title>
-<link>https://decrypt.co/384002/1password-breach-vaults-phishing-emails</link>
-<guid isPermaLink="false">e5a8de5817a73b362b65585348a82327100b5198a77de2701f2cae002e621985</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Wed, 25 Nov 2026 21:16:02 +0000</pubDate>
-<description>An attacker compromised an employee’s GitHub account to reach 1Password’s backend and copy customer names and emails, but the company says vault contents, encryption keys and your Secret Key were never exposed.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2023/07/scammers-impersonators-gID_7.jpeg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2023/07/scammers-impersonators-gID_7.jpeg" medium="image"/>
-</item>
-<item>
 <title>Highnote files for national bank charter</title>
 <link>https://www.bankingdive.com/news/highnote-applies-national-bank-charter-occ-fdic/875785</link>
 <guid isPermaLink="false">949a1bf548c48d4f0b7062661d6859f741aa83783a57ff3fafee712dc0165d6b</guid>
@@ -1322,17 +1333,6 @@
 <description>Busy mothers on both sides of the Atlantic are paying companies to handle their to-do lists.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a207/live/9dc35180-e378-11f1-b879-03485a55c082.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a207/live/9dc35180-e378-11f1-b879-03485a55c082.jpg" medium="image"/>
-</item>
-<item>
-<title>Payoneer gets conditional approval for trust bank</title>
-<link>https://www.bankingdive.com/news/payoneer-gets-conditional-approval-trust-bank-occ-payo-digital/875506</link>
-<guid isPermaLink="false">437611961c7e956c5c834faa73cbed94422b75bee0b915e7166f0e68c698c64b</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Mon, 23 Nov 2026 17:23:28 +0000</pubDate>
-<description>The cross-border payments company, which applied for a trust charter in February, is one of several payments firms seeking such a charter from the OCC this year.</description>
-<enclosure url="https://imgproxy.divecdn.com/cIKktZ5OM6rvrJmHRQXHu7dGhG4sFanRh4IpgzBPWYo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDk5MTQ3ODY2LmpwZ19yZXNpemUuanBn.webp" type="image/webp"/>
-<media:content url="https://imgproxy.divecdn.com/cIKktZ5OM6rvrJmHRQXHu7dGhG4sFanRh4IpgzBPWYo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDk5MTQ3ODY2LmpwZ19yZXNpemUuanBn.webp" medium="image"/>
 </item>
 <item>
 <title>San Francisco is enjoying an AI boom, but worries about a crash are growing</title>

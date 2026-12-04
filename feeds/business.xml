@@ -4,6 +4,787 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Who are the winners and losers from the Scottish Budget?</title>
+<link>https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">f507dd8766dd5dc28a58dd3ba5f2ed4999b5240e59ed87f559f6c92778211b80</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Fri, 04 Dec 2026 06:26:00 +0000</pubDate>
+<description>BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg" medium="image"/>
+</item>
+<item>
+<title>Here’s what happened in crypto today</title>
+<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
+<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin hits two-year low over AI encryption fears</title>
+<link>https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">832660188153288c1efe683e8bbdd6540923cf635bd5b84ace34adab3f0bccce</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Fri, 04 Dec 2026 05:45:05 +0000</pubDate>
+<description>Some of the world's biggest tech firms have urged organisations to update their encryption systems.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg" medium="image"/>
+</item>
+<item>
+<title>Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’</title>
+<link>https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode</link>
+<guid isPermaLink="false">3e50e5d79866a5c5c2317651c69ebdea0f33ccb91cc4239dd854320d86273c2f</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Fri, 04 Dec 2026 04:52:59 +0000</pubDate>
+<description>Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg" medium="image"/>
+</item>
+<item>
+<title>NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report</title>
+<link>https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research</link>
+<guid isPermaLink="false">949a9fe6fc2ecaf088abb2c68eb380e5eb9f470ddb5b2b1de68c2d3b4d8f0243</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Fri, 04 Dec 2026 03:25:00 +0000</pubDate>
+<description>Bitcoin Magazine NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report The National Security Agency asked OpenAI and Anthropic in recent weeks to pause their cryptography research, The New York Times reported Thursday, adding a new layer of alarm to a week that has rattled the bitcoin market. Citing people familiar with the matter, NYT said the NSA wanted any further work on the topic “tightly restricted to a small, dedicated team that coordinates closely with the spy agency.” The paper said the request “reflected the growing level of alarm” inside the NSA, which specializes in both code-making and code-breaking. “The ask reflected growing concerns about where this is going,” Times reporter Dustin Volz wrote on X. Current and former U.S. officials also told the paper that the NSA has spent recent months running its own AI-driven stress tests of cryptographic standards, with the results kept closely guarded. NYT noted that The Information had earlier reported that OpenAI walled off its own cryptography research. The NSA, OpenAI and Anthropic have not publicly addressed the Times report. Findings did not break RSA-2048 Hours later, the Financial Times reported that private breakthroughs by OpenAI and Anthropic, not Anthropic’s recently published papers on post-quantum encryption, are what prompted the NSA’s warning this week. The findings signaled that today’s encryption could come under threat from AI sooner than expected. But two people familiar with the disclosures said the findings did not compromise RSA-2048, a widely used standard that protects websites, online banking and email. Apple, Amazon, Microsoft, Google, Cloudflare and Oracle were also briefed, and tech companies are now pressing the government for more details. Ollie Whitehouse, chief technical officer at the UK’s National Cyber Security Centre, told the FT that “there has been a discovery, and that discovery is new, and that discovery is valid.” He said the findings involve “other algorithms currently in use” but pose “no immediate threat.” One person familiar with the matter said Anthropic’s published research “was not a big deal, and it’s getting conflated with the more serious disclosures.” Google, one of the companies briefed, said it has been working on the problem for years. “We’ve been championing this transition since 2015 — and we accelerated our timeline to 2029,” Heather Adkins, Google’s vice president of security, told the paper. What it means for bitcoin Bitcoin does not use RSA. It secures coins with elliptic curve signatures, ECDSA and Schnorr, over the secp256k1 curve. Because the NSA has not said which algorithms are affected, outside researchers still can’t judge whether the new findings touch the math that protects bitcoin wallets. The NSA and two other agencies said Wednesday that the advances “do not present an immediate and widespread threat” to cryptography in use today, a message Bitcoin Magazine reported at the time. In a separate notice, ho</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals</title>
+<link>https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures</link>
+<guid isPermaLink="false">d7ba7d1dc55922281365ba85f4f0c1e48241c83a7a4f1da3be7b8458ea613296</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Fri, 04 Dec 2026 02:39:51 +0000</pubDate>
+<description>Bitcoin Magazine Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals Nine prominent Bitcoin developers said Thursday that making post-quantum signatures available in Bitcoin is now their top priority, and that they plan to draft a set of proposals by the end of January 2027. The joint statement was posted on X by Matt Corallo at 4:15 p.m. ET and published minutes later on the Delving Bitcoin developer forum by Pieter Wuille, a co-author of the Schnorr and Taproot upgrades. Corallo’s post drew more than 315,000 views within two hours. “We are making the availability of post-quantum signatures in Bitcoin our top priority,” the developers wrote. The signers are Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille and Tim Ruffing. The developers said they “sign as individuals and do not speak for any organizations or projects.” The statement lands a day after the Office of the National Cyber Director, NSA and CISA urged a faster move to post-quantum cryptography, citing AI-driven discoveries that affect some cryptography in use today. The bitcoin price fell about 15% on the fears. Proposals due by end of January The developers said the groundwork already exists. “Work on this has been going on for some time: there are draft BIPs for post-quantum signatures, and upgrade paths have been discussed extensively, giving us a solid foundation from which to advance quickly,” they wrote. They tied the faster timeline directly to this week’s news. “Recent events, including the discoveries referred to by the US government on December 2nd, raise the priority of this work and accelerate its timeline,” the statement said. The developers were careful not to add to the panic. “We are not aware of any concrete attacks, and have no non-public information, but feel the time to act is now,” they wrote. The plan is for proposals “for transacting safely on Bitcoin without relying solely on elliptic curve cryptography.” The developers said those will include a post-quantum signature scheme, its integration into Bitcoin Script and at least one new output type. Bitcoin signatures today use elliptic curve cryptography over the secp256k1 curve. Existing quantum proposals are still drafts, including BIP-360 , which proposes a new output type called Pay-to-Merkle-Root, and BIP-361 , which lays out a phased sunset of legacy signatures. Hash-based signatures and user choice Murch, who also shared the statement on a Bitcoin forum, said in a reply that the group is “looking at integrating a hash-based signature scheme.” Hash functions already underpin much of Bitcoin’s security, which is why many developers see them as the conservative choice. Murch also said the developers don’t have details on the government’s findings. “We currently don’t know more details, but yesterday’s events appear to be implying that there may be a newly discovered reduction in security of some elliptic curves or ECC in g</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Wells-Fargo-More-Than-Doubles-Its-Bitcoin-ETF-Stake-to-2.35-Billion.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Wells-Fargo-More-Than-Doubles-Its-Bitcoin-ETF-Stake-to-2.35-Billion.jpg" medium="image"/>
+</item>
+<item>
+<title>Number of billionaires hits record high, banking giant says</title>
+<link>https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">07acc67ccdb246e9784624fc6dc3987e99a2e605db38885de69d7fc5bd1d5d29</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Fri, 04 Dec 2026 01:51:56 +0000</pubDate>
+<description>The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg" medium="image"/>
+</item>
+<item>
+<title>Trump signs law making data centers pay their own grid costs</title>
+<link>https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs</link>
+<guid isPermaLink="false">e406232b04fa91090be21c1b6ccb4f32075f5609efe0990bb17875623da18e13</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Fri, 04 Dec 2026 00:37:19 +0000</pubDate>
+<description>The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg" medium="image"/>
+</item>
+<item>
+<title>Why people see totally different social media comments</title>
+<link>https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">0ee167329570a7e37c71678ea85b3c6c0d296a232b45baa2c92d19ab11f9b6dc</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Fri, 04 Dec 2026 00:14:54 +0000</pubDate>
+<description>Why do Facebook and Instagram show different comments to different people and does it matter?</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
+</item>
+<item>
+<title>Three pairs of scissors? How to win at Secret Santa gifting</title>
+<link>https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">4c4c834d357c65f129e2d98e236170e9725ac77664f6409d7a08ad0afb7354b9</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Fri, 04 Dec 2026 00:09:49 +0000</pubDate>
+<description>Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
+</item>
+<item>
+<title>Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</title>
+<link>https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">45661b8941e1b12706b6f60bddd46add7425ab487d6d873e3e65af51b25bfdd4</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 23:02:31 +0000</pubDate>
+<description>The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg" medium="image"/>
+</item>
+<item>
+<title>Your Leadership Brand Is Built on These 5 Everyday Behaviors</title>
+<link>https://www.entrepreneur.com/leadership/how-to-build-a-leadership-brand-people-trust-the-5/504471</link>
+<guid isPermaLink="false">c4f48105948f9e62141e080e8776781783ad1de24811354687ecda0f489efb69</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 23:00:00 +0000</pubDate>
+<description>Your reputation as a leader comes from small actions you repeat, not big moments. Here's how to shape it on purpose and earn lasting trust.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/leadership-behaviors-1226_g2193765041.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/leadership-behaviors-1226_g2193765041.jpg" medium="image"/>
+</item>
+<item>
+<title>The biggest revelations of Jensen Huang's week in Washington</title>
+<link>https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">482ba5973853006486a0b762603ae4b8b6653d57720fd85d3c05ef4ab2a8b52d</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 22:51:27 +0000</pubDate>
+<description>The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg" medium="image"/>
+</item>
+<item>
+<title>Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express</title>
+<link>https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express</link>
+<guid isPermaLink="false">b46ca2caedfddde68a1b1041c3a3d4477f1f0552e5e3777ec97b50623710c1a7</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 22:27:13 +0000</pubDate>
+<description>Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg" medium="image"/>
+</item>
+<item>
+<title>Upbit parent co-founder tenders resignation over regulatory hurdles</title>
+<link>https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles</link>
+<guid isPermaLink="false">bc9853ae3b3e822e972ecaff0059004550cc5b9bcdb01790a388ed37e4314c28</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 22:10:02 +0000</pubDate>
+<description>Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png" type="image/png"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png" medium="image"/>
+</item>
+<item>
+<title>Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report</title>
+<link>https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption</link>
+<guid isPermaLink="false">69ccbb3e306fe137013b26eb390a3a5b334cc0906bd575c7d3c70b40ccdbdfb4</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 22:06:03 +0000</pubDate>
+<description>New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier</title>
+<link>https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier</link>
+<guid isPermaLink="false">f848c9786394d232f864cf0d5295239906c0482877e922b360520e3da939c671</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 21:58:24 +0000</pubDate>
+<description>Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YT6VMM97TM8ZFBSC9ZNZSJ/hi-cryptocurrency-vs-quantum-computing.png" type="image/png"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YT6VMM97TM8ZFBSC9ZNZSJ/hi-cryptocurrency-vs-quantum-computing.png" medium="image"/>
+</item>
+<item>
+<title>Licence fee decision will be made with cost of living in mind, PM says</title>
+<link>https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">88766cab8a0555b31b7bd1d02591563609f7d3c6880c3a3bc25263336e1ac7ae</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 21:29:18 +0000</pubDate>
+<description>Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8101/live/0dffd380-ef39-11f1-8877-c55f6d31b950.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8101/live/0dffd380-ef39-11f1-8877-c55f6d31b950.jpg" medium="image"/>
+</item>
+<item>
+<title>'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections</title>
+<link>https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum</link>
+<guid isPermaLink="false">dad0d65f32205f2c692a56c06fa408cb50b6715e343a84443cd8082ba4bb98d0</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 21:16:02 +0000</pubDate>
+<description>Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/01/brian-armstrong-coinbase-decrypt-style-3-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/01/brian-armstrong-coinbase-decrypt-style-3-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing</title>
+<link>https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades</link>
+<guid isPermaLink="false">e514586dca3fc0e249312eba797467525f4115058bd520ff571634efc570db03</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 21:09:19 +0000</pubDate>
+<description>Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg" medium="image"/>
+</item>
+<item>
+<title>My Princeton Roommate and I Started a College-Admissions Business. Parents Pay Over $25K a Year for Brutal Honesty and a 98% Acceptance Rate.</title>
+<link>https://www.entrepreneur.com/building-a-business/my-princeton-roommate-and-i-started-a-college-admissions-business-parents-pay-25k-a-year</link>
+<guid isPermaLink="false">df8955c09d1da42f34703df50fb281fe2be9efdcb304ec1505974a809ef5ca44</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 21:06:06 +0000</pubDate>
+<description>Jake Williams and co-founder Sekajipo Taplah launched Ivy Brothers as a side hustle in 2021.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/Ivy-Brothers-1226.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/Ivy-Brothers-1226.jpg" medium="image"/>
+</item>
+<item>
+<title>Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI</title>
+<link>https://bitcoinmagazine.com/videos/eric-yakes-understanding-bitcoins-quantum-risk-in-the-age-of-ai</link>
+<guid isPermaLink="false">859a722ca658190ce4995bbfa18d45a5a6bb5bec673169252935f920435a78b8</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 21:00:14 +0000</pubDate>
+<description>▶ Bitcoin Magazine Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI Anthropic and other tech giants are pushing a faster shift to post-quantum security. Epoch Ventures founder Eric Yakes says patience was the right call for Bitcoin: “If we imagine a world where we were hasty and we pushed through some sort of quantum upgrade earlier this year, it may have been highly suboptimal, if not insecure.” He explains why the lattice-signature setback matters and why he thinks “we’re moving in an appropriate pace.” Grab 1 of only 333 The Genesis Book 3rd Anniversary Edition packages now https://store.bitcoinmagazine.com/pages/the-genesis-book-3rd-anniversary Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 00:00 Bitcoin Sells Off as Tech Giants Push Post-Quantum Security 00:27 Quantum Is a Legitimate Conversation, Not a Reason to Fear 01:23 Why Patience on Lattice Signatures Paid Off 02:12 Fear Mongering vs. Legitimate Quantum Risk 03:51 Legacy Coins and the Long-Term Signature Choice 04:51 Investor Sentiment and the Longest Bear Market 07:40 AI Build-Out, Credit Fears and Open-Weight Models 09:04 Open Source vs. Closed AI: Bitcoiners as Freedom Fighters 10:07 AI Black Markets and the Role of Scarce Money 12:21 Individuals vs. Big Tech as AI Spreads 13:24 AI Makes Privacy Cheap 15:00 Maple AI and Private AI as Legal Protection DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
+<enclosure url="https://img.youtube.com/vi/d8YxctCdI6s/hqdefault.jpg" type="image/jpeg"/>
+<media:content url="https://img.youtube.com/vi/d8YxctCdI6s/hqdefault.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks</title>
+<link>https://bitcoinmagazine.com/markets/bitcoin-price-quantum-crypto-stocks</link>
+<guid isPermaLink="false">524bf09178b7e07171041896615f0156cff1bd3da5ff87ba57a1aaa7500957b7</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 20:58:00 +0000</pubDate>
+<description>Bitcoin Magazine Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks The bitcoin price slipped back near $52,000 on Thursday afternoon, giving up a late-morning rebound as fears that AI could weaken the encryption behind bitcoin kept sellers in control. Crypto stocks extended their losses, with Strategy, Coinbase and Strive all down double digits heading into the close. Bitcoin fell as low as $50,910.18 earlier in the day, its lowest level since August 2024, CNBC reported. The slide pushed the global crypto market below $2 trillion in value for the first time since September 2024, Reuters reported, as traders unwound bullish bets. Buyers stepped in for a few hours. The bitcoin price climbed back to around $54,000 by late morning as crypto executives played down the threat, but the bounce didn’t last. By the afternoon, bitcoin price was down about 12% on the day, only modestly above where it traded this morning near $51,100. Encryption warnings keep pressure on the bitcoin price The selling traces back to a Wednesday joint statement from the National Security Agency, the Cybersecurity and Infrastructure Security Agency and the White House cyber office. The agencies said AI firms had disclosed discoveries that “impact the security of some cryptography currently in use,” while adding that the advances “do not present an immediate and widespread threat.” Industry leaders tried to calm the market. Binance co-CEO Richard Teng said at an event in Abu Dhabi that the fears were overblown, while Coinbase CEO Brian Armstrong declared a “code red” to speed up the exchange’s post-quantum work. “This is a short-term sprint,” Armstrong’s memo said. Traders weren’t convinced. Concerns about threats to cryptography have “unsettled the market,” Jayke Kyndrede, senior sales trader at QCP Group, told CNBC , adding there is “no public evidence that this encryption has been broken.” He said bitcoin and ether both rely on elliptic curve cryptography, so “the sector does need to prepare for post-quantum cryptography.” “What has changed is the urgency attached to preparing for a future in which quantum computers become powerful enough to break some of today’s cryptographic techniques,” CoinShares Head of Research James Butterfill told Reuters . WasabiCard CEO Ray Yang said the real quantum threat “still appears years away” and that short-term moves in the bitcoin price are “largely driven by fear.” Strategy, Coinbase and Strive extend losses Strategy (MSTR) fell about 15.6% to near $70.90 in late afternoon trading, after setting a new 52-week low of $69.32 earlier in the session. The company holds 852,500 BTC bought at an average of $75,424 per coin, CNBC noted . With the bitcoin price near $51,900, that stack sits more than 30% below what Strategy paid. Coinbase (COIN) dropped 10.6% to about $96.64, while Circle (CRCL) slid 9.3% to $45.70. Robinhood (HOOD) held up better, slipping 2.6%. Strive (ASST) sank about 19.8% to $11.74, and Twenty One Capital (X</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Slips-Near-52000-as-Quantum-Fears-Sink-Crypto-Stocks.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Slips-Near-52000-as-Quantum-Fears-Sink-Crypto-Stocks.jpg" medium="image"/>
+</item>
+<item>
+<title>Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks</title>
+<link>https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade</link>
+<guid isPermaLink="false">a7ba7c2c53552a41a0d975e1cb31d2c19bcfd2d56a82e20bc3c83b692012ad44</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 20:36:28 +0000</pubDate>
+<description>Zakura’s proposed “Bonsai” signature scheme, which developers reached broad consensus to deploy in December, sent ZEC up 17% even as Bitcoin plunged to a multi-year low on the same quantum fears.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-shutterstock-gID_7.png" type="image/png"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-shutterstock-gID_7.png" medium="image"/>
+</item>
+<item>
+<title>Nvidia CEO tells Senate he believes company’s chips are being smuggled to China</title>
+<link>https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china</link>
+<guid isPermaLink="false">6549e8cbe151fe5c18fe584a91eae43b9249eddfcbdfd7fc7ed89d30cc179e0d</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 20:19:09 +0000</pubDate>
+<description>Jensen Huang defended Nvidia’s export compliance and acknowledged chip smuggling as a senator sought subpoenas for its board members.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png" type="image/png"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png" medium="image"/>
+</item>
+<item>
+<title>Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears</title>
+<link>https://bitcoinmagazine.com/markets/strive-asst-stock-crypto-stocks-crash</link>
+<guid isPermaLink="false">2f057277b5b74305d1bf5ba1cebb8036cfc69bd07ad187ceee62b3e2bb66a49d</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 20:15:00 +0000</pubDate>
+<description>Bitcoin Magazine Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears Shares of Strive (ASST) fell about 20% on Thursday, leading a broad selloff in crypto stocks after bitcoin crashed about 15% on fears that advances in AI and quantum computing could threaten the cryptography that secures it. Strive traded near $11.70 as of 2:57 p.m. ET, down from Wednesday’s close of $14.64. The stock is now about 64% below its 52-week high of $32.08. The bitcoin price fell as low as about $50,900 on Thursday, its lowest level since August 2024, and was trading near $51,300 in the afternoon. The broader market barely moved. The Nasdaq Composite was up about 0.1% and the S&amp;P 500 was down about 0.1% as of 2:57 p.m. ET. The selloff followed a Dec. 2 joint statement from the Office of the National Cyber Director, the NSA and CISA on recent AI-driven advances in cryptographic capabilities. The agencies said the advances “do not present an immediate and widespread threat” to cryptography in use today, but they urged a faster move to post-quantum standards. Bitcoin treasury companies take the hardest hit Strive holds about 43,452 BTC, which makes its stock trade like a leveraged bet on bitcoin. There was no company-specific news behind the drop, Investing.com reported , pointing to Strive’s role as a bitcoin proxy. CNBC had Strive down 18% earlier in the session before the losses deepened into the afternoon. Strategy (MSTR) fell about 17% to $69.54, a new 52-week low, extending a slide that started before the opening bell . The company holds 852,500 BTC bought at an average of $75,424 per coin, which puts bitcoin about 28% below its cost basis. Smaller treasury names fell just as hard. Nakamoto (NAKA) dropped about 21% to $3.06, and Twenty One Capital (XXI) slid about 15% to $3.71. In Tokyo, Metaplanet closed down about 7% at 160 yen. Exchanges, brokers and stablecoins slide Coinbase (COIN) fell about 11% to $96.14, just above its 52-week low of $94.88. The drop came the same day CEO Brian Armstrong declared a “Code Red” to speed up the exchange’s post-quantum work, while saying “there is no immediate threat and Coinbase and cryptocurrency are safe.” Bullish (BLSH) fell about 12% and USDC issuer Circle (CRCL) dropped about 10% . Bakkt (BKKT) lost about 15% , Trump Media (DJT), which holds bitcoin on its balance sheet, fell about 9% , and Galaxy Digital (GLXY) slid about 8% . Brokers and payments companies held up better than Strive and the other treasury firms. Robinhood (HOOD) fell about 4% , eToro (ETOR) and Block (XYZ) each lost about 3%, and Gemini (GEMI) slipped about 2%. GameStop (GME), another bitcoin holder, was down about 1%. Miners split on AI exposure Bitcoin miners were mixed. MARA Holdings (MARA) fell about 10% to $5.73, and Bitdeer (BTDR) dropped about 10% . Hut 8 (HUT) lost about 6% and CleanSpark (CLSK) fell about 5%, as the lower bitcoin price squeezed what miners earn per unit of hashrate. Miners that have built out AI and high-perfo</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/06/Strive-ASST-Holds-19864-BTC-With-No-New-Purchases-Last-Week-Balance-Sheet-Hits-141.7M-Cash-.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/06/Strive-ASST-Holds-19864-BTC-With-No-New-Purchases-Last-Week-Balance-Sheet-Hits-141.7M-Cash-.jpg" medium="image"/>
+</item>
+<item>
+<title>UTXO Management Locks Bitcoin in First Post-Quantum Vault by an Asset Manager</title>
+<link>https://bitcoinmagazine.com/news/utxo-management-locks-bitcoin-in-first-post-quantum-vault-by-an-asset-manager</link>
+<guid isPermaLink="false">16199dcb52018f2283ccb1c3beaa6a7ddcc246541cb455a35a9f3bd58879f63d</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 20:05:42 +0000</pubDate>
+<description>Bitcoin Magazine UTXO Management Locks Bitcoin in First Post-Quantum Vault by an Asset Manager UTXO Management has become the first asset manager to secure bitcoin in a post-quantum vault on Bitcoin mainnet. The firm locked a small amount of bitcoin in the vault and later withdrew it, the company shared with Bitcoin Magazine on Thursday. The transaction used Post-Quantum Bitcoin (PQB), an open-source tool from Fireblocks Labs that launched earlier this week . MARA mined the vault funding and the withdrawal through Slipstream, its private mempool service, which supports the format. The test comes as quantum fears shook the market this week, after federal agencies urged a faster move to post-quantum cryptography. “At UTXO, we take security, and the long-term quantum threat, very seriously on behalf of our clients,” said Daniel Hinton, head of capital markets at UTXO. “We started with a conservative amount of bitcoin to test the technology in real conditions on mainnet. It’s a practical first step while the Bitcoin community works toward a protocol-level solution.” UTXO Management today became the first Asset Manager to secure bitcoin in a post-quantum (PQ) vault on Bitcoin mainnet, locking some BTC and later withdrawing it. The transaction used @FireblocksHQ Post-Quantum Bitcoin (PQB) and @MARASlipstream https://t.co/UVCV3HoLhj — UTXO Management (@UTXOmgmt) December 3, 2026 How the vault works The vault pairs hash-based one-time secrets, which are designed to resist quantum attacks, with a standard signature. UTXO called the format experimental and said it sized the move to the risk, using bitcoin from its own self-custody wallet instead of client or fund assets. UTXO rehearsed on Bitcoin’s testnet4 on the evening of Dec. 2, then completed a full mainnet round trip in three transactions. A deposit confirmed in block 978,531, the vault funding confirmed in block 978,535, and the withdrawal confirmed in block 978,571 at 5:14 a.m. Paris time on Dec. 3. About six hours passed from vault creation to the confirmed withdrawal. Total onchain fees across the three transactions came to about $11.40. The vault funding and withdrawal went through Slipstream because ordinary nodes won’t relay these non-standard transactions. They have to be sent straight to a miner for confirmation. The withdrawal signature took real computing work. It was ground on 65 rented GPU machines in 15 countries over a little more than four hours, at a cost of $13.52, well above PQB’s own $2.93 estimate. UTXO said the overrun came from a first search round that came up empty and pauses that left paid GPUs idle. A break-glass fix, not a protocol change MARA said it doesn’t see private mempools as the long-term answer. “While we don’t believe solutions that depend on private mempools are ideal for Bitcoin’s long-term post-quantum security, we’re glad to see ‘break-glass’ solutions like these while the community waits for a post-quantum upgrade,” said Isabel Foxen Duke, head of MARA Found</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg" medium="image"/>
+</item>
+<item>
+<title>Brandon Green: Bitcoin Faces A “Final Boss” Moment in AI Breaking Cryptography</title>
+<link>https://bitcoinmagazine.com/videos/brandon-green-bitcoin-faces-a-final-boss-moment-in-ai-breaking-cryptography</link>
+<guid isPermaLink="false">93a42db802df47aea49fa87ea442bfd7ce0359a624cee4e902888f68da77e536</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 20:00:30 +0000</pubDate>
+<description>▶ Bitcoin Magazine Brandon Green: Bitcoin Faces A “Final Boss” Moment in AI Breaking Cryptography Brandon Green calls quantum one of Bitcoin’s “final bosses,” the old joke about what happens if all cryptography breaks. He believes Bitcoin is on a path to adapt and come out as one of the few systems truly intact, and the narrative could flip to “a question of where else would you want to hold your money if not in a Bitcoin-secured monetary system?” Square: Get up to $200 off Square hardware when you sign up at http://square.com/go/bmtv ! Offer expires December 31, 2026 at 11:59 pm PST. Offer for $40 off the cost of one Square Stand, $75 off the cost of one Square Terminal, $100 off the cost of one Square Handheld, or $200 off the cost of one Square Register, excluding applicable taxes. Limited to one discount per product type per seller account. Each code is limited to one redemption per account holder. Valid for new Square customers located in the US only. Offer not valid with guest checkout. Square reserves the right to modify, revoke or cancel the offer at any time. Offer cannot be combined with any other coupon. Void where prohibited, not redeemable for cash, and non-transferable. Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 00:00 Tech Giants vs. U.S. Officials on the Quantum Warnings 00:20 Serious, but Not a Panic Moment for Bitcoin 01:07 Bitcoin Has Changed Signatures Before: Taproot and Schnorr 01:42 Satoshi’s Coins and the Legacy Address Question 02:41 2009 Wallets Moved Within Hours of the News 03:44 Move Slowly or Speed Up a Quantum Upgrade? 05:07 Moving Up the Timeline for a Threat to Cryptography 06:38 Was the 13% Drop Rational or Fear of the Unknown? 07:27 The Bear Market Was Already a Post-Quantum Debate 09:46 Don’t Be a Forced Seller 11:07 Quantum Is One of Bitcoin’s Final Bosses 12:07 Where Else Would You Hold Your Money? DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Brandon Green: Bitcoin Faces A “Final Boss” Moment in AI Breaking Cryptography first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
+<enclosure url="https://img.youtube.com/vi/TPhUB-c7XF0/hqdefault.jpg" type="image/jpeg"/>
+<media:content url="https://img.youtube.com/vi/TPhUB-c7XF0/hqdefault.jpg" medium="image"/>
+</item>
+<item>
+<title>Twenty One Capital (XXI) Buys $5 Million of Bitcoin Into Selloff</title>
+<link>https://bitcoinmagazine.com/news/twenty-one-capital-xxi-buys-bitcoin-selloff</link>
+<guid isPermaLink="false">eb5ba0ba36d3de2854e573ce254557d8d53eba9fe31f5c7933375dc5433bc9b7</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 20:00:01 +0000</pubDate>
+<description>Bitcoin Magazine Twenty One Capital (XXI) Buys $5 Million of Bitcoin Into Selloff Twenty One Capital (NYSE: XXI) bought more bitcoin on Thursday as the market crashed to its lowest level in more than two years, adding to its stack while many traders were rushing for the exits. The company announced it purchased 93.59 bitcoin for $5 million, at an average price of about $53,426 per coin. XXI paid for the buy with cash, and the purchase brings its total holdings to approximately 43,935 BTC as of Dec. 3. Bitcoin fell as low as $50,910 earlier in the day, its weakest level since August 2024, after the National Security Agency urged a faster move to post-quantum cryptography and major tech companies backed the push. The selloff pushed the price below the average holder’s cost basis for the first time since 2023. XXI framed the drop as an overreaction. The company said no attack on Bitcoin’s cryptography has been demonstrated and that developers are already working on quantum-resistant upgrades, calling the decline “a short-term reaction to a long-term challenge that Bitcoin will meet.” The drop dragged the global crypto market below $2 trillion, wiping out about $200 billion in value over 24 hours. Yet the joint statement from the NSA, CISA and the Office of the National Cyber Director said recent AI advances “do not present an immediate and widespread threat” to today’s cryptography. ‘Blood in the streets’ Chief Executive Officer Rapha Zagury leaned on an old Wall Street line to explain the timing of the purchase. “As Baron von Rothschild famously said, ‘The time to buy is when there’s blood in the streets.’ Investors like Peter Lynch and Warren Buffett followed that advice and we are doing that today,” Zagury said. “Our long-term conviction in Bitcoin hasn’t changed.” Zagury said the latest selling could reflect fears about superintelligence and quantum computing, and that XXI takes that risk seriously. But he argued that Bitcoin has time to prepare, since developers are “designing and testing post-quantum upgrades in the open, where anyone can propose them, challenge them and improve them.” “That openness is Bitcoin’s advantage, and we expect it to emerge stronger,” he said. “As one of Bitcoin’s largest holders, we have a responsibility to help fund that work, and we intend to.” The company did not say how much it plans to put toward that development work or when. Coins kept away from exposed keys XXI also used the announcement to address how its own coins are stored. Aside from about 88 bitcoin that are being moved, the company said it holds its BTC in addresses whose public keys have not been revealed on the blockchain. That matters because any future quantum attack on Bitcoin’s elliptic-curve signatures would target coins whose public keys are already visible, such as old pay-to-public-key outputs and reused addresses. Fears around those older coins grew Thursday after wallets dormant since 2009 moved 800 BTC overnight. XXI publishes its reserve</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Twenty-One-Capital-XXI-Buys-154-Bitcoin-Its-First-Purchase-of-2026.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Twenty-One-Capital-XXI-Buys-154-Bitcoin-Its-First-Purchase-of-2026.jpg" medium="image"/>
+</item>
+<item>
+<title>Looking for the Right Buyer for Your Business? They May Already Be on Your Payroll.</title>
+<link>https://www.entrepreneur.com/building-a-business/selling-a-business/looking-for-the-right-buyer-for-your-business-they-may-already-be-on-your-payroll</link>
+<guid isPermaLink="false">406e193dd3fd74ce28ccdcf72ff79c5568ec95f58102cfc901c70423600df2e3</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 20:00:00 +0000</pubDate>
+<description>Selling to employees can eliminate the worry that an outsider will make changes undermining or even destroying the legacy you’ve built so carefully.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/right-business-buyer-for-business-1226-g-2295949400.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/right-business-buyer-for-business-1226-g-2295949400.jpg" medium="image"/>
+</item>
+<item>
+<title>Stop Paying the Ad Tax — 5 Ways to Cut Customer Acquisition Cost to Zero</title>
+<link>https://www.entrepreneur.com/building-a-business/stop-paying-the-ad-tax-5-ways-to-cut-customer-acquisition-cost-to-zero</link>
+<guid isPermaLink="false">b09b7395f677ef5dc99b43e426e59a6fbd3f17676eeb12a009d44aed37b78f33</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 19:45:00 +0000</pubDate>
+<description>Tired of rising ad costs? See how smart brands slash customer acquisition costs with the zero-CAC approach, and how you can do the same.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/customer-aquisition-cost-to-zero-1226_g2231513066.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/customer-aquisition-cost-to-zero-1226_g2231513066.jpg" medium="image"/>
+</item>
+<item>
+<title>Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?</title>
+<link>https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly</link>
+<guid isPermaLink="false">85c1d613369be8b2569452f8c39818675bbfca5998fd6b024d67204d779890e2</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 19:38:02 +0000</pubDate>
+<description>A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png" type="image/png"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png" medium="image"/>
+</item>
+<item>
+<title>How to Build a Messaging Framework That Shows Buyers Why They Should Choose Your Product</title>
+<link>https://www.entrepreneur.com/building-a-business/marketing/how-to-build-a-messaging-framework-that-shows-buyers-why-they-should-choose-your-product</link>
+<guid isPermaLink="false">9574af85df2a75e39e00f8208a906be840bd48d8baaf52ce6957def614cd4e03</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 19:30:00 +0000</pubDate>
+<description>Discover how to connect customer pain points, business impacts and product benefits to create messaging that resonates and drives growth.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/messaging-to-connect-to-customers-1226_g2303041178.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/messaging-to-connect-to-customers-1226_g2303041178.jpg" medium="image"/>
+</item>
+<item>
+<title>Coinbase CEO Brian Armstrong Declares ‘Code Red’ on Post-Quantum Protections</title>
+<link>https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum</link>
+<guid isPermaLink="false">5b9930ef3d93107b7cc4a3c179e4ba412b3593a6522d410a3f5bb9f06e2adbd3</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 19:09:51 +0000</pubDate>
+<description>Bitcoin Magazine Coinbase CEO Brian Armstrong Declares ‘Code Red’ on Post-Quantum Protections Coinbase CEO Brian Armstrong has declared a “Code Red” inside the exchange to speed up its work on post-quantum protections, making the effort the company’s top priority a day after a National Security Agency warning helped send bitcoin to a two-year low. Armstrong shared the internal note on X on Thursday. “To be clear, there is no immediate threat and Coinbase and cryptocurrency are safe,” he wrote to staff. “Therefore I’ve decided to call a Code Red to accelerate our work delivering post-quantum protections.” The note points to the NSA advisory released Wednesday, which urged national security systems to move faster toward post-quantum cryptography. The White House and federal cyber agencies said the same day that recent AI-driven discoveries do not present an immediate and widespread threat, but the warning still rattled crypto markets. Armstrong argued the issue reaches well past crypto. Cryptography is “a backbone of online banking, secure messaging, software updates, the signatures that authorize crypto transactions, and so much more,” he wrote, adding that the push toward post-quantum standards “has been coming for 10+ years.” Why Armstrong called the Code Red Armstrong framed the move as a response to perception as much as to the math. “We don’t expect everyone to understand the nuance and implications of these announcements, and it’s imperative we do everything in our power to maximize customer trust and combat FUD,” he wrote. He also left room for the timeline to tighten. “It’s also possible that additional discoveries will be made in the future that shorten the timeline even further,” Armstrong said. The CEO said the majority of the bitcoin Coinbase holds in custody is already quantum resistant because it sits on addresses with undisclosed public keys. A quantum attacker would need to see a public key before trying to derive the private key behind it. Coinbase will work through the end of the year to further protect users’ assets “in the event of a cryptographic degradation,” the note said. Armstrong wrote that the goal is “to set the standard for how financial services protect customer assets as cryptography changes.” Under a Code Red, he explained, teams on the project “can tap anyone on the shoulder, to stop what they are doing, and come join the effort, as it is the company’s top priority.” He called it “a short-term sprint.” Building on work already underway The memo speeds up work Coinbase had already started. In July, the exchange said it was building PQ-CoreKMS, a post-quantum version of the key management system that protects about 99.9% of the assets it custodies. It set a one-year target for an automated post-quantum signing pipeline. Coinbase formed an independent advisory board on quantum computing and blockchain in January. The board published its first assessment in April, and the exchange laid out its proposals for Bitcoin’s t</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/02/Coinbase-CEO-Brian-Armstrong-Addresses-Paper-Bitcoin-Claims-Claims-Bitcoin-ETFs-Are-Fully-Backed.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/02/Coinbase-CEO-Brian-Armstrong-Addresses-Paper-Bitcoin-Claims-Claims-Bitcoin-ETFs-Are-Fully-Backed.jpg" medium="image"/>
+</item>
+<item>
+<title>Scottish Budget 2027-28: What could you be paying in tax?</title>
+<link>https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">20d1187f1b12e9044003c834d13816d688103b4a5887864cdbd38a35e37249be</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 19:07:34 +0000</pubDate>
+<description>A guide to how your tax bill will affected by the latest Scottish government budget.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/24f5/live/ab226950-ef4f-11f1-8981-7532b4bad465.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/24f5/live/ab226950-ef4f-11f1-8981-7532b4bad465.jpg" medium="image"/>
+</item>
+<item>
+<title>AI Agents Made Code Cheap. Here’s How Software Companies Can Still Win.</title>
+<link>https://www.entrepreneur.com/business-news/ai-agents-made-code-cheap-heres-how-software-companies-can-still-win</link>
+<guid isPermaLink="false">7aeefa62cc930b62ead0bdc4d844c7e6d5fce4b280ab1adab8f9a76b202e0a17</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 19:00:00 +0000</pubDate>
+<description>The SaaSpocalypse is real, but it isn’t hitting every tool equally. Here’s how to tell which software is prepping and which is just praying.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-agent-coding-1226_g2291479690.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-agent-coding-1226_g2291479690.jpg" medium="image"/>
+</item>
+<item>
+<title>Your Best Customers May Be Your Biggest Growth Problem. Here’s How to Find Out.</title>
+<link>https://www.entrepreneur.com/building-a-business/your-best-customers-may-be-your-biggest-growth-problem-heres-how-to-find-out</link>
+<guid isPermaLink="false">e06df99d5eb4a7303b073b8776acddcfc4d1fbb7396e458b9e357d96d032cc31</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 19:00:00 +0000</pubDate>
+<description>Your biggest client may be your most profitable, but that doesn’t make them your most valuable. Here’s how to recognize when a great customer becomes a dangerous dependency.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/best-customers-bad-for-growth-1126_g2153401143.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/best-customers-bad-for-growth-1126_g2153401143.jpg" medium="image"/>
+</item>
+<item>
+<title>China seeks to regulate relationships between humans and robots</title>
+<link>https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">3e132c1ef0fc036039ff0ebb0abca9352d15ba961cd8858686e0a08e43f3f280</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 18:53:03 +0000</pubDate>
+<description>The proposed rules aim to stop people falling in love with robots and curb "excessive emotional companionship".</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg" medium="image"/>
+</item>
+<item>
+<title>Crypto stocks plunge as cybersecurity shares rally on AI security fears</title>
+<link>https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears</link>
+<guid isPermaLink="false">328cce0b1f7de62c41eae6f1f5dffcb9de270c64adb886d08937b0311e119330</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 18:49:01 +0000</pubDate>
+<description>Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg" medium="image"/>
+</item>
+<item>
+<title>What Is Lattice-Based Cryptography? Inside Post-Quantum Security</title>
+<link>https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security</link>
+<guid isPermaLink="false">63ee0f0620b9400a6632d128bb37d566492eb0a6ba63bd1ce46b5f71f5542558</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 18:36:02 +0000</pubDate>
+<description>Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2022/11/BLOCKCHAIN-copy-gID_5-pID_2.png" type="image/png"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2022/11/BLOCKCHAIN-copy-gID_5-pID_2.png" medium="image"/>
+</item>
+<item>
+<title>He Dreamed of Opening a Restaurant in the U.S. Then a Serendipitous Encounter and Strategic Concept Led to a $60 Million-a-Year Business.</title>
+<link>https://www.entrepreneur.com/building-a-business/he-dreamed-of-opening-a-restaurant-in-the-u-s-it-led-to-a-60-m-a-year-teleferic-barcelona</link>
+<guid isPermaLink="false">ec0eb7622a08888f4995d356377c77258c3eb5d49682942640b83b6fc18b43a5</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 18:09:25 +0000</pubDate>
+<description>Telefèric Barcelona’s story begins in Spain in 1992.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/Xavi-Padrosa.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/Xavi-Padrosa.jpg" medium="image"/>
+</item>
+<item>
+<title>Trump Media reveals Bitcoin loan terms as sell-off pressures collateral</title>
+<link>https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12</link>
+<guid isPermaLink="false">2a7c7dba303747f48cf17cada46c605105a9445a32210f7ed0d342b4a0c1bb51</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 18:06:57 +0000</pubDate>
+<description>The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB86GCD5H8EDPAHXZ81448/loan-cash-bitcoin.png" type="image/png"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB86GCD5H8EDPAHXZ81448/loan-cash-bitcoin.png" medium="image"/>
+</item>
+<item>
+<title>Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics</title>
+<link>https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move</link>
+<guid isPermaLink="false">087d2fac5c6abf47826de73ad24e8b374a796305e7044e79c9a2e31033f1e698</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 18:04:54 +0000</pubDate>
+<description>Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do with advances in AI.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/08/satoshi-nakamoto-statue-lugano-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/08/satoshi-nakamoto-statue-lugano-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>'There's nothing tangible in this Budget - it's performative empathy'</title>
+<link>https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">cb84d5e535558cf083bbafcc8b6431b603bb0a665684bf92f1fe589cf93f339c</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 18:00:36 +0000</pubDate>
+<description>Scots on a range of incomes react to the Scottish Budget and how it will affect them</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3790/live/ac23f450-ee5e-11f1-b874-cd6f22e3a956.png" type="image/png"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3790/live/ac23f450-ee5e-11f1-b874-cd6f22e3a956.png" medium="image"/>
+</item>
+<item>
+<title>The Hardest Part of Promoting Someone Starts After You Do It. Here’s What They Need From You.</title>
+<link>https://www.entrepreneur.com/leadership/the-hardest-part-of-promoting-someone-starts-after-you-do-it-heres-what-they-need-from-you</link>
+<guid isPermaLink="false">d15c8de38f8495b50c24f2758940e74d2db5ee447592f5947cc6260805d4676d</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+<description>A title confirms that someone earned the chance, but only the first few months show whether they can do the job.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/promoting-someone-1226-g-2292599088.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/promoting-someone-1226-g-2292599088.jpg" medium="image"/>
+</item>
+<item>
+<title>Electricity grid operator boss resigns as government backs fresh leadership</title>
+<link>https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">74482f51809718c09fcf1dbd2d70190e290de8007ca28056c78faf234f4748c8</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 17:49:22 +0000</pubDate>
+<description>The government says it supports the decision by Neso's board that fresh leadership was needed</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg" medium="image"/>
+</item>
+<item>
+<title>What Hollywood’s Rights Fights Can Teach Founders About Building Enterprise Value</title>
+<link>https://www.entrepreneur.com/building-a-business/what-hollywoods-rights-fights-can-teach-founders-about-building-enterprise-value</link>
+<guid isPermaLink="false">800e23848233944b81ad366cd6a484c01d60139b29bcd7b3364aefdb58027533</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 17:30:00 +0000</pubDate>
+<description>A big valuation is not the same as lasting enterprise value. Hello Sunshine's reset offers founders a lesson in owning the assets behind the buzz, and in vetting capital before you sign.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/building-enterprise-value-1226_g2286626540.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/building-enterprise-value-1226_g2286626540.jpg" medium="image"/>
+</item>
+<item>
+<title>Who gets paid when stablecoins reach Jamaica?</title>
+<link>https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica</link>
+<guid isPermaLink="false">86387342e7dc7ff2283bad112a976d6e4d8e26c6d3ed42fad2e938f5fc72f0ab</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 17:21:49 +0000</pubDate>
+<description>Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YD0EF2VBV6X19VM6JZT127/g20-discuss-crypto-in-japan-desk-table-meeting-hand-paper-people67.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YD0EF2VBV6X19VM6JZT127/g20-discuss-crypto-in-japan-desk-table-meeting-hand-paper-people67.jpg" medium="image"/>
+</item>
+<item>
+<title>Warren wants OCC, FDIC, Fed to answer for Indiana bank failure</title>
+<link>https://www.bankingdive.com/news/warren-questions-occ-fed-fdic-bank-failure-united-fidelity-treasury-oig/876303</link>
+<guid isPermaLink="false">8fb4c2e905305764cffd5ca78e94148f4e32911a1eb71206a39eb2111d4b6f74</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 17:17:13 +0000</pubDate>
+<description>The senator wrote the three regulators asking how workforce reductions and tailored supervision may have contributed to the collapse. She also wants Treasury to review the failure of United Fidelity Bank.</description>
+<enclosure url="https://imgproxy.divecdn.com/u4mu2wwDbZgNpBbpyv_AdKarBIU1cRoYbW0c7iuGOCM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjYwMDg4OTc4LmpwZw==.webp" type="image/webp"/>
+<media:content url="https://imgproxy.divecdn.com/u4mu2wwDbZgNpBbpyv_AdKarBIU1cRoYbW0c7iuGOCM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjYwMDg4OTc4LmpwZw==.webp" medium="image"/>
+</item>
+<item>
+<title>Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears</title>
+<link>https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears</link>
+<guid isPermaLink="false">c56faf139a7264d29d9ddda0ee6b479848bd0b319f13a01683722bf81ca83f50</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 16:58:47 +0000</pubDate>
+<description>Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate at levels not seen since the FTX collapse.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels</title>
+<link>https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels</link>
+<guid isPermaLink="false">e940e94a91be3ffdccc212c0cfae9d35f49176e200384870f16fd44bda858a05</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 16:54:43 +0000</pubDate>
+<description>Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB32VY25A3FTE6ASJYQGZF/hi-is-bitcoin-a-hedge-against-inflation-960x640.webp" type="image/webp"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB32VY25A3FTE6ASJYQGZF/hi-is-bitcoin-a-hedge-against-inflation-960x640.webp" medium="image"/>
+</item>
+<item>
+<title>This Week, Crypto Remembered What Its Name Means</title>
+<link>https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means</link>
+<guid isPermaLink="false">c4a11990ada713b05cd59a9fe50c4116afbce5eba8775d7ebff9fb5aec64a05a</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 16:31:02 +0000</pubDate>
+<description>StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/12/eli-ben-sasson-starkware-decrypt-style-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/12/eli-ben-sasson-starkware-decrypt-style-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>USAA pursues physical expansion</title>
+<link>https://www.bankingdive.com/news/usaa-bank-pursues-physical-expansion-branches-military-bases/876270</link>
+<guid isPermaLink="false">e2b8557924dd4bc1c3f3049aa1c8cfa648cdabdacf1986c73cbb926664c44bef</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 15:10:44 +0000</pubDate>
+<description>The service member-focused bank aims to open four to five branches a year on military bases “for the foreseeable future,” an executive said.</description>
+<enclosure url="https://imgproxy.divecdn.com/T6WdFRVlPGwsiQfPsA1LCRpE5LbcyxRrs4T709hoM_E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9IT18tX0dsYXNzX0Rvb3JfRWFnbGUuanBn.webp" type="image/webp"/>
+<media:content url="https://imgproxy.divecdn.com/T6WdFRVlPGwsiQfPsA1LCRpE5LbcyxRrs4T709hoM_E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9IT18tX0dsYXNzX0Rvb3JfRWFnbGUuanBn.webp" medium="image"/>
+</item>
+<item>
+<title>Free Christmas Day lunch for those facing hardship</title>
+<link>https://www.bbc.co.uk/news/articles/c68083x9240ko?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">4ec42bf8940b469a0df3ec83694b2025ee73d138281c47486fa7dbc4c1ac9554</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 15:07:38 +0000</pubDate>
+<description>Little Marrakesh is arranging a free takeaway meal on Christmas Day.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6e76/live/682ac1a0-ef0a-11f1-bd44-5519a705eaf5.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6e76/live/682ac1a0-ef0a-11f1-bd44-5519a705eaf5.jpg" medium="image"/>
+</item>
+<item>
+<title>Tech companies issue urgent call for advanced security over AI threat</title>
+<link>https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">af55a975da928b2d44193f51b1fa090e916b432a6a78dc7bd649d8a1f3a0496b</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 14:55:41 +0000</pubDate>
+<description>Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
+</item>
+<item>
+<title>Sky co-founder resigns as foundation director after liquidity crunch</title>
+<link>https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis</link>
+<guid isPermaLink="false">c863e9bd74b414dc609a082ac59f5fa80d2caaa14fc06656ce2a90aa5aadd0cf</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 14:19:39 +0000</pubDate>
+<description>Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg" medium="image"/>
+</item>
+<item>
+<title>Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base</title>
+<link>https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base</link>
+<guid isPermaLink="false">251c08321e210f3e5087addc6acc01cdf25428992fb7bceb9aab69c3e5b937cf</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 14:01:03 +0000</pubDate>
+<description>Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/07/base-decrypt-style-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/07/base-decrypt-style-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>BCB Bancorp to exit cannabis business</title>
+<link>https://www.bankingdive.com/news/bcb-bancorp-exit-cannabis-business/876248</link>
+<guid isPermaLink="false">287538344fb34309b0ca8b9e5132bede0b9d247deffcbe15e1bf03956df828a6</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 13:59:44 +0000</pubDate>
+<description>The New Jersey-based lender spent 12 years banking cannabis, but CEO Thomas O’Brien said it was “never able to achieve the scale needed” to make the segment “a core part” of the bank’s operation.</description>
+<enclosure url="https://imgproxy.divecdn.com/s8MVAcvgDC05xThymy1ILpM2PMRUBHOU-PbHZT-FJoU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9yR2V0dHlJbWFnZXMtMTgxODQ4NzQ5MS5qcGc=.webp" type="image/webp"/>
+<media:content url="https://imgproxy.divecdn.com/s8MVAcvgDC05xThymy1ILpM2PMRUBHOU-PbHZT-FJoU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9yR2V0dHlJbWFnZXMtMTgxODQ4NzQ5MS5qcGc=.webp" medium="image"/>
+</item>
+<item>
+<title>ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE</title>
+<link>https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape</link>
+<guid isPermaLink="false">bfd99fb67003c3481a7d8c9908fbf8094e660a0f2ca03c279f3bf8a1e65417be</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 13:52:44 +0000</pubDate>
+<description>An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/12/apecoin-decrypt-style-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/12/apecoin-decrypt-style-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Crypto teams set timelines for quantum defenses after NSA warning</title>
+<link>https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning</link>
+<guid isPermaLink="false">39f37bb5e465ab68a0866e9da67239867179cb40426dad0466d50eac51dc362d</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 13:46:01 +0000</pubDate>
+<description>Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y0NATHN2VH7CAS7VR9H3P8/hi-if-quantum-computing-breaks-crypto-what-actually-fails-first-and-why.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y0NATHN2VH7CAS7VR9H3P8/hi-if-quantum-computing-breaks-crypto-what-actually-fails-first-and-why.jpg" medium="image"/>
+</item>
+<item>
+<title>Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now</title>
+<link>https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now</link>
+<guid isPermaLink="false">31ae9d87a164f0f9439177e6ed64279e8e51274ebd3faf883d54d2175aaf0678</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 13:19:41 +0000</pubDate>
+<description>Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>'Christmas arrives' for Alstom with £1.7bn rail deal</title>
+<link>https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">873fa9a5a2665fcf0176cba56430fddf6cbd905fd4537c7b036e075c733a35f7</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 12:36:41 +0000</pubDate>
+<description>Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png" type="image/png"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png" medium="image"/>
+</item>
+<item>
+<title>Bitcoin falls to 28-month low of $52K on quantum, AI security fears</title>
+<link>https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk</link>
+<guid isPermaLink="false">d47f41d0bb46729a6a365c4ad78c094141aeec228daa16f2bae043a3662ca6d0</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 12:02:13 +0000</pubDate>
+<description>Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XSTBK0P99WN4FCZVGDY08E/article-covers-237133-is-bitcoin-mining-still-profitable-btc-miners-winter-and-the-ai-lifeline-960x640.webp" type="image/webp"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XSTBK0P99WN4FCZVGDY08E/article-covers-237133-is-bitcoin-mining-still-profitable-btc-miners-winter-and-the-ai-lifeline-960x640.webp" medium="image"/>
+</item>
+<item>
+<title>Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography</title>
+<link>https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography</link>
+<guid isPermaLink="false">4af12a4ed39f8e2a1dc3610623fc1baf9ddb362f06886fc58d2c0cb50e571b6c</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 11:28:20 +0000</pubDate>
+<description>The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png" type="image/png"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png" medium="image"/>
+</item>
+<item>
+<title>Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy</title>
+<link>https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns</link>
+<guid isPermaLink="false">1e825ae4a457c744219e31eca5a19239d54df5c4c8bdb3d7f1f3e61aeecf75b1</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 11:23:21 +0000</pubDate>
+<description>Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XP9ZGCM1XMYFCJBNHSSHA1/hi-how-a-former-hacker-turned-ceo-believes-quantum-tech-could-quietly-break-bitcoin.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XP9ZGCM1XMYFCJBNHSSHA1/hi-how-a-former-hacker-turned-ceo-believes-quantum-tech-could-quietly-break-bitcoin.jpg" medium="image"/>
+</item>
+<item>
+<title>Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto</title>
+<link>https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto</link>
+<guid isPermaLink="false">b94ba7b6e2e8423d34f9813d47af6f9524e2c9476a52668566011cf3ed13670f</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 11:11:40 +0000</pubDate>
+<description>ALGO rallied against a falling market after U.S. agencies and tech giants urged a faster switch to quantum-resistant cryptography.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/04/algorand-decrypt-style-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/04/algorand-decrypt-style-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker</title>
+<link>https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">1dff0333c380764a48575da2a3d8520e380b27e3808d9742d048478246cf9b42</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 10:18:30 +0000</pubDate>
+<description>The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography</title>
+<link>https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography</link>
+<guid isPermaLink="false">37bbf3cfc2f30220a763404e8436697f37754254d38d9426c9a2446935810ebd</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 10:12:22 +0000</pubDate>
+<description>Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/bitcoin-down-decrypt-style-gID_7.png" type="image/png"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/bitcoin-down-decrypt-style-gID_7.png" medium="image"/>
+</item>
+<item>
+<title>'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping</title>
+<link>https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping</link>
+<guid isPermaLink="false">5b4b5f6f7f92ce5c2de9c52699d61ad5c5221a08e2eca6236424c6bff03746f4</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 09:20:35 +0000</pubDate>
+<description>Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-crime-decrypt-style-02-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-crime-decrypt-style-02-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic, Google, Microsoft join US push for post-quantum cryptography</title>
+<link>https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography</link>
+<guid isPermaLink="false">722d6cc6fc18a30bf37bbce58967cdf26990ed9fa8fd6bbf03143e68812f2b6d</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 09:13:18 +0000</pubDate>
+<description>Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XFP27HEBQ5FD8EB759ZN92/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XFP27HEBQ5FD8EB759ZN92/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin breaks below $56K after NSA urges quantum security upgrade</title>
+<link>https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves</link>
+<guid isPermaLink="false">1b7a5c024a9dd5b84db08ba7b9b2b654adf2f2619334af709cfed9881820298e</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 08:21:03 +0000</pubDate>
+<description>Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XD0YY6KW7S94THPP0FV176/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022-1280x853.webp" type="image/webp"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XD0YY6KW7S94THPP0FV176/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022-1280x853.webp" medium="image"/>
+</item>
+<item>
 <title>Petrol prices fall 16p in November in biggest monthly drop on record</title>
 <link>https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">ad325e30baaa66864c9baae199a887b34304b4e51d2cda7be3bf887b16f4b546</guid>
@@ -13,39 +794,6 @@
 <description>Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg" medium="image"/>
-</item>
-<item>
-<title>'I'm on a low income. This economy's like a bin fire'</title>
-<link>https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">cb84d5e535558cf083bbafcc8b6431b603bb0a665684bf92f1fe589cf93f339c</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 06:39:10 +0000</pubDate>
-<description>Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3790/live/ac23f450-ee5e-11f1-b874-cd6f22e3a956.png" type="image/png"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3790/live/ac23f450-ee5e-11f1-b874-cd6f22e3a956.png" medium="image"/>
-</item>
-<item>
-<title>The risks of selling your gold in 'Wild West' market</title>
-<link>https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">9f4e7274d685202117a23cba8d1570e3017472e15f5b66091d9ab25c4c9a62a4</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 06:24:57 +0000</pubDate>
-<description>A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1cae/live/cf0d8690-ed76-11f1-85fa-2f5ea19ff05f.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1cae/live/cf0d8690-ed76-11f1-85fa-2f5ea19ff05f.jpg" medium="image"/>
-</item>
-<item>
-<title>Here’s what happened in crypto today</title>
-<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
-<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
 </item>
 <item>
 <title>Ex-White House crypto adviser leaves door open to partial CLARITY revival</title>
@@ -59,50 +807,6 @@
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8X6ZWC8GA8E88A2N5BYBEGF/hi-us-crypto-regulation-is-pushing-its-way-to-clarity-act-3.jpg" medium="image"/>
 </item>
 <item>
-<title>US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing</title>
-<link>https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">482ba5973853006486a0b762603ae4b8b6653d57720fd85d3c05ef4ab2a8b52d</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 05:14:35 +0000</pubDate>
-<description>The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg" medium="image"/>
-</item>
-<item>
-<title>How to Find Hidden Business Value Without Starting From Scratch</title>
-<link>https://www.entrepreneur.com/starting-a-business/what-looks-obsolete-today-could-be-the-asset-everyone-wants/505652</link>
-<guid isPermaLink="false">5ad4814b4a03f9365af70ed30c58b1f3f3db81a732ef2a72746e449c0985242c</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 03:00:00 +0000</pubDate>
-<description>Recognizing the value in existing assets can help entrepreneurs make smarter investments, reduce costs and uncover new opportunities for growth.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/hidden-business-value-1126_g2208801603.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/hidden-business-value-1126_g2208801603.jpg" medium="image"/>
-</item>
-<item>
-<title>I Spent $1 Million on a Domain — But Not Every Premium Domain Is a Smart Business Investment. Here’s How to Tell.</title>
-<link>https://www.entrepreneur.com/building-a-business/i-spent-1-million-on-a-domain-but-not-every-premium-domain-is-a-smart-business-investment-heres-how-to-tell</link>
-<guid isPermaLink="false">dd4a65487944bf94394cf853cf5fede50fcdb1646a3ac0ab9c683c2c2805798b</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 02:00:00 +0000</pubDate>
-<description>Premium domains aren't luxury purchases. They're competitive moats, and they’re quietly sitting at the center of some of the most profitable brands in the world.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/domain-names-1226_g2210697751.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/domain-names-1226_g2210697751.jpg" medium="image"/>
-</item>
-<item>
-<title>Your B2B Sales Team Is Missing Key Decision-Makers. Here’s How to Build Credibility and Win More Deals.</title>
-<link>https://www.entrepreneur.com/building-a-business/your-b2b-sales-team-is-missing-key-decision-makers-heres-how-to-build-credibility-and-win-more-deals</link>
-<guid isPermaLink="false">8f9f8a8ba1270979aca0d435d7b9bc8fe5a53d648aa451b9ca02e93deebaf087</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 02:00:00 +0000</pubDate>
-<description>B2B deals depend on more than your sales pitch. Here's how to build credibility with the decision-makers your sales team never reaches.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/b2b-sales-team-1226_g2158599333.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/b2b-sales-team-1226_g2158599333.jpg" medium="image"/>
-</item>
-<item>
 <title>California becomes 14th state to sue Kalshi over sports contracts</title>
 <link>https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts</link>
 <guid isPermaLink="false">0674767264e1e20d35738c63d09a1b863d6c1288abbcec744a39abc548b1a0cb</guid>
@@ -114,6 +818,17 @@
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg" medium="image"/>
 </item>
 <item>
+<title>Hospitals, schools and power plants to be banned from paying hacker ransoms</title>
+<link>https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">07b45413380ff5bf05d9f05195a63929396bd4d20e947f6dcd9ec32c46df4228</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 03 Dec 2026 00:52:38 +0000</pubDate>
+<description>Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg" medium="image"/>
+</item>
+<item>
 <title>Huang's Nvidia comeback sends troubling message to women, tech leaders say</title>
 <link>https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">cd47c0b504039c9d6b2244c34b6778edd873ba54f4c141e94a349f21526ddd09</guid>
@@ -121,8 +836,8 @@
 <category>business</category>
 <pubDate>Thu, 03 Dec 2026 00:31:07 +0000</pubDate>
 <description>The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/067d/live/69e8bf00-ee3e-11f1-83a2-e1dbe21ba024.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/067d/live/69e8bf00-ee3e-11f1-83a2-e1dbe21ba024.jpg" medium="image"/>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6332/live/6ef63660-eeef-11f1-99b6-a35a62fa4264.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6332/live/6ef63660-eeef-11f1-99b6-a35a62fa4264.jpg" medium="image"/>
 </item>
 <item>
 <title>'It used to be against my morals': The young defence entrepreneurs</title>
@@ -143,19 +858,8 @@
 <category>business</category>
 <pubDate>Thu, 03 Dec 2026 00:01:33 +0000</pubDate>
 <description>The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/49cb/live/2d3ac9f0-ee83-11f1-a647-5d854ff6b6ff.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/49cb/live/2d3ac9f0-ee83-11f1-a647-5d854ff6b6ff.jpg" medium="image"/>
-</item>
-<item>
-<title>How I Learned to See Opportunity Where Others See a Problem</title>
-<link>https://www.entrepreneur.com/starting-a-business/how-i-learned-to-see-opportunity-where-others-see-a-problem/505651</link>
-<guid isPermaLink="false">5ff4c5cf914d4d0344dfbe95e4aef97c10b5a7a27791ebc761bbf540150f17f3</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<description>Learning to recognize hidden value, evaluate risk and distinguish fixable problems from fundamental flaws can help entrepreneurs uncover opportunities others overlook.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/business-opportunities-instead-of-problems-1126_g2177950855.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/business-opportunities-instead-of-problems-1126_g2177950855.jpg" medium="image"/>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/795d/live/ab0ee520-eefe-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/795d/live/ab0ee520-eefe-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
 </item>
 <item>
 <title>ApeCoin drops 18% after exploiter turns 1 APE into $9.9M</title>
@@ -167,28 +871,6 @@
 <description>Yuga Labs CEO Michael Figge said the attack has pushed the amount of ApeCoin in circulation past its permanent fixed supply.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8WGK9ZTC311ETKGTX3HQW70/bayc.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8WGK9ZTC311ETKGTX3HQW70/bayc.jpg" medium="image"/>
-</item>
-<item>
-<title>Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear”</title>
-<link>https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear</link>
-<guid isPermaLink="false">ce59ee92b3b40fb38a510f75de4ea9cb0a5bd4c0021421990015ccf9a3c7372f</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 23:00:15 +0000</pubDate>
-<description>▶ Bitcoin Magazine Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear” Why did Bitcoin fall so hard in November? Fundstrat’s Sean Farrell walks through the “Perfect storm of negativity”: the dollar at its highest since March 2025, real yields at cycle highs, three rate hikes priced in, cascading liquidations, tax-loss selling and miners selling Bitcoin. He also explains why November’s record ETF outflows looked like real capitulation. Square: Get up to $200 off Square hardware when you sign up at http://square.com/go/bmtv ! Offer expires December 31, 2026 at 11:59 pm PST. Offer for $40 off the cost of one Square Stand, $75 off the cost of one Square Terminal, $100 off the cost of one Square Handheld, or $200 off the cost of one Square Register, excluding applicable taxes. Limited to one discount per product type per seller account. Each code is limited to one redemption per account holder. Valid for new Square customers located in the US only. Offer not valid with guest checkout. Square reserves the right to modify, revoke or cancel the offer at any time. Offer cannot be combined with any other coupon. Void where prohibited, not redeemable for cash, and non-transferable. Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 00:00 Bitcoin’s Perfect Storm of Negativity 01:41 Record ETF Outflows: Leading or Lagging Signal? 03:06 Stocks Rebound but Credit Stress Remains 04:41 The Big Question: Will AI Spending Pay Off? 05:44 Has Bitcoin Priced In Fed Hikes? The Q1 Pivot Case 07:46 Junk Credit Spreads and Bitcoin’s Gold Correlation 10:42 Strategy’s Preferred Buybacks and MSTR Shareholders 12:59 TeraWulf’s AI Data Centers and the Google Backstop 15:19 Has Bitcoin Found Support? 16:16 Tactical, Medium-Term and 12-Month Views 17:01 Deficits, Debt and Dollar Debasement 17:48 Bitcoin Needs a Plan for Quantum Risk DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear” first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
-<enclosure url="https://img.youtube.com/vi/o6mCf3RduhE/hqdefault.jpg" type="image/jpeg"/>
-<media:content url="https://img.youtube.com/vi/o6mCf3RduhE/hqdefault.jpg" medium="image"/>
-</item>
-<item>
-<title>Your Next Business Opportunity May Be in Your Own Backyard. Here’s How to Find It.</title>
-<link>https://www.entrepreneur.com/starting-a-business/the-best-investment-opportunity-may-be-in-your-own-backyard/505650</link>
-<guid isPermaLink="false">08d6c398c6ecb18173ca7688972a6e69fc03f03e7a9a29ce2bcd0da947d6e5cb</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 23:00:00 +0000</pubDate>
-<description>Your local knowledge can help you uncover overlooked opportunities, gain a competitive advantage and build lasting business value.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/local-knowldge-business-opportunity-1126_g2218920837.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/local-knowldge-business-opportunity-1126_g2218920837.jpg" medium="image"/>
 </item>
 <item>
 <title>OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50</title>
@@ -224,17 +906,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin</title>
-<link>https://bitcoinmagazine.com/videos/redstones-marcin-kazmierczak-wall-st-moving-on-chain-starts-with-bitcoin</link>
-<guid isPermaLink="false">71692bebd43058308303fa276ee363d1b5c1de202d66e1270173065f71c5d882</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 22:09:30 +0000</pubDate>
-<description>▶ Bitcoin Magazine Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin DTCC, BlackRock and Nasdaq are all moving assets on-chain. RedStone’s Marcin Kaźmierczak says “2026 has proven that assets go on chain and can be tokenized,” and “2027 will be mainly about utilization of those assets.” The problem: only 6% of $46 billion in tokenized assets is used as collateral today. SALT Lending: Don’t sell your Bitcoin. Borrow against it. BMTV viewers borrow from 6.99% APR, a half point below SALT’s standard 7.49%. No credit check, no origination fees, no prepayment fees. The original Bitcoin-backed lender, lending against BTC since 2016. GET YOUR BMTV OFFER: https://saltlending.com/bmtv/?utm_source=bmtv&amp;utm_medium=youtube&amp;utm_campaign=bmtv_offer SALT is the official Liquidity Sponsor of BMTV. SALT loans are originated by SALT Lending LLC (f/k/a SALT Master Fund II, LLC), NMLS 1711910. Borrowing against collateral involves risk. Not available in all jurisdictions. Digital currency is not legal tender and is not FDIC or SIPC insured. Terms: https://saltlending.com/terms-of-use/ Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 00:00 Bitcoin’s Worst Month Since 2022 and the Long-Term View 00:35 BlackRock, DTCC and the Tokenized Asset Boom 01:32 What Counts as a Bitcoin-Backed Token? 03:04 Wrapped Bitcoin’s 66x Risk Gap 04:35 DTCC Tokenization and the Future of Wall Street 06:08 Only 6% of Tokenized Assets Are Used as Collateral 07:23 The Nvidia Token Price Gap and Weekend Trading 09:06 Pre-IPO Perps and Thin Weekend Liquidity 10:57 Can Tokenization Unlock Private Credit Liquidity? 12:30 Private Credit and Reinsurance On-Chain in 2027 14:08 CME Futures for AI Chip Rental Prices 15:49 AI Agents: Less Is More DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
-<enclosure url="https://img.youtube.com/vi/FuAZdGEIjUA/hqdefault.jpg" type="image/jpeg"/>
-<media:content url="https://img.youtube.com/vi/FuAZdGEIjUA/hqdefault.jpg" medium="image"/>
-</item>
-<item>
 <title>Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares</title>
 <link>https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares</link>
 <guid isPermaLink="false">a7dd9e927647774b6d8e8a52c9b4fe3650c2b6fe5277ea841823128ae8ac6f7d</guid>
@@ -244,28 +915,6 @@
 <description>The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.png" type="image/png"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.png" medium="image"/>
-</item>
-<item>
-<title>Government confirm 'historic' £1.7bn rail fleet deal</title>
-<link>https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">873fa9a5a2665fcf0176cba56430fddf6cbd905fd4537c7b036e075c733a35f7</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 22:00:36 +0000</pubDate>
-<description>Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png" type="image/png"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png" medium="image"/>
-</item>
-<item>
-<title>FBI Warns Fake European Investors Are Draining Startups’ Crypto</title>
-<link>https://bitcoinmagazine.com/news/fbi-fake-european-investors-startups</link>
-<guid isPermaLink="false">734bc0f7e5fad50cf3a0e0e5d2ba3a79608c1034bae5ba987da426a10bc54289</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 21:50:00 +0000</pubDate>
-<description>Bitcoin Magazine FBI Warns Fake European Investors Are Draining Startups’ Crypto The FBI is warning U.S. technology startups about criminals posing as European venture capitalists who spend months negotiating fake investment deals, then ask founders to prove they hold cryptocurrency and steal it. In a public service announcement dated Dec. 1, the bureau’s Internet Crime Complaint Center called the scheme an “emerging” investment fraud. The FBI said the scammers find targets through publicly available information on investment websites and at investment conferences, then send unsolicited emails offering to fund the company. The fake investors play the long game. Negotiations can run for multiple months, and both sides may sign non-disclosure agreements, contracts, letters of intent or convertible notes before the scammers ask founders to fly to a European city to finalize the deal. A 10% crypto ‘collateral’ check As part of the agreement, the scammers usually ask the startup to validate collateral in cryptocurrency worth at least 10% of the investment, the FBI said. They pitch it as a way to set up an escrow account, show the company has enough liquidity to pay back interest, or cover upfront loan interest or a commission. To prove the funds, founders are told to hand over their private keys, transfer the crypto to a wallet the scammers control, or connect their wallet to a malicious website. The criminals then take the money and cut off all contact. The FBI said the meetings to finalize terms are held in Amsterdam or Barcelona. The fake firms run websites with made-up partnerships, fake awards and generic text, along with biographies the bureau described as “Superintelligence-generated.” When founders question the process, the scammers claim it is simply how business is done in Europe. The bureau also flagged a quieter trick: sending funds to a wallet address with “false markings added to the end of the address,” or routing a victim’s wallet address through a compromised website. Either way, the coins end up out of the founder’s control. Startups, not investors, asked to prove funds The biggest red flag, the FBI said, is that the startup is asked for proof of funds rather than the investor. Real investors routinely review a startup’s finances and may ask for records, the bureau said, but asking for a lump sum to prepay interest or fund escrow “is not standard.” Its advice is basic. Verify investors through third parties, look past letterhead and familiar-looking email addresses, watch for lookalike web domains, and run financial checks to confirm a backer can legally close the deal. Founders who do meet should pick a public place, and be wary of terms that seem “too generous or too good to be true.” For bitcoin holders, the scheme turns self-custody against its users. A private key is the money itself, and sharing it or signing a wallet connection on an unfamiliar site hands over control. Bitcoin also lets an owner sign a message with an address</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/FBI-Warns-Fake-European-Investors-Are-Draining-Startups-Crypto.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/FBI-Warns-Fake-European-Investors-Are-Draining-Startups-Crypto.jpg" medium="image"/>
 </item>
 <item>
 <title>NSA urges immediate shift to quantum-resistant security after AI breakthroughs</title>
@@ -312,17 +961,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-B2-decrypt-style-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>Stop Managing Everyone the Same Way — Here Are 5 Ways to Bring Out the Best in Your Team</title>
-<link>https://www.entrepreneur.com/building-a-business/stop-managing-everyone-the-same-way-here-are-5-ways-to-bring-out-the-best-in-your-team</link>
-<guid isPermaLink="false">56f7749e93a3bfcbb313867e3bec8a5fde63bc8d1816d977735461345085385c</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
-<description>Effective leadership isn't about giving everyone identical treatment. It's about understanding what each person needs to succeed while holding everyone to the same standards.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/managing-for-the-best-team-1226_g2198067789.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/managing-for-the-best-team-1226_g2198067789.jpg" medium="image"/>
-</item>
-<item>
 <title>Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI</title>
 <link>https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai</link>
 <guid isPermaLink="false">4d6247b3609081520d3b33f7570a3532393a020d76dd9a6fd263acc49888435e</guid>
@@ -345,17 +983,6 @@
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VEPWQSVTX3SBTKGWZN8Y63/bank-building-hall-entrance-door-fed-1.jpg" medium="image"/>
 </item>
 <item>
-<title>BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin &amp; Digital Assets</title>
-<link>https://bitcoinmagazine.com/videos/bitgos-ben-choy-gulf-money-very-serious-about-leading-bitcoin-digital-assets</link>
-<guid isPermaLink="false">2520e74ab42c4dec734619400bd47cfd134449369e53e8cb3f71b02fd7d4eb9a</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 20:05:45 +0000</pubDate>
-<description>▶ Bitcoin Magazine BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin &amp; Digital Assets Why are Abu Dhabi and Dubai courting crypto firms? Ben Choy, General Manager for MENA at BitGo, says Gulf institutions treated Bitcoin early on as a “serious sovereign great store of value,” and the region’s goal is bigger than one trade: “the ambition is really to be the center of digital asset activity outside of the US moving forward over the next five to 10 years.” Grab 1 of only 333 The Genesis Book 3rd Anniversary Edition packages now https://store.bitcoinmagazine.com/pages/the-genesis-book-3rd-anniversary Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 00:00 Bitcoin Near $59K: How Is Gulf Money Approaching the Drop? 00:38 A Cyclical Move and a Very Bullish Gulf 01:25 Abu Dhabi’s ETF Stake and the Gulf’s Role in Bitcoin 02:34 Why the Gulf Is Betting on Bitcoin Beyond Oil 03:52 Wells Fargo’s ETF Holdings and How Banks Enter Bitcoin 04:51 How Seriously Is MENA Building Crypto Regulation? 06:00 The UAE as the Jurisdiction of Choice 06:22 Jordan’s Bank Custody Rules and Bank Adoption 07:57 Citi and HSBC Tokenized Deposits in the UAE 09:23 Stablecoins, Remittances and the Gulf Economy 11:29 Why Shipping Companies Might Hold Bitcoin 12:20 From Streamlining Operations to a Bitcoin Treasury DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin &amp; Digital Assets first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
-<enclosure url="https://img.youtube.com/vi/CMceHDr57lo/hqdefault.jpg" type="image/jpeg"/>
-<media:content url="https://img.youtube.com/vi/CMceHDr57lo/hqdefault.jpg" medium="image"/>
-</item>
-<item>
 <title>Metaplanet expands into US as Bitcoin treasury firms face growing pressure</title>
 <link>https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet</link>
 <guid isPermaLink="false">9af260afd76863b369b4c6646024d0c07af3f100cac20bd924fdd634ca425322</guid>
@@ -365,17 +992,6 @@
 <description>Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W03WP8ZZ7T4N79CVDTM84R/hi-ipfs-explained-metaplanet.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W03WP8ZZ7T4N79CVDTM84R/hi-ipfs-explained-metaplanet.jpg" medium="image"/>
-</item>
-<item>
-<title>Don’t Wait for the Crisis — Here’s How to Spot Small Problems Before They Become Big Ones</title>
-<link>https://www.entrepreneur.com/building-a-business/dont-wait-for-the-crisis-heres-how-to-spot-small-problems-before-they-become-big-ones</link>
-<guid isPermaLink="false">334791048e9ac454827bd7dd1d1aefc7e47d4e650c86fc3fe6341f3731c9e1b3</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 19:30:00 +0000</pubDate>
-<description>While other leaders may get comfortable, the best ones stay curious. They listen to others. They ask questions before they have to.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/spot-small-problems-1126_g1200758333.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/spot-small-problems-1126_g1200758333.jpg" medium="image"/>
 </item>
 <item>
 <title>Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence</title>
@@ -411,17 +1027,6 @@
 <media:content url="https://imgproxy.divecdn.com/KulG3cgJI9Ts6y-F_g9Wflea6LdSPXfJqr-GZNKnaUg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Db2luYi5qcGc=.webp" medium="image"/>
 </item>
 <item>
-<title>A Career Setback Doesn’t Have to Define You. Here’s How to Rebuild Your Professional Reputation.</title>
-<link>https://www.entrepreneur.com/building-a-business/a-career-setback-doesnt-have-to-define-you-heres-how-to-rebuild-your-professional-reputation</link>
-<guid isPermaLink="false">c0570facdb214eacd56661a531e9f479dc8f6349270a2c20ac8504563b13e14f</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 18:45:00 +0000</pubDate>
-<description>A career setback doesn't have to derail your growth. Here's how to rebuild trust, restore your credibility and prove your leadership.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/rebuild-career-1126_g2241096653.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/rebuild-career-1126_g2241096653.jpg" medium="image"/>
-</item>
-<item>
 <title>Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules</title>
 <link>https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules</link>
 <guid isPermaLink="false">73f3b141bded78e18a21cc61b4fb7fa7b8835ad361012826d9b2cc4f02dc306d</guid>
@@ -431,17 +1036,6 @@
 <description>Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the process resets, leaving crypto’s rulemakers short-staffed.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png" type="image/png"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Silence Is Not Golden — More Communication Means More Credibility With Your Stakeholders</title>
-<link>https://www.entrepreneur.com/building-a-business/silence-is-not-golden-more-communication-means-more-credibility-with-your-stakeholders</link>
-<guid isPermaLink="false">3f31dec930680872466bf1ba109864c0fe1c6cf214113aa04a487f8e262a3035</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 18:30:00 +0000</pubDate>
-<description>Communicating with stakeholders, even when there’s “no news,” is important because silence in this case is not “golden.”</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/communication-and-credibility-1126_g2270785064.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/communication-and-credibility-1126_g2270785064.jpg" medium="image"/>
 </item>
 <item>
 <title>Frozen USD1 from Binance hack returned to exchange</title>
@@ -464,17 +1058,6 @@
 <description>The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/10/binance-decrypt-style-02-gID_7.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/10/binance-decrypt-style-02-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>White House and NSA Say AI Isn’t an Immediate Threat to Cryptography</title>
-<link>https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat</link>
-<guid isPermaLink="false">f6d735a7de4d825b8d7feb930236c11932dd211033d16726c2a11f830f0260fd</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 17:33:54 +0000</pubDate>
-<description>Bitcoin Magazine White House and NSA Say AI Isn’t an Immediate Threat to Cryptography Three U.S. security agencies said Wednesday that recent artificial intelligence discoveries affecting some of the cryptography in use today do not pose an immediate threat, while also urging companies and the government to upgrade their systems quickly. The White House Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency said in a joint statement that American AI companies had disclosed findings that “impact the security of some cryptography currently in use.” The agencies said their assessment, made in consultation with those companies, is that the advances “do not present an immediate and widespread threat to that cryptography.” The statement did not name any company or algorithm. It arrived two days after Anthropic released a set of theoretical papers on lattice cryptography, the math behind most of the new standards meant to protect data from future quantum computers. NSA calls for faster post-quantum upgrades The agencies paired the reassurance with a warning. “With the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities,” the statement said, using the administration’s term for frontier AI, super intelligence. The NSA went further in a separate release, advising owners, operators and vendors of national security systems to “immediately accelerate” their move to post-quantum cryptography. It said the AI disclosures, along with existing concerns about quantum computing, present “a significant threat” to systems that protect sensitive information, and warned that adversaries are already collecting encrypted data to decrypt later. The agency told operators to inventory their cryptographic dependencies, prioritize quantum-resistant firmware signatures, write its CNSA 2.0 algorithm suite into new purchases and plan to replace older hardware where needed. The joint statement tied the push to Executive Order 14412, which President Donald Trump signed in June to speed the country’s shift to post-quantum cryptography. What Anthropic found Anthropic’s four papers were discovered by an internal research Claude model , according to the company’s GitHub repository, which also holds AI-written formal proofs of the results. The headline paper describes a quantum algorithm that attacks some structured lattice problems faster than earlier methods as key sizes grow very large. Anthropic said the results “do not have practical, real-world consequences for today’s security systems.” Independent researchers told NPR the attack would need a quantum computer far beyond anything that could be built. The repository says the algorithms “are not practical for the parameter sets of ML-KEM and ML-DSA,” two of NIST’s post-quantum standards. Why bitcoin</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/White-House-and-NSA-Say-AI-Isnt-an-Immediate-Threat-to-Cryptography.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/White-House-and-NSA-Say-AI-Isnt-an-Immediate-Threat-to-Cryptography.jpg" medium="image"/>
 </item>
 <item>
 <title>UBS charter process to get a review</title>
@@ -532,28 +1115,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg" medium="image"/>
 </item>
 <item>
-<title>South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday</title>
-<link>https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal</link>
-<guid isPermaLink="false">e7a28e69f6a56e9a4ae6b8f52475a0877ce09a79b7b0eceaa4a3d7b64edb9e62</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 16:10:00 +0000</pubDate>
-<description>Bitcoin Magazine South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday South Korean crypto exchanges will start reporting bitcoin transfers to overseas exchanges and personal wallets to the country’s central bank on Thursday, as a revised foreign exchange law takes effect. Under the amended Foreign Exchange Transactions Act, which takes effect Dec. 3, exchanges that move crypto across borders must report those transfers to the Bank of Korea’s foreign exchange information system. The rule covers transfers between domestic and overseas crypto firms, as well as transfers between domestic exchanges and personal wallets. The Ministry of Finance and Economy said the data will be shared with the National Tax Service, the Korea Customs Service, the Financial Supervisory Service and the Financial Intelligence Unit. The ministry said the goal is to stop people from using crypto to dodge foreign exchange rules and to cut down on illegal transactions. What exchanges must report Each day’s transfers must be reported by 11 a.m. the next business day, according to a Bank of Korea reporting manual obtained by the office of Rep. Park Soo-young of the People Power Party in October. Weekend and holiday transfers can be filed together on the following business day. Reports will include the time of each transaction, the type and amount of crypto, its value in won, fees and details on the sender and recipient. Typical cases include buying bitcoin on a domestic exchange and sending it to an overseas exchange, or withdrawing it to a self-custody wallet. Transfers sent directly from one personal wallet to another, without passing through an exchange, are not covered. Exchanges also have to file monthly reports on each user’s month-end holdings, won-converted balances and flows, due by the 10th of the following month. The manual said dormant accounts, delisted coins and staked assets count toward those balances. The Bank of Korea said in October it was weighing narrowing that balance reporting after exchanges raised concerns about staffing and technical problems. A senior official said the central bank was considering applying the rule only from Dec. 3, rather than reaching back to July 2024. The scale of the data is large. Some 1,272,878 users at Korea’s five largest exchanges had a record of cross-border crypto transfers between July 19, 2024, and Sept. 30 of this year, according to Park’s office. Exchanges warn users Upbit, Korea’s largest exchange, told customers on Wednesday that it will begin sending the Bank of Korea information on cross-border transfers made from Dec. 3, including the identities of senders and recipients and transfer details. The data goes out on the business day after each deposit or withdrawal. The exchange said the reporting is a legal requirement and happens without customers’ separate consent. It added that a transfer falling under the rule does not mean it is illegal or suspicious. The law also creates a new registration cate</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Korea-Starts-Tracking-Bitcoin-Sent-to-Personal-Wallets-Thursday.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Korea-Starts-Tracking-Bitcoin-Sent-to-Personal-Wallets-Thursday.jpg" medium="image"/>
-</item>
-<item>
-<title>Digital Real Estate Launches Extended Appendix As Online Library</title>
-<link>https://bitcoinmagazine.com/bitcoin-books/digital-real-estate-launches-extended-appendix-as-online-library</link>
-<guid isPermaLink="false">e92d69f7d39e278f54690af83fa4349fef27f3c86838d49f7e7ac448ea04fc27</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 15:25:47 +0000</pubDate>
-<description>Bitcoin Magazine Digital Real Estate Launches Extended Appendix As Online Library Leon Wankum, author of the book “Digital Real Estate: How Bitcoin is changing real estate development and investing” has launched a free online archive of the book’s extended appendix on digitalrealestate.org . The complete research base of “Digital Real Estate” is now published online Every source is searchable, filterable by format and chapter, and playable or readable on the page, in English and German, free, with no sign-up. The idea behind the book: as Bitcoin absorbs the monetary premium stored in real estate, the Extended Appendix lets any reader check that thesis source by source. Berlin, November 23, 2026. For decades, real estate has done a second job. Beyond shelter, property became the world’s savings account: because money steadily loses value, wealth flowed into houses and land, and prices came to carry a monetary premium far above what the buildings are worth as places to live and work. Bitcoin challenges that arrangement. Scarcer than any property market and free of tenants, maintenance and borders, digital money is beginning to absorb the premium that inflated real estate. As that premium migrates, property prices should fall back toward their use value, and capital locked in buildings becomes free for productive work. That shift, and what it means for everyone who builds, buys or invests in property, is the big idea behind “Digital Real Estate”. Leon A. Wankum, author of “Digital Real Estate: How Bitcoin is changing real estate development and investing”, today published the book’s Extended Appendix free online at digitalrealestate.org . The appendix collects the complete research base behind the book: all sources across 20 chapters, including podcast episodes, videos, articles and research papers, easily searchable with multiple filter options. Print books freeze their sources in a bibliography. The Extended Appendix turns that valuable data into a living online library optimized for mobile phones, tablets and desktop screens. Readers can move from any claim in the book straight to the interview, talk or paper behind it, and new sources can be added if research evolves. The library expands to over 100 pages. Every source is searchable, filterable by format (podcast, video, article, paper) and by chapter, and playable or readable on the page, free, with no sign-up. “With the extended appendix we provide a free knowledge base for any real estate professional that’s easy to use and provides more context for the book. A book about a field moving this fast requires ongoing maintenance and updates. The Extended Appendix is where Digital Real Estate keeps growing: every source I built on, available to any reader, developer or investor who wants to check the sources and go further.” The launch coincides with the book available in English and the upcoming German edition. Examples: the featured list opens with “How Bitcoin Absorbs the $250 Trillion Real Est</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Digital-Real-Estate-PR.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Digital-Real-Estate-PR.jpg" medium="image"/>
-</item>
-<item>
 <title>Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars</title>
 <link>https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">844fe6b2203b831e28837aecdffda00faf9d6a44cf39bf7f1e17b0fea93c05c2</guid>
@@ -563,17 +1124,6 @@
 <description>Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d2d8/live/c6c3f480-ee19-11f1-83d7-ad6ae28802fd.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d2d8/live/c6c3f480-ee19-11f1-83d7-ad6ae28802fd.jpg" medium="image"/>
-</item>
-<item>
-<title>CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases</title>
-<link>https://bitcoinmagazine.com/markets/coinshares-2027-outlook-bitcoin</link>
-<guid isPermaLink="false">2977f74930e7ffc0ff33215e11236df0fcad8ce0730ed0098c9e3429e9ba2dde</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 15:15:00 +0000</pubDate>
-<description>Bitcoin Magazine CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases CoinShares expects bitcoin to trade broadly between $60,000 and $90,000 in 2027 until inflation is clearly falling, the asset manager said Wednesday, adding that looser monetary policy or renewed buying from the largest holders will be needed to put all-time highs back in play. The forecast leads CoinShares’ annual report, “2027 Outlook: The Monetisation of Digital Finance,” which was shared with Bitcoin Magazine. The Nasdaq-listed firm (CSHR) published the outlook alongside a press release that frames the year around one question: who keeps the revenue when money moves on-chain. The range leaves little room below today’s market. The bitcoin price traded near $59,800 Wednesday morning after slipping under $60,000 on rising Fed rate hike bets. The report notes bitcoin peaked at $126,000 in October 2025 and was still trading near $80,000 at the start of November. The call isn’t new for the firm. CoinShares wrote on Nov. 20 that its outlook assumed bitcoin would spend much of the period between roughly $60,000 and $90,000, and that $60,000 “remains a very important psychological level.” Rate hikes cap the upside “Expectations of further interest rate hikes are likely to constrain Bitcoin’s upside in 2027,” James Butterfill, CoinShares’ head of research, wrote in the report. He said the timing of any relief is “heavily dependent on geopolitical developments.” The Fed turned hawkish in 2026, raising rates for the first time since 2023, with more hikes priced in for the next few months, the report said. That reversal, along with weaker prices, has kept new crypto listings scarce and sent most risk-seeking capital toward AI instead. The base case is that the pressure eases during 2027 as the energy shock fades, inflation cools and the Federal Reserve can resume cautious rate cuts. Renewed shipping disruption could delay that easing, the report warned, while fiscal concerns could keep long-term borrowing costs elevated even as policy rates fall. Butterfill has tied bitcoin to inflation data for months. In the outlook, the team wrote that for bitcoin, “liquidity, real yields and investment flows remain more important” than the timetable for the CLARITY Act. A durable easing of the Iran conflict could lower energy inflation and reduce pressure for higher rates in 2027. Whales and the 2028 halving CoinShares expects limited participation from bitcoin whales, which were “so influential in late 2025 and early 2026,” until the closing months of 2027. That is when the report expects anticipation of the 2028 halving to begin building. “A shift towards easier monetary policy, renewed whale buying or a combination of both could lift prices above this range and bring all-time highs back into contention,” Butterfill wrote. The report also flagged wildcards, including a large U.S. debt buyback program or a collapse in the AI trade. An AI selloff would likely weigh on bitc</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/CoinShares-Sees-Bitcoin-Stuck-Between-60000-and-90000-Until-Inflation-Eases.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/CoinShares-Sees-Bitcoin-Stuck-Between-60000-and-90000-Until-Inflation-Eases.jpg" medium="image"/>
 </item>
 <item>
 <title>OCC’s Gould, FDIC’s Hill weigh in on United Fidelity failure</title>
@@ -588,8 +1138,8 @@
 </item>
 <item>
 <title>EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack</title>
-<link>https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack</link>
-<guid isPermaLink="false">132a4a10e469c416029250e316e4a3b079283d6b4f26757c9966d3fe8609be9c</guid>
+<link>https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack</link>
+<guid isPermaLink="false">5b55848437f2eb96111bea3007ed0d9a817582f612cd78f00a035eeb01fe532e</guid>
 <source>Cointelegraph</source>
 <category>business</category>
 <pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
@@ -605,30 +1155,8 @@
 <category>business</category>
 <pubDate>Wed, 02 Dec 2026 14:48:03 +0000</pubDate>
 <description>The AI minister tells the BBC people should consider having two bank accounts as a precaution.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg" medium="image"/>
-</item>
-<item>
-<title>Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs</title>
-<link>https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs</link>
-<guid isPermaLink="false">eda9a859a45977297b7f37c9a1e24019e942955d82b8f51e5c4f43764f2979cd</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 14:14:00 +0000</pubDate>
-<description>Bitcoin Magazine Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs Congress has sent President Donald Trump a sweeping permitting bill that would make bitcoin miners, AI data centers and other computing sites pay the full cost of the grid power and infrastructure they need, rather than passing it on to households. The House voted 249-176 on Tuesday to accept the Senate’s version of the Bipartisan American Affordability and Jobs Act, or BAAJA, with 202 Republicans, 46 Democrats and one independent in favor. The Senate passed it 62-33 on Nov. 19. Trump has endorsed the bill and is expected to sign it into law. Most of the bill rewrites federal environmental reviews for energy and infrastructure projects. But Section 2107 names cryptocurrency mining as one of four activities that make a facility a “computational load site,” alongside software services, AI training and other data center computing. Sites must connect to the bulk-power system, and computing that only supports some other business is excluded. What the bill requires The bill states it is U.S. policy that computing load owners and operators “bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them, regardless of whether they take the electric service that they request.” Within 90 days of enactment, the Federal Energy Regulatory Commission must revise its 1994 transmission pricing policy and propose a rule. Utilities would charge these customers the embedded cost of the existing grid plus a reasonable share of the cost of new transmission. FERC must issue a final rule within a year, and it would also reset rates for existing customers. The revised policy must also offer a lower transmission cost to customers that choose non-firm service, meaning power that can be cut when the grid is stressed. Many miners already run that way, switching off machines when power prices spike. A new section of the Federal Power Act bars utilities from recovering any of the extra cost of serving a computing site from other customers. That recovery continues even if the site’s owner walks away from its contract early, and utilities must collect financial assurances before building generation, transmission or distribution to serve it. States get new tools as well. They can charge computing sites more than cost and credit the surplus to other customers, auction service to whoever offers ratepayers the most value regardless of queue position, and require sites to bring their own generation. They can also treat miners and data centers as a separate class with less favorable rates than other large industrial users. Those retail rules apply to sites that connect after the bill becomes law, though states can revise earlier arrangements. An earlier draft limited the protections to loads of 20 megawatts or more. The passed text has no size threshold. Pressure on miners Section 2114 directs the Energy Information Adminis</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Congress-Sends-Trump-a-Bill-Making-Bitcoin-Miners-and-Data-Centers-Pay-Their-Grid-Costs.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Congress-Sends-Trump-a-Bill-Making-Bitcoin-Miners-and-Data-Centers-Pay-Their-Grid-Costs.jpg" medium="image"/>
-</item>
-<item>
-<title>Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading</title>
-<link>https://bitcoinmagazine.com/news/malaysia-bitcoin-etf-debut-thin-trading</link>
-<guid isPermaLink="false">0adb148de3ddb17c2da7a5f93aaac331e5f0afa0fb03630e2f8dff3b6441276b</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 14:01:00 +0000</pubDate>
-<description>Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading Malaysia’s first spot bitcoin exchange-traded fund closed its debut on Bursa Malaysia on Wednesday at RM4.22, up 2.4% from its RM4.12 reference price, but only 79,700 units changed hands on the ringgit counter. The Halogen Shariah Bitcoin ETF, which trades as BTCETF-MYR under stock code 0840EA, opened on the Main Market at 10 a.m. local time, Halogen Capital and its custodian BitGo (BTGO) said in a joint release. The ringgit units opened at RM4.18 and traded between RM4.15 and RM4.23 before settling near the high. Day-one turnover came to about RM336,000, or roughly $81,000 at the day’s exchange rate. The U.S. dollar counter, BTCETF-USD under code 0840EB, traded just 500 units, all at the start of the session, and closed unchanged at $1.00. Both lines trade in board lots of 100 units. A small first print The RM4.12 reference reflects the fund’s dollar issue price. Bursa’s listing notice set the initial price at $1.00 per unit, converted at 4.1215 ringgit to the dollar. It shows 4.5 million units on the ringgit counter at listing, worth about RM18.5 million, or $4.5 million. Wednesday’s volume equals about 1.8% of those units. Before the debut, only the fund’s participating dealer, CGS International Securities Malaysia, could subscribe for units through a private placement, The Edge Malaysia reported . Retail buyers got their first chance at 10 a.m. Wednesday. Part of the ringgit gain came from the currency. The ringgit weakened to about 4.16 per dollar by 5 p.m. local time, from 4.12 on Tuesday. At that rate, the RM4.22 close works out to roughly $1.01 a unit, just above the $1.00 issue price, with bitcoin trading near $60,000. Halogen has not published a net asset value or assets under management. Its fund page showed blank fields for both on Wednesday, so it isn’t yet possible to say whether units traded at a premium or a discount to the bitcoin they hold. The prospectus allows up to 1 billion units, a ceiling rather than a target. What investors get The fund invests at least 95% of its net assets in spot bitcoin and tracks the FTSE Bitcoin Index, priced over a one-hour window ending at 5 p.m. Malaysia time. BitGo Bank &amp; Trust holds the coins, Amanie Advisors serves as Shariah adviser and Universal Trustee (Malaysia) Berhad is trustee. It is the first product under the Securities Commission Malaysia’s digital currency ETF framework, introduced in March. Costs run higher than in the U.S. The management fee is capped at 0.60% a year, with up to 0.05% for the trustee, 0.04% for index licensing and 0.15% for sub-custody. Investors also pay brokerage, a 0.03% Bursa clearing fee and stamp duty of RM1 for every RM1,000 traded. “Bitcoin is now part of how many investors build their portfolios, and it merits a place within Malaysia’s capital market,” Halogen founder and CEO Hann Liew said in the release. Liew also pitched the fund to existing holders. Through in-kind</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Malaysias-First-Spot-Bitcoin-ETF-Lists-Wednesday-With-Shariah-Certification-and-a-BitGo-Vault.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Malaysias-First-Spot-Bitcoin-ETF-Lists-Wednesday-With-Shariah-Certification-and-a-BitGo-Vault.jpg" medium="image"/>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/16ea/live/5b796e10-eefc-11f1-a094-5fdc692f3e33.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/16ea/live/5b796e10-eefc-11f1-a094-5fdc692f3e33.jpg" medium="image"/>
 </item>
 <item>
 <title>Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day</title>
@@ -640,17 +1168,6 @@
 <description>Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/11/developer-decrypt-style-gID_7.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/11/developer-decrypt-style-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung</title>
-<link>https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung</link>
-<guid isPermaLink="false">409cf819f752204945a83a28c958c007e9802dd91d38de5452f921c467d4436f</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 13:30:00 +0000</pubDate>
-<description>Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA5NQAN1A2KPNYDA486AAH/brian-jung-trade-secrets.png" type="image/png"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA5NQAN1A2KPNYDA486AAH/brian-jung-trade-secrets.png" medium="image"/>
 </item>
 <item>
 <title>Where will Warren Buffett's billions go?</title>
@@ -675,28 +1192,6 @@
 <media:content url="https://imgproxy.divecdn.com/15rbRaL1QHE6FB6gBXMStwrzyxcOYkf05HJKdl_lKBo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yNjExMjBfVE1MX1RNTF9OV1NMQUxMWUhPVVNFXzA0MjFfTE8uanBn.webp" medium="image"/>
 </item>
 <item>
-<title>At least a fifth of French adults have dabbled in crypto assets, AMF finds</title>
-<link>https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026</link>
-<guid isPermaLink="false">11dbdf3318b88b422201f9f344d30c22d597c2386256401088bec4280a853383</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 12:38:26 +0000</pubDate>
-<description>Current crypto ownership in France has risen to 12%, while nearly a quarter of owners report falling victim to fraud, according to the AMF.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V8QN9SVF1QSHF66E6KZ014/france-crypto-blockchain.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V8QN9SVF1QSHF66E6KZ014/france-crypto-blockchain.jpg" medium="image"/>
-</item>
-<item>
-<title>Dutch cop jailed for stealing crypto using police records</title>
-<link>https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto</link>
-<guid isPermaLink="false">863b9e698893007b0d6cdcf7bc5e0c57c6690b4c9e9eae2a07e6a7a87f6630a3</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 12:13:07 +0000</pubDate>
-<description>The former military police officer used recovery phrases found in police records to steal more than 6,000 euros from a traveler’s wallets.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V9T6YZMP247QF504SAMC10/laundry-washing-crypto-aml-cops-regulation-crime.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V9T6YZMP247QF504SAMC10/laundry-washing-crypto-aml-cops-regulation-crime.jpg" medium="image"/>
-</item>
-<item>
 <title>FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams</title>
 <link>https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams</link>
 <guid isPermaLink="false">080e8c44a4f79de0598fe8757a08eb77e4df50244bab5d8c73fbd95071b8b658</guid>
@@ -714,20 +1209,9 @@
 <source>Banking Dive</source>
 <category>business</category>
 <pubDate>Wed, 02 Dec 2026 11:10:00 +0000</pubDate>
-<description>Chief Growth and Marketing Officer Vineet Mehra shares early results from the fintech company’s in-housing push, plus broader forecasts for the industry.</description>
+<description>Chief Growth and Marketing Officer Vineet Mehra shares early results from the fintech’s in-housing push, plus broader forecasts for the industry.</description>
 <enclosure url="https://imgproxy.divecdn.com/tp64p4fbMIyp_OIeGwAkY0tAiFXaKkqIoDSLBpMpic8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DaGltZV9UVkNfc3RpbGxfbm9fbG9nby53ZWJw.webp" type="image/webp"/>
 <media:content url="https://imgproxy.divecdn.com/tp64p4fbMIyp_OIeGwAkY0tAiFXaKkqIoDSLBpMpic8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DaGltZV9UVkNfc3RpbGxfbm9fbG9nby53ZWJw.webp" medium="image"/>
-</item>
-<item>
-<title>Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data</title>
-<link>https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant</link>
-<guid isPermaLink="false">28bff3489f0c0bc7b7978c2ee9497b8f8d542e4a8458182465b828d53fba2e80</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 11:05:55 +0000</pubDate>
-<description>Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V37YN9PM76S641XK17PM3E/hi-what-is-segwit-explained2-960x640.webp" type="image/webp"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V37YN9PM76S641XK17PM3E/hi-what-is-segwit-explained2-960x640.webp" medium="image"/>
 </item>
 <item>
 <title>OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress</title>
@@ -741,39 +1225,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Trump-backed World Liberty faces OCC review over USD1 depeg</title>
-<link>https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny</link>
-<guid isPermaLink="false">eb422def1ed14ce265631ba028ff8b72439faed2a64afdf2dce981fb945343ea</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 10:32:23 +0000</pubDate>
-<description>The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TYXMZEPKM8C6KMMG8YBNJV/trump-and-stablecoin-coming-through.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TYXMZEPKM8C6KMMG8YBNJV/trump-and-stablecoin-coming-through.jpg" medium="image"/>
-</item>
-<item>
-<title>How community supermarkets are a vital 'stop gap'</title>
-<link>https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">c02d8c8775ef589c4b69c6e5681a70729e639636f9035f24acf74414474fd51b</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 10:17:35 +0000</pubDate>
-<description>The county could get more community supermarkets to help people navigate the cost of living.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4377/live/e3154340-ed89-11f1-99b6-a35a62fa4264.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4377/live/e3154340-ed89-11f1-99b6-a35a62fa4264.jpg" medium="image"/>
-</item>
-<item>
-<title>Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs</title>
-<link>https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95</link>
-<guid isPermaLink="false">90d5a3c7c663563c10b4c68c8df494f8a50d9f9cd342d08a0b9806620bea6f1f</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 09:51:47 +0000</pubDate>
-<description>Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg" medium="image"/>
-</item>
-<item>
 <title>Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96</title>
 <link>https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">f87c55ddab5bd833e1e9d4a39714fa212af91692e267b0e73e6004d15e1d61e0</guid>
@@ -783,17 +1234,6 @@
 <description>Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6371/live/ac15eec0-ee57-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6371/live/ac15eec0-ee57-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
-</item>
-<item>
-<title>Bitcoin ETF outflow streak nears record as holders face 25% losses</title>
-<link>https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses</link>
-<guid isPermaLink="false">72c00e5091c7656e50f663f358d75e55e732c1264ba2f099bb60c00eae7903f1</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 08:32:09 +0000</pubDate>
-<description>US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchange-traded-funds.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchange-traded-funds.jpg" medium="image"/>
 </item>
 <item>
 <title>Warren Buffett: Not your average billionaire</title>
@@ -807,17 +1247,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8261/live/89ee64f0-ee37-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
 </item>
 <item>
-<title>New York judge bars Kalshi from offering sports contracts to under-21s</title>
-<link>https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s</link>
-<guid isPermaLink="false">bdaea3e143c338c207e4eb506666d1aec3ba77645b3be5b8c1a25e6c3fa0270b</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 04:57:34 +0000</pubDate>
-<description>The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg" medium="image"/>
-</item>
-<item>
 <title>Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy</title>
 <link>https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">ad347817a1433584deb9f79ea6651b5ae75c085fe8789496160eae7ea673327e</guid>
@@ -827,17 +1256,6 @@
 <description>The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png" type="image/png"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png" medium="image"/>
-</item>
-<item>
-<title>Amazon enters open-weight AI race with first frontier model, Ergo</title>
-<link>https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo</link>
-<guid isPermaLink="false">642cd0e050ccfdb4ecbf84bb4994a893daaa03bcd930cb0071098bc1f8506330</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 01:42:59 +0000</pubDate>
-<description>Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8T632W74DJM1ZHC9JVWEEKZ/hi-will-ai-talent-marketplaces-replace-traditional-employment-models2.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8T632W74DJM1ZHC9JVWEEKZ/hi-will-ai-talent-marketplaces-replace-traditional-employment-models2.jpg" medium="image"/>
 </item>
 <item>
 <title>Could hackers take control of your car?</title>
@@ -862,17 +1280,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9b67/live/247d19d0-ede8-11f1-8f7f-9f802976b4bc.jpg" medium="image"/>
 </item>
 <item>
-<title>Warren Buffett, billionaire investor and Berkshire icon, dies at 96</title>
-<link>https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96</link>
-<guid isPermaLink="false">8ea8118bfee6eec9470c7c596bb73c274c1291c9052d5cc043ad0f507f560dcb</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 23:23:33 +0000</pubDate>
-<description>Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SY3M9X109BKKNTB24XM8S0/buffett2.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SY3M9X109BKKNTB24XM8S0/buffett2.jpg" medium="image"/>
-</item>
-<item>
 <title>OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans</title>
 <link>https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans</link>
 <guid isPermaLink="false">96840dd58ddf4c9420b325a6136c7789ea7cec0d77918af2da5a28adfed9eb5a</guid>
@@ -884,17 +1291,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/08/Open-AI-decrypt-style-01-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date</title>
-<link>https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date</link>
-<guid isPermaLink="false">0616e8fca9a76f985e0e303b407bb278598f4ec643ed1060fee61e6509518f2d</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 22:25:41 +0000</pubDate>
-<description>While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SSJN3M09RG3S8SJ9YWDDNX/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-1.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SSJN3M09RG3S8SJ9YWDDNX/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-1.jpg" medium="image"/>
-</item>
-<item>
 <title>Discount retailer Poundstretcher up for sale, boss tells staff</title>
 <link>https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">5e246c9f10a09020c5d643f4e2f2bf0889c3658049df812929c0794aa712ba86</guid>
@@ -904,17 +1300,6 @@
 <description>The discount chain has been put on the market just days after the collapse of rival Poundland.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8e83/live/06286bc0-ed8d-11f1-97fd-45a1fb62e199.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8e83/live/06286bc0-ed8d-11f1-97fd-45a1fb62e199.jpg" medium="image"/>
-</item>
-<item>
-<title>Binance admits delay in firing executive over suspicious transfers</title>
-<link>https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers</link>
-<guid isPermaLink="false">531ae29639ff2b98e754a52a73e48a07c4281a223d61f21f5253596915e4cbb0</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 22:13:01 +0000</pubDate>
-<description>The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-stocks-1.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-stocks-1.jpg" medium="image"/>
 </item>
 <item>
 <title>Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding</title>
@@ -950,17 +1335,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/08/binance-decrypt-syle-01-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?</title>
-<link>https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation</link>
-<guid isPermaLink="false">d38673f9bbdc8c7a308ee20faa3767ca15b065ce62d183e4b22bcb9fccb0f3f5</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 20:23:20 +0000</pubDate>
-<description>Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2TJB7047S01XKJY4FWVJGEK/judge-hammer-regulation-cftc-2.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2TJB7047S01XKJY4FWVJGEK/judge-hammer-regulation-cftc-2.jpg" medium="image"/>
-</item>
-<item>
 <title>Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking</title>
 <link>https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking</link>
 <guid isPermaLink="false">dd346dc58fe1aff2f5b0304f9426c9c6e560561019897c59426d741f44ad3740</guid>
@@ -983,17 +1357,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/07/malware-code-decrypt-style-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Cypherpunk brings Zcash mining home with $8M data center deal</title>
-<link>https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal</link>
-<guid isPermaLink="false">3df9be6ed76d313599107732c27d2e2b15515dc4b108b260657058a47baa1a52</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 19:26:48 +0000</pubDate>
-<description>The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg" medium="image"/>
-</item>
-<item>
 <title>Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models</title>
 <link>https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models</link>
 <guid isPermaLink="false">b59f35929c78922e439e69d57921166b3b49bacbef57e3faf8b819954f56afd7</guid>
@@ -1003,28 +1366,6 @@
 <description>The chipmaker is preparing a new generation of open AI models designed to compete with leading Chinese alternatives, promising faster performance and lower operating costs for businesses deploying autonomous AI agents.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/09/nvidia-logo-decrypt-style-01-gID_7.png" type="image/png"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/09/nvidia-logo-decrypt-style-01-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Nvidia CEO faces closed-door congressional panel over China security concerns</title>
-<link>https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns</link>
-<guid isPermaLink="false">faf4bbce1540feffbdb8c6e83b6fda412238c01d527ccccef3b3e057bc32a432</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 17:19:37 +0000</pubDate>
-<description>Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png" type="image/png"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png" medium="image"/>
-</item>
-<item>
-<title>Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high</title>
-<link>https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high</link>
-<guid isPermaLink="false">dd34bb07fc8865d8308dc30c2c75e47ba1fa5aedeb13d58d46d86fc41bb7815b</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 17:09:16 +0000</pubDate>
-<description>Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x640.webp" type="image/webp"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x640.webp" medium="image"/>
 </item>
 <item>
 <title>Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life</title>
@@ -1038,39 +1379,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>Washington state credit union to buy Arizona bank</title>
-<link>https://www.bankingdive.com/news/washington-state-credit-union-to-buy-arizona-bank/876013</link>
-<guid isPermaLink="false">94fd60e02ea9d7834b0cfa19e9d6379030496e8d7e89e82e0bc6949c07b8e124</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 16:59:11 +0000</pubDate>
-<description>Peak Credit Union’s proposed purchase of Southwest Heritage Bank marks the 12th bank acquisition by a credit union announced in 2026 – and the sixth since late September.</description>
-<enclosure url="https://imgproxy.divecdn.com/aGLYYXgkjlJXe5kfQmfoj7L7VMWn_SZhuNsEMPcBhYE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAxODE0OTkwLmpwZw==.webp" type="image/webp"/>
-<media:content url="https://imgproxy.divecdn.com/aGLYYXgkjlJXe5kfQmfoj7L7VMWn_SZhuNsEMPcBhYE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAxODE0OTkwLmpwZw==.webp" medium="image"/>
-</item>
-<item>
-<title>Below-inflation public sector pay would be a 'disgrace', union says</title>
-<link>https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">4a5461ba127f89fbfedd7b88d1fd86d8be498ac5d03659a563e9ddbd0f4ae458</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 16:46:54 +0000</pubDate>
-<description>The Treasury has warned government departments against offering more than they can afford next year.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7f2f/live/b603a640-ed38-11f1-bcdc-3d2bc943d843.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7f2f/live/b603a640-ed38-11f1-bcdc-3d2bc943d843.jpg" medium="image"/>
-</item>
-<item>
-<title>EverBank-WaFd deal gets OCC nod</title>
-<link>https://www.bankingdive.com/news/everbank-wafd-deal-occ-approval/876010</link>
-<guid isPermaLink="false">046dd397f50a0b5ff3531f948d8905ac11e40fd313c9041a61b1c0d53f7343cc</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 16:36:17 +0000</pubDate>
-<description>The agency signed off on the year’s third-largest banking tie-up 47 days after receiving the application, furthering the rapid turnaround in deal approval under Trump-era regulators.</description>
-<enclosure url="https://imgproxy.divecdn.com/2c6IJnuRoqTVVpnYLd85z_RHECuSCJA2rUW6z10x6-8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjA4Mjg3OTgwX2VVM0FFTkUuanBn.webp" type="image/webp"/>
-<media:content url="https://imgproxy.divecdn.com/2c6IJnuRoqTVVpnYLd85z_RHECuSCJA2rUW6z10x6-8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjA4Mjg3OTgwX2VVM0FFTkUuanBn.webp" medium="image"/>
-</item>
-<item>
 <title>Inside The Community Racing to Port GTA 6 to PC</title>
 <link>https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc</link>
 <guid isPermaLink="false">39887617006cbe7c5bfd12f0200b0ea1279c43aa8bffa13f0fd1b96dc6f37f2e</guid>
@@ -1080,17 +1388,6 @@
 <description>Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC, where the memes never stop.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/12/grand-theft-auto-6-gta-vi-decrypt-style-04-gID_7.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/12/grand-theft-auto-6-gta-vi-decrypt-style-04-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Airwallex creates chief AI post</title>
-<link>https://www.bankingdive.com/news/airwallex-creates-chief-ai-post/876007</link>
-<guid isPermaLink="false">d8054d3f559350b58a6ac5dacac9c6d2d7a6748ed848c50deaf845a2fb3c5e6a</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 15:27:00 +0000</pubDate>
-<description>The business payments and finance firm is tasking Lance Co Ting Keh with expanding artificial intelligence capabilities across its software products.</description>
-<enclosure url="https://imgproxy.divecdn.com/UN-NWBSdrKCqQbJi5o5ISCmKIsHenVipOT1KR2Bb9B0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA1NDIyODU0LmpwZw==.webp" type="image/webp"/>
-<media:content url="https://imgproxy.divecdn.com/UN-NWBSdrKCqQbJi5o5ISCmKIsHenVipOT1KR2Bb9B0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA1NDIyODU0LmpwZw==.webp" medium="image"/>
 </item>
 <item>
 <title>Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade</title>
@@ -1115,83 +1412,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg" medium="image"/>
 </item>
 <item>
-<title>ECB digital euro initiative draws interest from 130 institutions</title>
-<link>https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone</link>
-<guid isPermaLink="false">aad0158c06c48b2388cbfa297f4bc12d0c0e2474749909252671bc038ef616e1</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 13:53:35 +0000</pubDate>
-<description>ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RX59XNMEVDFTDNN86610AJ/regulations-eu-europe-stablecoin.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RX59XNMEVDFTDNN86610AJ/regulations-eu-europe-stablecoin.jpg" medium="image"/>
-</item>
-<item>
-<title>Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe</title>
-<link>https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe</link>
-<guid isPermaLink="false">9fe1b1099c1b71b0ae87b17dab527239245a90f9fc2de47d140a3ca6213f33b4</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 13:21:13 +0000</pubDate>
-<description>The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware</title>
-<link>https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware</link>
-<guid isPermaLink="false">854fa24b268764697248ebdd598d3b891b93d9291bf183009b2fcf1e9300b425</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 13:14:14 +0000</pubDate>
-<description>The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K</title>
-<link>https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k</link>
-<guid isPermaLink="false">b241bfcec1c1cc2ec2a3dca4eeb15cc4298a3ce1536334f52c30bc43853b73b5</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 11:50:50 +0000</pubDate>
-<description>More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects</title>
-<link>https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">9cabf9024c2038c9f5db39a18ac4275d012b930ab1f0f3be03f4a90563092540</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 11:49:59 +0000</pubDate>
-<description>More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f88/live/1df77830-ed75-11f1-99b6-a35a62fa4264.png" type="image/png"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f88/live/1df77830-ed75-11f1-99b6-a35a62fa4264.png" medium="image"/>
-</item>
-<item>
-<title>Thames Water's lenders submit last ditch rescue plan</title>
-<link>https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">9d0347110d12c0dcf1845f8b37eb212ed2ddcbd4b6e4f2f5f55966a224c1586b</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 10:46:08 +0000</pubDate>
-<description>The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7671/live/8aad8a00-ece9-11f1-bea7-dbdff43ac2cf.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7671/live/8aad8a00-ece9-11f1-bea7-dbdff43ac2cf.jpg" medium="image"/>
-</item>
-<item>
-<title>Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining</title>
-<link>https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining</link>
-<guid isPermaLink="false">32d2b1faedcbe2366fd0084b4d6075d612a16ccb5c858825fb25d7d3756b5ac6</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 10:28:51 +0000</pubDate>
-<description>Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Jail-cell-2-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Jail-cell-2-gID_7.png" medium="image"/>
-</item>
-<item>
 <title>How Nvidia became a money-making machine worth trillions</title>
 <link>https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">7597a6bf36f05f67fd0a0e48fd9c527a6e99e7491305fdb5f40870644b65a86c</guid>
@@ -1201,193 +1421,6 @@
 <description>In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png" type="image/png"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png" medium="image"/>
-</item>
-<item>
-<title>Anthropic says it has found theoretical weaknesses in encryption technology</title>
-<link>https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">f7b72fdc559fb7776b2f503f19d6d9e670227d4679c1fb77c2a7824c119f1042</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 08:40:34 +0000</pubDate>
-<description>It says the results do not have consequences for today’s security systems but raise questions about the future of online security.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fdf8/live/2064c550-ed8e-11f1-99b6-a35a62fa4264.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fdf8/live/2064c550-ed8e-11f1-99b6-a35a62fa4264.jpg" medium="image"/>
-</item>
-<item>
-<title>US issues rare warning over risks of doing business in China</title>
-<link>https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">d1cd9fef6aafa961117e95bc3f6d72681ccaf03d41b3e18129ce5113080fceef</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Tue, 01 Dec 2026 01:55:03 +0000</pubDate>
-<description>The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png" type="image/png"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png" medium="image"/>
-</item>
-<item>
-<title>Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features</title>
-<link>https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures</link>
-<guid isPermaLink="false">29f6c0df711419a76c9afbd32368d2f9bd0656b0c77e2b7da02290f363a425ee</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 23:26:02 +0000</pubDate>
-<description>A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-pixel-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-pixel-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet</title>
-<link>https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets</link>
-<guid isPermaLink="false">9cf7abfabac9b6ae915e31b79f9666d97a9bc5b4ec00aa146a7e79b48ff3b2d4</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 22:46:03 +0000</pubDate>
-<description>Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-12-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-12-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky</title>
-<link>https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats</link>
-<guid isPermaLink="false">3f9392a85549a9862e7b90c05df066b78aaf4ba295f053d12c2acc88dbca6a0c</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 22:19:34 +0000</pubDate>
-<description>The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI</title>
-<link>https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai</link>
-<guid isPermaLink="false">05ed7a4f74dfe2a5f80e9b61ad6546a723edcf29ffe0e9ff5949a71a8b89a0a3</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 21:26:02 +0000</pubDate>
-<description>The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November</title>
-<link>https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes</link>
-<guid isPermaLink="false">c4d981d2fcac3d650ef4eead6c74d50be90caa396b4139c66f9696674ae4bd34</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 20:26:02 +0000</pubDate>
-<description>Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship</title>
-<link>https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship</link>
-<guid isPermaLink="false">3f33ffe30a774503691f54b4908dcab898e35f181bed88b0d9a110c4b738a6f1</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 19:36:02 +0000</pubDate>
-<description>Called CircumVolve, the system uses AI agents to probe national internet filters and “evolve” workarounds in minutes—tested against real censors in China, Iran, Pakistan and Kazakhstan.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-09-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-09-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile</title>
-<link>https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile</link>
-<guid isPermaLink="false">cc9021fd9022bdaab944b1e862d4b5f39944bd609d299bc32a3b926c7594b808</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 18:48:50 +0000</pubDate>
-<description>The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-4-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-4-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>East Midlands Railway to enter public ownership in May</title>
-<link>https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">18b616802817d0407b446e9e5174dd3b6170c3cf2c717729496444c34b41a55e</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 18:28:22 +0000</pubDate>
-<description>The transfer comes as part of the government's programme to move passenger rail services into public ownership.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/98ac/live/9160add0-c3e7-11f1-bc2e-018d645d8d21.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/98ac/live/9160add0-c3e7-11f1-bc2e-018d645d8d21.jpg" medium="image"/>
-</item>
-<item>
-<title>Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked</title>
-<link>https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked</link>
-<guid isPermaLink="false">85932b703cd730035b09d2fab0886122b74b909d0c301ac46288b7420434aa56</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 17:46:02 +0000</pubDate>
-<description>Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result doesn’t threaten Bitcoin or Ethereum.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets</title>
-<link>https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets</link>
-<guid isPermaLink="false">6faf1ecd74f8086a4d452f9e27980be96b9ad8ff0a5281e406c7da1a37b26ae9</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 17:11:58 +0000</pubDate>
-<description>Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-01-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-01-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says</title>
-<link>https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography</link>
-<guid isPermaLink="false">2a15725c89f23268f076cb008c88e03db12dc1252d8dc0dc4d36c6b0a8511f8b</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 16:36:27 +0000</pubDate>
-<description>Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable</title>
-<link>https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable</link>
-<guid isPermaLink="false">4fea660faa84089ffc6ff663fc835077ddf57df32c531d775432589222bec9dc</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 16:07:17 +0000</pubDate>
-<description>A new build called ReVIctory has vibe coders saying a playable GTA 6 on PC is close, despite Take-Two's takedown spree.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-vi-gta-vi-gta-6-decrypt-style-02-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-vi-gta-vi-gta-6-decrypt-style-02-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Chancellor to advise households to consider fixing energy prices ahead of January increase</title>
-<link>https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">bdc18cf4bb158701cb5cc43cc07761268ed26f4e8644682dc9274f4868ad3f8e</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 15:11:54 +0000</pubDate>
-<description>John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg" medium="image"/>
-</item>
-<item>
-<title>Three questions facing Nvidia's Jensen Huang as he appears before Congress</title>
-<link>https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">9491479373814c2c8e37b83f5f035c45ef8ce4d18a1c4e258ec94ed0a5b22aef</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 10:17:10 +0000</pubDate>
-<description>The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/faf2/live/3afcf8f0-ed2b-11f1-9d8e-95de2b0bfcb5.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/faf2/live/3afcf8f0-ed2b-11f1-9d8e-95de2b0bfcb5.jpg" medium="image"/>
-</item>
-<item>
-<title>Should I fix my energy bill? Four things to consider as prices soar</title>
-<link>https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">ea4a6f618532f78942b9066faaec437098432ea2a8f10fce9c5ac9c81cf5eaf7</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Mon, 30 Nov 2026 10:13:20 +0000</pubDate>
-<description>Household energy bills are about to increase but there are ways to keep a lid on your expenditure.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg" medium="image"/>
 </item>
 <item>
 <title>Why a bottled water scare has exposed India's struggle for safe drinking water</title>

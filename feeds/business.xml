@@ -4,6 +4,72 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat</title>
+<link>https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat</link>
+<guid isPermaLink="false">50827b2ef8d4b5e55c4ac476855ac4af6ca90a27a413f5a7d3c80449d9fa56a9</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Sat, 05 Dec 2026 19:48:22 +0000</pubDate>
+<description>Bitcoin Magazine Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat Anthropic and OpenAI said on Saturday that weaknesses their AI models found in some of the cryptography protecting the internet “aren’t an immediate threat to the public,” a statement that briefly pushed bitcoin back toward $45,000 after a week of quantum-fueled selling. In a joint statement posted on both companies’ websites at about 12:21 p.m. ET, the labs said their researchers found the flaws separately while testing unreleased models. “The weaknesses are in the underlying mathematics and have always existed,” they wrote. “These findings do not affect NIST’s post-quantum standards.” Neither company named the affected algorithms or said whether the elliptic curve signatures that secure bitcoin are among them. Anthropic and OpenAI said they have restricted access to the findings and “are not publishing our methods or exact discovery timelines.” Statement follows the Dec. 2 government warning Both companies said they promptly reported the weaknesses to the U.S. government and consulted with officials “on what to disclose and when.” The statement said the government referred to these discoveries in its Dec. 2 announcement, when the NSA urged agencies to speed up their move to quantum-safe encryption. That same day, the NSA, CISA and the White House’s Office of the National Cyber Director said the recent advances “do not present an immediate and widespread threat” to cryptography in use today. Reuters reported that the NSA had also warned the AI discoveries posed a “significant threat” to cryptographic systems. Anthropic and OpenAI backed the government’s call to adopt post-quantum cryptography, which they said relies on “different math principles that do not share the same weaknesses.” The labs are moving their own systems over “from several years out to the first half of 2027, with critical systems finishing migration earlier.” The statement also said the weaknesses are unrelated to Anthropic’s recent lattice cryptography papers , which described a theoretical quantum attack on the math behind two NIST standards. Both firms said they are adding safeguards so their models can’t help develop new attacks on widely used cryptography. The companies called pre-release testing best practice and pointed to Turing Award-winning cryptographer Shafi Goldwasser, who wrote this week that slowing legitimate research won’t stop adversaries from making similar discoveries. “AI is advancing quickly, and American labs are not the only research labs,” Anthropic and OpenAI said. The White House shared the statement on X alongside comments from Director of National Intelligence Jay Clayton, Axios reported . “Bank accounts are not being drained. People don’t need to hoard food. The world is not ending,” a U.S. official told the outlet. Bitcoin bounces, then gives some back Bitcoin jumped from about $43,300 to near $44,700 within three minutes of the statement going live, and it</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-OpenAI-Say-AI-Found-Encryption-Flaws-Pose-No-Immediate-Threat.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-OpenAI-Say-AI-Found-Encryption-Flaws-Pose-No-Immediate-Threat.jpg" medium="image"/>
+</item>
+<item>
+<title>Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP</title>
+<link>https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp</link>
+<guid isPermaLink="false">fcc3a9978fddda431b1497b7c6b84d8d294f59494510b3f6dcbd4267c6a36b75</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Sat, 05 Dec 2026 17:01:02 +0000</pubDate>
+<description>Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/07/brad-garlinghouse-xrp-ripple-decrypt-style-2-scaled-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/07/brad-garlinghouse-xrp-ripple-decrypt-style-2-scaled-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know</title>
+<link>https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies</link>
+<guid isPermaLink="false">5cdcc22c78b3899b7d267b9e8a8035ca00453c2b0b580796aaec06a6da5b93cb</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Sat, 05 Dec 2026 16:01:02 +0000</pubDate>
+<description>As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/judge-decrypt-style-gID_7.png" type="image/png"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/judge-decrypt-style-gID_7.png" medium="image"/>
+</item>
+<item>
+<title>Nobody Argued in My Leadership Meeting. That Was the Warning That Something Was Wrong.</title>
+<link>https://www.entrepreneur.com/building-a-business/nobody-argued-in-my-leadership-meeting-that-was-the-warning-that-something-was-wrong</link>
+<guid isPermaLink="false">78a50b94921552c26456802aa0c74739e69557917f89b22c4591c34516f0bfac</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+<description>Early clarity from the person with the most power quietly prices honest disagreement out of the room. Here's how to avoid that.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/leadership-meeting-arguments-1226_g2217611763.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/leadership-meeting-arguments-1226_g2217611763.jpg" medium="image"/>
+</item>
+<item>
+<title>Here’s what happened in crypto today</title>
+<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
+<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sat, 05 Dec 2026 14:31:00 +0000</pubDate>
+<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
+</item>
+<item>
+<title>Binance announces post-quantum upgrade for blockchain security</title>
+<link>https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security</link>
+<guid isPermaLink="false">636c53d2d2cd1b673cbb0f369e0dd41b09ce49e5e71d6179a2d50aea6913f6f0</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sat, 05 Dec 2026 14:23:00 +0000</pubDate>
+<description>The plan includes a cold-wallet migration and at least $10 million for blockchain security work.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg" medium="image"/>
+</item>
+<item>
 <title>From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe</title>
 <link>https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe</link>
 <guid isPermaLink="false">e57ad7ed872833236100fcde221e38217907a86181d0f5f811b27e9f2f58d094</guid>
@@ -200,17 +266,6 @@
 <description>Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg" medium="image"/>
-</item>
-<item>
-<title>Here’s what happened in crypto today</title>
-<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
-<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 04 Dec 2026 22:28:34 +0000</pubDate>
-<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
 </item>
 <item>
 <title>Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels</title>
@@ -455,17 +510,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>Bitcoin Price Crashes Below $50,000 for First Time Since 2024</title>
-<link>https://bitcoinmagazine.com/markets/bitcoin-price-below-50000</link>
-<guid isPermaLink="false">3afba03229b78f8a70cf1f96589c1fb1b6db10702fe0a2c6f8b4fde2b9abb8cd</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Fri, 04 Dec 2026 18:13:21 +0000</pubDate>
-<description>Bitcoin Magazine Bitcoin Price Crashes Below $50,000 for First Time Since 2024 The bitcoin price fell below $50,000 shortly after 1 p.m. ET on Friday, breaking a level it had tested all day as fears over AI-driven code-breaking, a slide in AI stocks and a surprise drop in U.S. payrolls kept pressure on crypto markets. Bitcoin price slid to about $49,300 by about 1:05 p.m. ET. It is the first time the bitcoin price has traded under $50,000 since the August 2024 market rout. Bitcoin is now down about 17% this week and more than 60% from its all-time high of about $126,200, set in October 2025. The break came after a choppy session. Bitcoin price fell as low as $50,018 overnight then bounced back above $52,000 by early morning. It began sliding again around 10 a.m. Reuters reported that the selloff had wiped another $100 billion off the crypto market and left bitcoin down 15% over 48 hours. Quantum fears keep weighing on the bitcoin price The selling started after a Dec. 2 joint statement from the NSA, CISA and the White House Office of the National Cyber Director. The agencies said AI firms had disclosed discoveries that “impact the security of some cryptography currently in use,” while adding that the advances “do not present an immediate and widespread threat.” Britain’s National Cyber Security Centre has since backed that view. The agency’s chief technology officer, Ollie Whitehouse, told reporters on Thursday there had been a new and “valid” discovery related to algorithms currently in use, Reuters reported. He did not give details, and said people should not worry about the security of their bank accounts. The pressure is still building in the banking world. The Bank of England told lenders on Wednesday they need to move to post-quantum cryptography as soon as possible, Reuters reported on Friday, citing two people briefed on the discussion. Britain’s existing plan gives firms until 2035 to finish that migration. Crypto firms are pushing back. Gemini said on its website Friday that it is “confident that elliptic curve cryptography” securing today’s blockchains “is not broken,” adding there is “no publicly known attack, classical or quantum, that breaks the curves securing major blockchains.” A group of bitcoin security researchers made a similar case earlier Friday. AI selloff and the Fed add to the slide Wall Street gave crypto no cover. The Nasdaq Composite fell about 2.4% and the S&amp;P 500 about 1.5% in early afternoon trading, after the Wall Street Journal reported that OpenAI is missing its own revenue targets. Nvidia dropped about 8%. Higher Fed rates and investors’ pull toward AI stocks have weighed on the bitcoin price for months, CNBC noted. Nonfarm payrolls fell by 6,000 in November, against a consensus estimate of an 86,000 gain, CNBC reported. Traders still bet on a quarter-point rate hike at the Federal Reserve’s Dec. 8-9 meeting, Reuters reported, though they all but erased bets on a half-point move and now expect only two more hik</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg" medium="image"/>
-</item>
-<item>
 <title>Race to find new home for town centre post office</title>
 <link>https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">d52d6df72888e1d1eee900607928d0dfac7fd11f582e238340d9c80dd882c3d6</guid>
@@ -475,17 +519,6 @@
 <description>Post Office says it may take six months to replace a branch within TG Jones, which is due to close.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ab31/live/7db7b780-f009-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ab31/live/7db7b780-f009-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
-</item>
-<item>
-<title>Not Every Business Problem Needs Another Hire. Here’s What to Consider First.</title>
-<link>https://www.entrepreneur.com/entrepreneurs/not-every-business-problem-needs-another-hire-heres-what-to-consider-first</link>
-<guid isPermaLink="false">3f008bdd1a6f5d46aabd873967901dd61988db8fa471714c1d6432cf72123f5d</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-<description>Before you make your next hire, map the work. AI made execution cheap. The edge now is judgement.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/automation-vs-hiring-1226_g1137830127.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/automation-vs-hiring-1226_g1137830127.jpg" medium="image"/>
 </item>
 <item>
 <title>CFTC sets out public-interest test for prediction markets</title>
@@ -1027,17 +1060,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg" medium="image"/>
 </item>
 <item>
-<title>Who gets paid when stablecoins reach Jamaica?</title>
-<link>https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica</link>
-<guid isPermaLink="false">86387342e7dc7ff2283bad112a976d6e4d8e26c6d3ed42fad2e938f5fc72f0ab</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 17:21:49 +0000</pubDate>
-<description>Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YD0EF2VBV6X19VM6JZT127/g20-discuss-crypto-in-japan-desk-table-meeting-hand-paper-people67.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YD0EF2VBV6X19VM6JZT127/g20-discuss-crypto-in-japan-desk-table-meeting-hand-paper-people67.jpg" medium="image"/>
-</item>
-<item>
 <title>Warren wants OCC, FDIC, Fed to answer for Indiana bank failure</title>
 <link>https://www.bankingdive.com/news/warren-questions-occ-fed-fdic-bank-failure-united-fidelity-treasury-oig/876303</link>
 <guid isPermaLink="false">8fb4c2e905305764cffd5ca78e94148f4e32911a1eb71206a39eb2111d4b6f74</guid>
@@ -1247,17 +1269,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg" medium="image"/>
 </item>
 <item>
-<title>Made in Chelsea's Jamie Laing: It took me a long time to gain credibility</title>
-<link>https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">634b84fb2918497830014a80ae03713d7883ee35bd4eed347a34a4349187fef1</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 00:01:33 +0000</pubDate>
-<description>The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/795d/live/ab0ee520-eefe-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/795d/live/ab0ee520-eefe-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
-</item>
-<item>
 <title>OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50</title>
 <link>https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test</link>
 <guid isPermaLink="false">75de6827259ee9f44e1174b2d92f87cddc738208c32059ec2b114100f055d26d</guid>
@@ -1379,17 +1390,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines</title>
-<link>https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines</link>
-<guid isPermaLink="false">c14072df99d68ab514285473acb530012c5bd4928fc342ede3d8009f61982e8a</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 16:41:10 +0000</pubDate>
-<description>Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-6-gta-vi-decrypt-style-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-6-gta-vi-decrypt-style-gID_7.jpg" medium="image"/>
-</item>
-<item>
 <title>Open second bank account in case of cyber shutdown, Britons told</title>
 <link>https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">38241f8adddb75a617ffd784b4a9337751246e44a5416bb8fedc3b5d89b356bf</guid>
@@ -1399,17 +1399,6 @@
 <description>The AI minister tells the BBC people should consider having two bank accounts as a precaution.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/16ea/live/5b796e10-eefc-11f1-a094-5fdc692f3e33.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/16ea/live/5b796e10-eefc-11f1-a094-5fdc692f3e33.jpg" medium="image"/>
-</item>
-<item>
-<title>Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day</title>
-<link>https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day</link>
-<guid isPermaLink="false">3f8fcd1acbcc3206e691751a281601cae5efe91259fee7dfb1cef72f476d7c9f</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Wed, 02 Dec 2026 13:33:23 +0000</pubDate>
-<description>Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/11/developer-decrypt-style-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/11/developer-decrypt-style-gID_7.jpg" medium="image"/>
 </item>
 <item>
 <title>Warren Buffett: Not your average billionaire</title>

@@ -4,6 +4,325 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>How to use Firefox’s new free VPN on your iPhone – and when to upgrade</title>
+<link>https://www.zdnet.com/tech/iphone-firefox-free-built-in-vpn-ios</link>
+<guid isPermaLink="false">c427655b4078790957715b0de679a074569f168390991f7c3552531dc60297b0</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 16:20:07 +0000</pubDate>
+<description>The Firefox for iOS built-in VPN should work fine for web browsing and email, although it can block certain iOS features.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/DSC01349.jpeg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/DSC01349.jpeg" medium="image"/>
+</item>
+<item>
+<title>The Verge’s guide to the best gifts under $100</title>
+<link>https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026</link>
+<guid isPermaLink="false">a4afc2c4dfef9fb358180a57bd38df6bf035950471edf2210e8e2e464f057f7b</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 16:00:34 +0000</pubDate>
+<description>Even in an era of inflation like the one we're living through now, $100 can still buy a lot… if you know where to look. In fact, it's enough to get something useful and well-made, but not so pricey that it's likely to leave you with lingering guilt or lead to insurmountable debt. As reviewers, shoppers, and endless tinkerers ourselves, we're well-versed in recommending stuff in this price tier. Below, you'll find our favorite items at $100 or less that we think are fun, eccentric, and surprisingly handy. From open-style earbuds and gaming gear to handheld vacuums and e-readers , our picks should suit just about anyone on your sho … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_UNDER-100.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_UNDER-100.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Microsoft is on a mission to improve PC gaming with Windows</title>
+<link>https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027</link>
+<guid isPermaLink="false">883a34156f94da0b2dbefb277acc0bdc932a5a57fa99a6ced4721592df144555</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+<description>2026 hasn't quite been the year of the Linux desktop, but it's certainly been one where the frustrations of PC gamers have boiled over enough for people to consider alternatives . Microsoft responded to those frustrations with a promise to fix Windows earlier this year, and it has been gradually improving various parts of the OS ever since. Behind the scenes, it has also been quietly working on PC gaming. One of the big pushes this year was to improve Windows 11 on PCs with 8GB of RAM, and we've confirmed those changes are noticeable ourselves. "Some of the work we've done for lower-spec devices, which aren't really gaming devices, a lot of … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK109_WINDOWS_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK109_WINDOWS_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Scale Across the New Era of AI Networking</title>
+<link>https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742</link>
+<guid isPermaLink="false">da77e2d360fb640fed4b03b4fadc8418cdb1a2085bdeb4cd4d9334bb13c893c5</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+<description>Linking data centers is not new. Data center interconnect, or DCI, has carried traffic between sites for years, and the industry has long treated it as a solved problem. What is new is the job it is being asked to do. The largest AI clusters now need more power than one site can supply, Cisco argues, so a single training run has to span several sites at once. Cisco calls the network that joins them Scale-Across and describes it as a new category of routing. In The Register’s Hot Seat, Tim Phillips asked Rakesh Chopra, SVP, Silicon and Systems Architecture, Cisco Fellow, whether that is genuinely new or “just a data center interconnect with an AI rebrand.” In this clip, Chopra answers. Why AI traffic changes the rules Chopra starts with what each network carries. Traditional DCI connects general-purpose computing, “where you send lots of small asynchronous lossy flows together.” Scale-Across carries traffic from GPUs, “which sends huge synchronous lossless flows.” The two connect, as he puts it, “different things with radically different profiles.” The difference matters because GPUs in a training run work in lockstep. “If you drop a packet, the entire training job has to stop, restore, and restart,” Chopra says. “Because these AI jobs are actually synchronous, one GPU stalling means that all the GPUs stall.” That leaves no room for the occasional lost packet that general-purpose traffic shrugs off. The network between sites has to be, in Chopra’s words, “deterministic and reliable,” and Cisco’s goal is “to make the physical distance between these sites completely disappear, so cluster spanning sites behave as one single deterministic machine.” In the full Hot Seat interview, Chopra goes on to explain how Cisco sets out to do that, from Silicon One’s deep on-chip buffers to coherent optics, and what it means for power and security. Watch the full interview here. Sponsored by Cisco.</description>
+<enclosure url="https://image.theregister.com/?imageId=5314745&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5314745&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>SMS blaster operator busted after phishing texts hit the cops who pulled him over</title>
+<link>https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603</link>
+<guid isPermaLink="false">ba2f1e18098711e817079ad36c2e07b50a865bf5f0230d776dcbfbd459684571</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 15:49:04 +0000</pubDate>
+<description>A fraudster whose SMS blaster sent phishing texts to the police officers stopping his car received a 28-month prison sentence, suspended for two years, on Tuesday. Officers from the City of London's Dedicated Card and Payment Crime Unit (DCPCU) stopped Theodotus Theodotou, 47, of Leyland Avenue, St Albans, in Waltham Cross in March. Inside the car, officers found multiple mobile phones and electronic equipment, including an SMS blaster used to ping SMS messages to nearby phones. Officers began receiving the messages on their own phones after stopping Theodotou's car, confirming the equipment was running at the time. SMS blasters are devices that act as mobile base stations. Sometimes referred to as cell site simulators, they imitate genuine mobile networks, tricking nearby devices into connecting to them by emitting a stronger signal. In many cases, once a phone connects, the blaster downgrades the cell service to 2G and exploits weaknesses in the older network standard. Not every current handset supports 2G connections , so not every smartphone in range is affected, but those that do are vulnerable. Unlike newer mobile standards, 2G doesn't require the network to prove its identity to the handset. Attackers can exploit that weakness to disable encryption and inject fraudulent texts directly, bypassing the legitimate operator's SMS filtering. In Theodotou's case, police said the messages purportedly represented trusted brands with the end goal of tricking recipients into disclosing personal and sensitive information that could be monetized via follow-on frauds. Officials did not comment on the number of victims or devices, but evidence found on Theodotou's phone suggested he was working with at least one accomplice, together planning to drive the blaster around London, Hertfordshire, and the Thames Valley. Police believe the planned operation could have generated more than £100,000 through fraud using the harvested personal data. Theodotou pleaded guilty to conspiracy to commit fraud and possessing articles for use in fraud. He was sentenced at Inner London Crown Court on December 8. "Theodotou admitted his role in trying to deceive innocent members of the public and will now have a criminal record as a result of his own greed," said detective chief inspector Andrew Little, of the DCPCU. "We will continue to help prevent others from being targeted by criminals by closely working with partners across the banking and telecommunications industries to identify, pursue, and bring those responsible for committing fraud to justice." SMS blasters are relatively new technology for scammers. The technology itself isn't novel, and is somewhat similar to IMSI catchers, or Stingrays , although these are used to transmit spam instead of collect data for surveillance. The first publicly reported UK SMS blaster case came in 2024, when police arrested two individuals, one in London – Huayong Xu, 32, from Croydon, and another unidentified person in Manchester. The</description>
+<enclosure url="https://image.theregister.com/?imageId=5309719&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5309719&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Spotify lays off 400 workers as it reduces its headcount by 5 percent</title>
+<link>https://www.engadget.com/2340845/spotify-lays-off-400-workers-as-it-reduces-its-headcount-by-5-percent</link>
+<guid isPermaLink="false">bf3488dcbcad3385f97b2e249dd76911d416cbbdd9885bc244b826ca3674333b</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 15:43:38 +0000</pubDate>
+<description>The company said up to another 250 jobs are at risk.</description>
+<enclosure url="https://www.engadget.com/img/gallery/spotify-lays-off-400-workers-as-it-reduces-its-headcount-by-5-percent/l-intro-1796830850.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/spotify-lays-off-400-workers-as-it-reduces-its-headcount-by-5-percent/l-intro-1796830850.jpg" medium="image"/>
+</item>
+<item>
+<title>Chiding EPA, scientists say it’s clear climate change impacts health</title>
+<link>https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health</link>
+<guid isPermaLink="false">a834442a12e2b384d66cb0d490db3008d563aea3389c62a8c901eba382110f61</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 15:13:00 +0000</pubDate>
+<description>Earlier this year, the US Environmental Protection Agency finally rescinded its 2009 endangerment finding, which had concluded that greenhouse gas emissions qualified as air pollution under the Clean Air Act. With that, it largely abandoned previous Trump administration attempts to attack the scientific foundations of that conclusion. Instead, the EPA put forward a legal argument: The agency lacked authority to regulate climate-changing emissions from vehicles, so it should toss out the whole finding. The announcement also claimed that eliminating US vehicle emissions would not have a “material impact” on global climate change and therefore wouldn’t be “necessary for EPA to fulfill its core mission of protecting human health and the environment.” While it touted cost savings for weaker vehicle emissions standards, the EPA no longer calculates the economic benefits of preventing damage to human health, giving it the false appearance of an economic win. No matter where future challenges to this decision take place—in court or in future congressional or agency actions—science will make an appearance. After all, it’s pretty important to establish how greenhouse gas emissions impact human health and what can be done to reduce that impact. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2192313726.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2192313726.jpg" medium="image"/>
+</item>
+<item>
+<title>Ferrari’s CEO blames the Luce’s paint job for design backlash</title>
+<link>https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue</link>
+<guid isPermaLink="false">69015f34ab990681e148e00ef6d5c160a0cdcdb1b5065f53dd7804108d70a2c8</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 15:00:52 +0000</pubDate>
+<description>Ferrari CEO Benedetto Vigna said the Luce EV's launch colors were to blame for its polarizing debut earlier this year, especially the pale blue colorway. "We got that wrong. Full stop," Vigna said, speaking to Italian outlet Il Sole 24 Ore , as reported earlier by Reuters . Vigna added, "I would have chosen darker, more elegant shades. That ‌light ⁠blue works in India, China and California, but around here, how many people do you see dressed like that?" The Luce's pastel blue launch color appears to no longer be an option in Ferrari's configurator . Raphael Zammit , chair of transportation design at the College for Creative Studies in Michigan … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/ferrari_luce4.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/ferrari_luce4.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>What we predict will happen in 2027</title>
+<link>https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast</link>
+<guid isPermaLink="false">372a2816380c342354fe86399f4af8655ec07306fc5089a3e2d166cb91bd5386</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
+<description>We've reached that time of year when we ask the newsroom for their hottest takes for tech trends in 2027. While much of 2026 was unpredictable, we were still able to foresee a few things coming in our future last year . From Apple creating its first foldable phone to the popularity of home robots and AI to investments in wearables , we saw it coming. So what's next for 2027? Get your bingo card ready because we're in for a wild ride. We're thinking cars will have buttons again, humanoid robots will be entering our homes, and companies will be out for blood (literally). Watch our video to hear the rest of The Verge 's staff predictions for the … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268901_2027_predictions_YT_thumbnail_CVirginia_2040x1360.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268901_2027_predictions_YT_thumbnail_CVirginia_2040x1360.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.</title>
+<link>https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial</link>
+<guid isPermaLink="false">0b5a452d2ef1c154a09aac15e33b07a18df361a11fafddc75068beef12b74bc4</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 14:58:49 +0000</pubDate>
+<description>A landmark trial about insider trading on prediction markets has begun in lower Manhattan. Special forces soldier Gannon Ken Van Dyke is accused of using classified military information about the capture of former Venezuelan President Nicolás Maduro to make over $400,000 on Polymarket . Jury selection began Monday in the Southern District Court of New York. Van Dyke is the first person within the United States to be charged for, and go to trial over, insider trading on prediction markets. (Two Israeli citizens were previously arrested in Israel for allegedly using insider military information to make trades on Polymarket.) His case hinges on big questions about whether prediction markets are gambling or trading, and what “insider trading” even means on these platforms. When Van Dyke was arrested back in April 2026, Polymarket made a point to frame it as a victory for its surveillance team. “Insider trading has no place on Polymarket. Today's arrest is proof the system works,” the company wrote on X. It was a notable attitude adjustment from less than a year earlier, when Polymarket CEO Shayne Coplan responded to a question about insider trading by saying it was “cool” that Polymarket incentivized people to “divulge” information to the markets. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308159837.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308159837.jpg" medium="image"/>
+</item>
+<item>
+<title>US satellites sneak a peek inside China's secretive spaceplane</title>
+<link>https://www.theregister.com/offbeat/2026/12/09/us-satellites-sneak-a-peek-inside-chinas-secretive-spaceplane/5315575</link>
+<guid isPermaLink="false">af1d6c36a4886ded83039e97761f81fa3f19202cc10f4f0ed3a1f9248509fb46</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 14:45:00 +0000</pubDate>
+<description>China's secretive spaceplane has been photographed with its payload bay open, giving a rare glimpse inside – although the hardware on show remains unidentified. Vantor satellites collected the images on November 23 and November 30, 2026, showing the spaceplane with its payload bay doors open and a solar array deployed. They follow other images published by the US Defense Intelligence Agency (DIA) in October, which were captured in 2024. WorldView-2 photographed the craft from a distance of 196 km on November 23. WorldView-3 captured it from 121 km on November 30. Vantor estimates the payload bay is about 1 meter deep and 2.5 meters long, with an unidentified component inside. The deployed solar array measures about 2.8 meters square and appears designed to fold into the bay. As with the 2024 images, the spaceplane bears a distinct resemblance to the similarly secretive US Space Force's X-37B, which can spend years in orbit conducting classified activities. Vantor also released a sequence of images showing China's SHIYAN-33 satellite in motion. According to Vantor, the vehicle was " reportedly involved in a weapons test in October." Vantor, formerly Maxar Intelligence, specializes in satellite imagery and spatial intelligence. The images were shared as part of the launch of the company's Space Sentry platform, which allows government and commercial users to keep a continuous eye on objects in space (such as China's vehicles). Will Cocos, executive veep and general manager of Vantor's US government business, said: "Space is getting more crowded, and we're seeing increasingly concerning behavior from adversaries. China tested a weapon in space, and a Russian satellite came within a kilometer of a U.S. commercial satellite. "One image only tells you so much. You need to understand how a spacecraft is behaving over time. Space Sentry connects those observations and automates much of the analysis so operators can assess potential threats faster and focus on what to do next." That doesn't mean keeping a camera trained on each target continuously. The system combines tracking information, images of other spacecraft, and additional sensor data to identify changes and plan follow-up observations. As for what the spaceplane, Shenlong, might be doing in orbit, it's hard to tell. Vantor reported that the vehicle released an object on both its 2024 and 2026 missions, suggesting it may be testing spacecraft deployment and close maneuvering. Vantor says its May 2024 images also show the spaceplane attached to another satellite. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=1683582&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=1683582&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Google is rolling out its Gemini AI agent for work</title>
+<link>https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</link>
+<guid isPermaLink="false">4016d3819469a581b07de05e8514a33045aebedf6b13283ce61dbb13e5392581</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
+<description>Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized "Minis" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions a … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Vevo is shutting down</title>
+<link>https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027</link>
+<guid isPermaLink="false">0b75f7e27d6c3b96ac0be9e5f11e18d06afd0e53259c233e41151202effa24dd</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 14:15:53 +0000</pubDate>
+<description>Vevo, the music video distribution platform whose name was once ubiquitous across YouTube, is shutting down after 17 years, as reported earlier by Billboard . In a press release viewed by the outlet, Vevo says the company will end its sales and video operations by March 30th, 2027, but its videos will remain on YouTube. Vevo launched in 2009 as a joint venture led by Universal Music Group and Sony Music Entertainment, aiming to serve as a "Hulu for music videos." In addition to hosting videos on its own platform, it also struck a deal to distribute them on YouTube, resulting in its logo appearing within music videos on the site and next to a … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-124227618.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-124227618.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Spotify added a new catalog of unlimited audiobooks</title>
+<link>https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers</link>
+<guid isPermaLink="false">759f7d14a7f730d496919cd658c705b350b4a90aa6892ef03a298a8719c4e517</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 14:09:16 +0000</pubDate>
+<description>Spotify subscribers who also pay for the Audiobooks Plus add-on to expand the number of hours they can listen to audiobooks each month now have access to a new Unlimited Listening Catalog featuring over 10,000 titles that don't count towards their monthly allotment, according to USA Today . Spotify's Premium Individual, Premium Duo, and Premium Family plans include 15 hours of audiobook listening per month, but that can be doubled to 30 hours with the Audiobooks Plus add-on. The new unlimited catalog means subscribers with the add-on in the US, Canada, Australia, New Zealand, and the UK won't have to worry about potentially not finishing a b … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK088_VRG_Illo_N_Barclay_1_spotify.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK088_VRG_Illo_N_Barclay_1_spotify.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Cloudflare hikes R2 storage prices 23%, keeps egress free</title>
+<link>https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545</link>
+<guid isPermaLink="false">e53e8eb3ed3eeafb8e055adc9199631a3d50351769d91057ec450e0a4614ee8d</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 14:03:00 +0000</pubDate>
+<description>Cloudflare is raising R2 Standard storage prices by 23 percent in 2027, blaming rising hardware costs while keeping egress free. Rates will rise from $0.015 to $0.0185 per GB per month. New or restarted pay-as-you-go subscriptions will pay the higher rate from January 1, 2027, with existing subscribers following in March. Contract rates will stay the same until renewal time. The increases only apply to Standard storage. Everything else, which includes Infrequent Access storage, Class A operations, and Class B operations, remains unchanged. New options include reserved bandwidth over dedicated links in 100 Gbps increments and higher limits on Cloudflare's shared network. The default upload and download limits remain 100 Gbps each. Cloudflare's R2 Storage is an S3-compatible object store. Customers can use it for unstructured storage without worrying about egress bandwidth fees. This contrasts with some hyperscalers, where outbound data usually incurs a cost. The new rate remains below AWS S3 Standard's $0.023 per GB per month for the first 50 TB in US East (Northern Virginia), although AWS pricing varies by region. Cloudflare blamed the increase on rising hardware costs – it is hardly the only company feeling the squeeze as storage and memory prices surge – saying: "This change lets Cloudflare keep offering R2 without egress fees, delivered over Cloudflare's global network." Unlike other companies hiking prices due to rising hardware costs, such as Raspberry Pi , Cloudflare did not mention the possibility of future reductions as constraints ease. Commenting on cloud storage pricing more broadly, Jos Poortvliet, co-founder of open source collaboration platform Nextcloud, told The Register: "The costs of storage you see charged by big tech firms is a good example of monopoly power pushing prices up. They can only set prices this high because customers are locked in. Egress fees are of course part of how they maintain these high margins." Last year, the CEO of French cloud vendor OVH, Octave Klaba, predicted that demand for storage hardware would result in significant price increases. In the second half of 2026, the company began rolling out hikes for dedicated servers. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=253889&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=253889&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Rivian’s new point-to-point driving assistant surprised me with its confidence</title>
+<link>https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive</link>
+<guid isPermaLink="false">2c2bb1467be7311785d1936f760fff9e63a20a09451cb242b3082bb6a2e22bec</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
+<description>This year, Rivian plans on rolling out a point-to-point, hands-free (but eyes-on) assisted driving feature, marking the biggest test yet of its in-house autonomy push . The system is designed to handle local roads and complex urban environments, including traffic lights, stop signs, and unprotected left turns - without explicit driver inputs. In addition to point-to-point, the company says it will launch its first robotaxi vehicles in partnership with Uber in 2028 . In short, the next two years will determine whether Rivian succeeds or fails in its high-stakes quest to become a full-stack autonomy player similar to Tesla. This week, I teste … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/P2P-Static-Hero.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/P2P-Static-Hero.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Great, now OLED owners have to worry about edge rot, too</title>
+<link>https://www.theverge.com/tech/1052468/oled-edge-rot-rtings-longevity-test</link>
+<guid isPermaLink="false">4c12f39bd0c321eb04b4e4035c44ae26a063d5874e5e8acef662d6129e0c42ef</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
+<description>Instead of a straight edge, the jagged line shows how edge rot has affected this LG A1 TV. | Image: Rtings TV experts - myself included - have long recommended OLED TVs for anyone looking to get the best picture quality. OLEDs deliver spectacular contrast, excellent color accuracy, and wide viewing angles, are usually wafer thin, and have fast pixel response times. But they're also susceptible to burn-in - where static onscreen elements of a picture leave a faded image that can be permanent. Improvements in panel and heatsink design have made burn-in much less common. Now, though, there's a new worry: edge rot. And it sounds just as bad, if not worse. Earlier this year, reviews site Rtings concluded a nearly three-year-long test on 100 TVs, runn … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/edge-rot-featured-1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/edge-rot-featured-1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network</title>
+<link>https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv</link>
+<guid isPermaLink="false">e3852cf6f4b851378806dff00a3769e19ddc0da5439469eb5eb80bb1145ac653</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
+<description>At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned vehicles. Rivian describes the D2 as a vehicle built by "reimagining what a vehicle needs when nobody sits behind the wheel and a new passenger gets in every few minutes." The name recalls the R2-D2 inspired wrap used for one of the company's R2 vehicles during last year's autonomy event . Rivian plans to deploy 50,000 robotaxis on Uber's rideshare platform over the coming decades. The fi … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/261207_JEFF-OGDEN_AI-DAY-UBER-D2_L1030744-FINAL.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/261207_JEFF-OGDEN_AI-DAY-UBER-D2_L1030744-FINAL.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Bee Eclipse review: A $100 AI note-taker with lots of room for improvement</title>
+<link>https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve</link>
+<guid isPermaLink="false">a9442704e2d79696101e91c4f29bcd762fd1db1130b99a686bcab5a668769b21</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
+<description>Setting aside privacy and social contract concerns, for the generated summaries and suggested actions to be useful, the transcriptions must first be good.</description>
+<enclosure url="https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/l-intro-1796823878.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/l-intro-1796823878.jpg" medium="image"/>
+</item>
+<item>
+<title>Rivian AI and Autonomy Day 2026: Live updates from the EV maker's second annual showcase</title>
+<link>https://www.engadget.com/2340213/rivian-ai-autonomous-driving-live-blog-point-to-point-news</link>
+<guid isPermaLink="false">63164b23f221806d73afbf4b764ef4a1df3e8bc123c1ff6bf6130db24e11d499</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
+<description>Expect updates on the company's Point to Point system.</description>
+<enclosure url="https://www.engadget.com/img/gallery/rivian-ai-and-autonomy-day-2026-live-updates-from-the-ev-makers-software-showcase/l-intro-1796765425.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/rivian-ai-and-autonomy-day-2026-live-updates-from-the-ev-makers-software-showcase/l-intro-1796765425.jpg" medium="image"/>
+</item>
+<item>
+<title>Microsoft issues a hotpatch for a hotpatch on the same day</title>
+<link>https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494</link>
+<guid isPermaLink="false">854ff263fcf37df2398aa6ddc65b5a03758337608be97ec187569b9f5f5af912</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 13:23:00 +0000</pubDate>
+<description>Microsoft released an emergency Windows Server hotpatch on Tuesday to deliver a security fix that its regular hotpatch, issued the same day, failed to apply to some systems. One fix in the Windows Server December 2026 hotpatch update addressed CVE-2026-122215 , a remote code execution vulnerability in Windows cryptographic services. Exploitation requires administrative access inside a virtual machine, from which an attacker could execute code in the VM's worker process on the host. The fix failed to apply to some hotpatch-enabled servers with October's out-of-band update, KB5134137 , installed. Microsoft issued KB5143439 to close the gap. KB5134137 was a non-security out-of-band update for Windows Server 2025 intended for devices that don't receive certificate trust list (CTL) updates. Microsoft had warned that installing the October update would interrupt hotpatch delivery until the January 2027 baseline update. The new hotpatch applies to Windows Server 2025 Datacenter: Azure Edition. A Windows Server that receives standard Windows updates will be covered by the December 2026 Windows security update. It's a bit convoluted, but it highlights the risk administrators face with rapid-fire and out-of-band releases from Microsoft. Your server is hotpatch-enabled – great! That means it should keep up to date without so many reboots. Then there was that certificate furor after the eMudhra incident – you don't get CTL updates, so you'd better install the out-of-band certificate update. Good plan. And then… oh dear… it turns out something in that update stopped another update from applying a remote code execution fix almost two months later. Microsoft disclosed 1,329 CVEs for its last Patch Tuesday of 2026 , rounding out a record-breaking year. This latest out-of-band hotpatch follows another in November, which patched an issue in that month's security hotpatch that could crash Windows Server 2025 . Administrators would therefore be forgiven for looking askance at Microsoft's hotpatching strategy. Getting updates without requiring a server restart is good. But a succession of out-of-band hotpatch updates doesn't look great. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=233068&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=233068&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Agents used 24x more tokens than us in 2026 – and 9 other ‘State of AI’ findings</title>
+<link>https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings</link>
+<guid isPermaLink="false">810674b0b725d012c8d2d0e016285b0a5a44dd47c2471de453eeb33462e71adc</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 13:00:32 +0000</pubDate>
+<description>OpenRouter’s latest State of AI report changes how I think about deploying agents, budgeting tokens, and choosing models. Here’s why.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2308063314.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2308063314.jpg" medium="image"/>
+</item>
+<item>
+<title>Vinyl in 2026: The state of an unlikely music-industry survivor</title>
+<link>https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor</link>
+<guid isPermaLink="false">ce26a11ac97e2106db3f43e144180456cd6e1ebed908a91fddbdfbd8d720e98a</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 12:00:04 +0000</pubDate>
+<description>Access to a vast array of music has never been easier, with numerous streaming services offering over 100 million songs to anyone within reach of a Wi-Fi connection or a cell tower for about $13 a month. But sales of physical media are increasing, too, particularly for the outdated yet beloved vinyl record. Let’s face it: Storing audio as microscopic grooves on a 12-inch-diameter slab of modified dinosaur juice isn’t exactly rational . Vinyl records take up a considerable amount of space compared to other formats, they're relatively fragile, they're more labor-intensive to listen to, and due to increasing demand and inflation, they're getting more expensive. Despite this, sales are expected to top over $1 billion domestically for the second year in a row. What's driving this growth, and should you join in on the fun? Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_6145.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_6145.jpg" medium="image"/>
+</item>
+<item>
+<title>4 skills security pros need now that AI rewrote all the job descriptions</title>
+<link>https://www.zdnet.com/business/ai-cybersecurity-pro-skills-needed-isc2-study</link>
+<guid isPermaLink="false">2cf3c96bb85fd71e86284634535c5e8b9f3331bb3ebc0f8df839c185f27e0a75</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+<description>Achieving success in the cybersecurity field has never been easy, but AI is making it eve harder. Here’s how to kickstart your career, according to new research.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/tunnelcyberGettyImages-816332756.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/tunnelcyberGettyImages-816332756.jpg" medium="image"/>
+</item>
+<item>
+<title>UK public sector spending with Capita down 62% since 2016</title>
+<link>https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336</link>
+<guid isPermaLink="false">a2f7537448b477c9fb7b1f27232bf8d67d7ca16044fe44e259e5f63cd47a5069</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 10:28:00 +0000</pubDate>
+<description>UK public sector spending with Capita fell 62 percent between 2016 and 2025, from £1.71 billion to £654 million, according to research company Tussell. The Department for Work and Pensions (DWP) spent £149 million with Capita in 2025, followed by Transport for London at £144 million. Together, they accounted for 45 percent of the published total. Capita's contract with the DWP is the subject of a legal challenge from incumbent supplier and rival bidder Sopra Steria, which alleges the UK outsourcing firm's bid was abnormally low. Capita and the DWP deny the allegations, and say the procurement was conducted fairly. The UK outsourcer's recent record with the government has been marked by its poor performance since taking over management of the Civil Service Pension Scheme (CSPS) in December 2025. The Register was first to expose problems with the CSPS portal after the site rejected login details even for newly created accounts, contained broken and circular links, and displayed dummy text. The National Audit Office (NAO) and Parliament's Public Accounts Committee have both launched investigations into the transfer of CSPS administration to Capita. In April, ministers ended Capita's Royal Mail pension contract over missed milestones. The decision was taken "following a failure to meet critical transition milestones and a lack of confidence in Capita's ability to implement and transition to the new operating model in a timely fashion," Cabinet Office minister Nick Thomas-Symonds said . Tussell's analysis also shows that public bodies have continued awarding Capita major contracts since the pension problems emerged. "Published public sector work with Capita has declined every year since 2016, but that obscures some departments which are increasing their reliance on Capita and some chunky new contract wins awarded long after its troubles with the pension scheme started," the company said. The Register asked Capita to comment. Since Capita took over the CSPS, public bodies have awarded it 37 contracts worth £1.7 billion, Tussell said. These include DWP-led Synergy back-office services (£607 million), extensions to TfL's road user charging contracts (£912 million) , and a UK Health Security Agency service centre (£158 million) , it said. Capita holds 192 live public sector contracts worth £5.2 billion, it found. Earlier this month, The Register revealed that nearly 100,000 civil service pension members could wait until August 2029 to receive details of their pension entitlements and the options available to correct unlawful age discrimination – more than two years beyond the government's previous target – following delays in the Capita contract. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=5235914&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5235914&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Talon gets its claws into Royal Navy's carrier drone trials</title>
+<link>https://www.theregister.com/offbeat/2026/12/09/talon-gets-its-claws-into-royal-navys-carrier-drone-trials/5315224</link>
+<guid isPermaLink="false">0a51be1760ba750325067dbefca68f86c7cbb85014437361cf4a53461d23d537</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 09:30:00 +0000</pubDate>
+<description>The Royal Navy plans to launch Northrop Grumman's Talon jet-powered drone from an aircraft carrier in late 2027, testing how uncrewed combat aircraft could operate alongside its F-35B fighters. An agreement announced on December 7 will see the US defense contractor prepare a demonstrator for an autonomous takeoff from an unmodified Queen Elizabeth-class flight deck. It will then land at an airfield ashore rather than return to the ship. The scheme was outlined under Project Vanquish last year, with a target of completing a demonstration by the end of 2026. The latest timetable pushes that back a year, although the original request allowed proposals beyond the target date. We asked the Ministry of Defence (MoD) if there were plans to attempt a deck landing with this aircraft as part of future trials, but it had not responded at the time of publishing. The trial will assess aircraft handling, deck integration, and launch performance at sea. Ahead of the trial, the program will include modeling and simulations of the take-off, technical assessment, land-based testing, and development of the necessary safety and airworthiness evidence. The Navy has operated aircraft carriers for more than a century , but a flight deck remains a cramped runway with other aircraft parked beside it. Getting airborne is only half the challenge. For almost 50 years, the Navy's carrier jets have landed vertically, while Talon is designed for conventional takeoffs and landings. How the force intends to support uncrewed aircraft landing safely back onto its carriers remains unanswered, but that issue will have to be addressed if the hybrid air wing vision is to be realized. Choosing an American aircraft also raises questions about reliance on US suppliers, given the recent withholding of Patriot air defense missiles from Ukraine, even though these had already been paid for. Then there is the failure of Lockheed Martin, maker of the F-35 jet, to provide the promised avionics support for weapons the Royal Navy wants to use. Some commentators have already opined that the government ought to be investing in British technology, such as the improbably named BAE Systems Brontanax drone. Talon, or YFQ-48A Talon Blue , was developed as part of the US Air Force's Collaborative Combat Aircraft (CCA) program, an American effort to deliver an uncrewed "loyal wingman" capable of partnering with fighter jets on combat missions. In this role, it may fly ahead of crewed jets to gather information, extend sensor coverage, share data, or carry equipment and other payloads. "Our people and crewed aircraft will remain at the heart of the carrier air wing. Uncrewed teammates will work alongside them, taking on greater risk, giving commanders more options and providing a decisive advantage," said First Sea Lord and Chief of the Naval Staff General Sir Gwyn Jenkins. Northrop Grumman has not publicly disclosed official dimensions, weights, or performance figures for the aircraft. This isn't the Navy</description>
+<enclosure url="https://image.theregister.com/?imageId=5315231&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5315231&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>OpenWrt shrinks security support window, citing its small and part-time team</title>
+<link>https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472</link>
+<guid isPermaLink="false">6ac615b22676d14bcbf9761816d279e6fd17cc8fa54b41d34fa8d64f1364e5f2</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 06:17:35 +0000</pubDate>
+<description>The OpenWrt project, creator of a popular Linux-based OS used in a great many Wi-Fi routers, has decided to reduce the number of versions for which it will provide patches and other security support. A Tuesday post by maintainer Hauke Mehrtens reminds readers that OpenWRT’s previous policy saw it support each major release “for at least one year, or six months after the next major release, whichever was later.” The project’s new policy is to support each major release until the next major release is published. As it happens, OpenWrt’s existing policy means it is currently only providing patches for version 25.12, which debuted in March 2026 – 13months after the previous 24.10 release. But the OpenWrt team plans to deliver its next major release in February 2027, an eleven-month gap between releases which under its old policy would have seen it continue to maintain version 25.12. Mehrtens said the project needs to change its support policy because “Maintaining older releases requires significant effort.” “OpenWrt release management is handled by a small group of volunteers in their spare time,” he added. “By reducing the number of supported releases, we can focus our limited resources on properly maintaining current versions.” “We want to be transparent about these limitations rather than create a false sense of security by promising support we cannot reliably provide,” he added. This is not good news because many vendors of white label Wi-Fi routers use OpenWrt, often in the devices that ISPs and telcos provide to their end customers. That practice means many millions of OpenWrt devices are in production. Thankfully, many of those devices run prplOS – a downstream version of OpenWrt maintained by a dedicated foundation. Mehrtens’ post acknowledges that OpenWrt’s changed support policy may not be ideal for commercial users. “If you are a company that needs longer support for OpenWrt releases, we would like [it] if something like the Debian LTS program is set up,” he wrote. That program is called Freexian and provides five years of support for Debian releases. OpenWrt’s policy change is yet another example of a widely used open-source project struggling to find the resources needed to keep it performing at its best – a known and long-running problem immortalized in XKCD 2347 that continues to defy a solution. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=5315477&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5315477&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus</title>
+<link>https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465</link>
+<guid isPermaLink="false">aa48cab663c0519e971ac76590311539b60b6d89b08a70cefea54990e90c78ba</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 04:40:12 +0000</pubDate>
+<description>Samsung has decided to expand its datacenter cooling business by spending $14.5 billion to acquire US company Modexus. The Korean giant will pay $267.35 per share, 38 percent more than the $192 investors were paying at the start of trading on Tuesday. Samsung didn’t say why it is willing to pay that premium, although by some measures it’s getting Modexus cheap as the cooling company’s scrip topped $297 in June. The Korean giant notes that Modexus is a supplier to “major North American hyperscalers and data center operators.” Modexus staged an Investor Day in mid-November and forecast 40 percent to 55 percent revenue growth in the years 2027 to 2029, with 60 to 80 percent of that growth to come from datacenter sales. Samsung will operate Modexus as a subsidiary, the same arrangement the Korean giant used last year when it acquired Germany-based cooling outfit FläktGroup. At the time Samsung noted that FläktGroup is a supplier to the Stargate Project, the $500 billion plan to build 10GW worth of datacenters, plus “other major hyperscale customers.” Debate about whether the AI market is overheated continues to rumble, but Samsung is clearly of the opinion that there’s money to be made in HVAC and that there will be for years to come. The company also said investors can expect it to continue spending on cooling, robotics, and medical technology. Samsung is not alone in seeing demand for kit that helps to keep datacenters humming. Japan’s NTT Group yesterday announced it’s taken a stake in a US-based startup called Emerald AI which it says “orchestrates AI computing workloads and onsite energy resources so that a data center can dynamically adjust its power consumption in response to grid conditions while maintaining quality of service for critical AI workloads.” “Emerald AI’s initiatives are highly compatible with the AI infrastructure businesses operated by the NTT Group,” the company said – a reference to the 150-plus datacenters the Japanese giant owns. Samsung expects the Modexus deal to close in the middle of 2027. ® ®</description>
+<enclosure url="https://image.theregister.com/?imageId=239227&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=239227&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>AI may have become dangerously radioactive, Microsoft president warns</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457</link>
+<guid isPermaLink="false">5765eb2cec2594b3a00d0831237d9316822e4b4b4547dd8341d268f97dca6d1b</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 09 Dec 2026 01:55:55 +0000</pubDate>
+<description>Microsoft president Brad Smith has warned that “AI is veering off course” and proposed regulations that will fall heavily on frontier AI labs and the software giant’s rivals. Smith’s thesis is simple: AI is evading human control, bad actors are increasingly misusing it, and society cannot keep up. “The world is sprinting to make AI more powerful,” he wrote in a Tuesday post. “But there is not a similar safety sprint. As a result, AI is advancing faster than safety and the loss of human control is no longer a theoretical risk, but a practical problem.” Smith thinks one urgent task is considering whether frontier AI companies are fit to do the riskiest research in the field. “In other high-risk fields, including nuclear power, the most advanced research is confined to governments and national laboratories,” he wrote. “As scientific advances are refined and safety issues understood and improved, appropriate technology is made available for commercial use. A similar approach should be considered for AI.” “There exist a range of both similar and differing controls for research and development in aerospace, biological, chemical and radiological fields,” he added. “Most people would agree that the ever-increasing power of AI will rival or even outpace advances in these other fields as both a tool and a weapon. The time has come for serious public discussion about how to apply these lessons to AI.” Smith also thinks it is time to limit automated model training, and the amount of hardware AI labs can devote to such efforts. “Autonomous recursive self-improvement with unlimited amounts of compute at the frontier of model training, in which AI drives successive rounds of building more capable AI systems without meaningful human primacy or oversight, would create fundamentally greater risks and needs to be put off limits,” the Microsoft president wrote. In his consideration of the US government’s recent call for swift adoption of post-quantum encryption , a move made necessary by AI research, Smith asks: “Why should any society make broadly available to everyone on the planet the ability to put at risk the digital infrastructure that is a fundamental pillar of contemporary civilization?” Some of Smith’s ideas are self-serving, such as his call for increased government testing of AI. “If we want to build a technology that lasts, we need to sustain the public’s trust,” he wrote. “Self-regulation, while vital, seldom sustains public trust as a technology becomes more powerful and potentially risky or dangerous,” he added, before citing past moments in which governments adopted a light touch for new industries. “From railroads to medicines to electrical devices, reliance solely on self-regulation and product liability laws resulted in major accidents and even the deaths of consumers,” he wrote. “The best time to act is before accidents happen.” Microsoft is adding AI-powered features and Copilots to many of its products, to improve its revenues and margins, so v</description>
+<enclosure url="https://image.theregister.com/?imageId=5315462&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5315462&amp;width=1280" medium="image"/>
+</item>
+<item>
 <title>Improve your iPad experience by doing these simple things</title>
 <link>https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things</link>
 <guid isPermaLink="false">fa36c58ac929c961a9fc566233decbaa14f534434323af9116e52d971f717b02</guid>
@@ -136,17 +455,6 @@
 <media:content url="https://www.engadget.com/img/gallery/anthropic-bans-using-claude-to-break-widely-used-cryptography/l-intro-1796770427.jpg" medium="image"/>
 </item>
 <item>
-<title>Skydance&amp;#8217;s co-CEO thinks it could be as big as YouTube</title>
-<link>https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube</link>
-<guid isPermaLink="false">4f9b28b0b20d99532c0a452f8018ea03bb4adcd781a7b96800fdf778853da35c</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 22:37:20 +0000</pubDate>
-<description>Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, "We believe we can compete with YouTube in terms of eyeballs," as reported earlier by The Hollywood Reporter . Kreiz added that Skydance, which includes the films, shows, and linear TV channels across Paramount and Warner Bros., is "only second to YouTube in terms of audience reach." Data from Nielsen suggests that Paramount captured 6.8 percent of total TV usage in the US in August 2026, while Warner Bros. Discovery captured 5.3 percent, maki … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2278635657.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2278635657.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>The photographer of the Windows XP Bliss wallpaper has died</title>
 <link>https://www.engadget.com/2340266/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died</link>
 <guid isPermaLink="false">362b46b296277344cd70732d40658c31f71d9622ce255f86247aa11cf7d9dd0c</guid>
@@ -169,17 +477,6 @@
 <media:content url="https://image.theregister.com/?imageId=5315423&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
-<guid isPermaLink="false">d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 21:31:00 +0000</pubDate>
-<description>Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement , Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research "new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols," according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2. Cryptography involves using math … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>The Ghost of Tsushima anime's first trailer delivers brief brutality</title>
 <link>https://www.engadget.com/2340207/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality</link>
 <guid isPermaLink="false">27a914ba034eaadd15113ca393b23fdca946fa025a2824ae6e72927c8abce34b</guid>
@@ -189,17 +486,6 @@
 <description>The series is coming to Crunchyroll in 2028.</description>
 <enclosure url="https://www.engadget.com/img/gallery/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality/l-intro-1796764745.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality/l-intro-1796764745.jpg" medium="image"/>
-</item>
-<item>
-<title>Apple’s robot HomeView may launch next year</title>
-<link>https://www.theverge.com/tech/1052352/apple-robot-homeview</link>
-<guid isPermaLink="false">12ada3f80b49ab02c4a5ac0adfc27653d78456aa744359352e5d095b62dc73b0</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 21:25:51 +0000</pubDate>
-<description>Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports . The rumored robot version will share "design elements" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The robotic HomeView will apparently be able to serve as an AI assistant, with Apple aiming to give it "friendly" characteristics through its movements and design. In 2025, Apple published a video showing off an expressive, lamp-like tabletop robot , and I hope Apple brings some of the energy of that charmin … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Ultramarine Linux just made a major desktop switch – and it’s better than ever</title>
@@ -244,28 +530,6 @@
 <description>LibreOffice, a well-regarded FOSS productivity suite, has seen its popularity and donations surge as digital sovereignty gains momentum. "The slow but steady growth in downloads and donations, which had been ongoing for years, experienced a surge that was in some ways unexpected, yet in others entirely consistent with the rising interest in open-source software, open standards and digital sovereignty sparked by the global geopolitical landscape," said Italo Vignoli, a founding member of The Document Foundation and the LibreOffice project, in a blog post . "Forty years of mistakes – which left total control over the Western world’s digital infrastructure in the hands of a few US-based companies – have all come to light at once, leading an ever-wider audience to realize that those wrong choices could be rectified by moving in the very direction we have been consistently advocating for almost thirty years." Vignoli said that downloads of LibreOffice, which were close to 4 million per month in July and August, reached 4.5 million in September, 5.5 million in October, and nearly 6 million in November. That amounts to quarter-on-quarter growth of more than 45 percent if you compare the June-August quarter to September-November. Shortly after Trump's second administration took over in 2025, Europeans recognized that dependence on US technology companies could pose problems. That summer, Eurocrats announced an International Digital Strategy to address data sovereignty concerns. Since then, US sabre rattling, tariff threats, political bluster, and military action have accelerated efforts by Europe and other international buyers of American technology services to look for reliable, local alternatives. In June 2026, the European Commission adopted a Tech Sovereignty package containing specific legislative proposals to promote some measure of EU technical autonomy. And as if to highlight Europe's need to stand on its own digital platform, the US government later that month insisted on applying export controls to Anthropic's Mythos and Fable models. Against this backdrop, it's perhaps not surprising that demand for LibreOffice is surging. The productivity software has been adopted by the Austrian Armed Forces (ÖBH), the German state of Schleswig-Holstein, MIMO (France’s inter-ministerial working group on free software), and government agencies in Spain and Italy, among others. The challenge for LibreOffice remains the same as it has ever been: the fractious nature of the FOSS community and its tendency to stab itself with forks . ®</description>
 <enclosure url="https://image.theregister.com/?imageId=233237&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=233237&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Brand-new PS5 games can ship on disc in 2028</title>
-<link>https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline</link>
-<guid isPermaLink="false">d46ccd141a93c5b75dc36eb71f01632fe9141ddd425f3eed9d08a95ca188c361</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 20:34:50 +0000</pubDate>
-<description>Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports . The deadline gives publishers a date to work against for their disc orders, though publishers can still launch games after January 2028 as long as they make their order in time. Developers will also be able to re-order discs for games released before the deadline. Sony's July announcement received swift backlash, with players, preservationists, boutique publishers, and independent retail stores lamenting t … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case</title>
-<link>https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case</link>
-<guid isPermaLink="false">1f7486dbe225ff9258131ddf7d241f680629264bf0b0172eef72a364ad1d78ff</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 20:31:25 +0000</pubDate>
-<description>The rugged black iPhone case with a silver iPhone inside, showing magnet ring and lights, atop a cracked dark hard stone surface | Image: Mophie When Mophie's famous Juice Pack returned in 2024 , it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme , a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring so you can attach MagSafe chargers and all kinds of other magnet ring accessories . It's the same price as the regular Juice Packs too at $99.95 - the rare upgrade that doesn't cost more - and it's shipping this week. There's a lanyard loop and a Camera Control button cut-out, of course. Mophie's press release has more o … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/juice-pack-extreme-nav-image.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/juice-pack-extreme-nav-image.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Comic book legend Frank Miller has died</title>
@@ -345,17 +609,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595.jpg" medium="image"/>
 </item>
 <item>
-<title>DOJ links Megaspeed to alleged Nvidia chip smuggling</title>
-<link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
-<guid isPermaLink="false">c1892ef1eaabffa514c45764bf0e39637f93307171d3a6541062ee8dfe622ec4</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 19:40:46 +0000</pubDate>
-<description>The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times . The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan "Wally" Liaw, accused of funneling chips to China in violation of US export laws. Federal prosecutors allege Shuwei "Sam" Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang's re … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Microsoft patches 1,329 Windows bugs – and 2 are being exploited</title>
 <link>https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update</link>
 <guid isPermaLink="false">93ded2fa4af7c02d4846068fe5a60ba0f8fe7dcdbe2d280c08b42febc6f63939</guid>
@@ -376,17 +629,6 @@
 <description>Speakers are, fundamentally, very simple devices. That makes it entirely possible to build your own, and it doesn't necessarily have to be hard.</description>
 <enclosure url="https://www.engadget.com/img/gallery/how-easy-is-it-to-build-your-own-speakers/l-intro-1795664718.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/how-easy-is-it-to-build-your-own-speakers/l-intro-1795664718.jpg" medium="image"/>
-</item>
-<item>
-<title>Vampire Survivors is joining Netflix’s TV games lineup</title>
-<link>https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game</link>
-<guid isPermaLink="false">6a410b3ee2d5094823691144d93f92d72e90364eacde34d7a46b2b25c8dad0a1</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 19:23:46 +0000</pubDate>
-<description>Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell , Tides of Foscari , and Legacy of the Bloodmoon expansions, according to developer Poncle , and also supports multiplayer with up to four people - it's a pretty great game with a friend . The company's streaming games lineup has largely focused on party titles like Boggle, Overcooked , and a collection of Jackbox games , so Vampire Survivors represents something a little bit different in Netflix's c … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24617780/ss_054159adc52856d066d48bda02866da524c43439.jpg?quality=90&amp;strip=all&amp;crop=0,10.5,100,89.5" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24617780/ss_054159adc52856d066d48bda02866da524c43439.jpg?quality=90&amp;strip=all&amp;crop=0,10.5,100,89.5" medium="image"/>
 </item>
 <item>
 <title>New York Times sues SpaceX to stop Grok from stealing news in real time</title>
@@ -422,28 +664,6 @@
 <media:content url="https://www.engadget.com/img/gallery/uk-to-implement-under-16-social-media-ban-in-may-2027/l-intro-1796757085.jpg" medium="image"/>
 </item>
 <item>
-<title>How to download free ebooks on your iPad</title>
-<link>https://www.engadget.com/2335592/how-to-legally-download-free-ebooks-ipad</link>
-<guid isPermaLink="false">3bf194888465f8e6db8e64aa93e0072141ed1267c19a549c6288cb4f828167f9</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 19:00:00 +0000</pubDate>
-<description>From literary classics to romantasy hits, here's how to fill up your tablet's digital library.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-download-free-books-on-your-ipad/l-intro-1796149451.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-download-free-books-on-your-ipad/l-intro-1796149451.jpg" medium="image"/>
-</item>
-<item>
-<title>A data center trade group set new standards for companies</title>
-<link>https://www.theverge.com/news/1052007/data-center-coalition-standards</link>
-<guid isPermaLink="false">0b3757f8bfe718fa6bda0e33a9c4c53e70b1f4d6cb44630d6f959565c3e3e7e5</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 18:46:52 +0000</pubDate>
-<description>The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now committed to limiting the impact their data centers have on energy and water systems, in part by being more transparent about their operations. "It's in recognition of hearing from not just lawmakers at every level of government, but local communities as well," Dan Diorio, the coalition's executi … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic</title>
 <link>https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371</link>
 <guid isPermaLink="false">91d9baee229091881dca6a60e756c2697cc9dc2f46d3d3e4937cf97cbbc97f81</guid>
@@ -453,17 +673,6 @@
 <description>Time to update that Linux kernel again - unless you’re okay with leaving a vulnerability unpatched that could let an attacker hijack TCP traffic, that is. The vulnerability is cataloged as CVE-2026-143532 , with a CVSS score of 7.8, meaning it's rated high severity even though certain conditions must be met to exploit it. Per a writeup by security researcher Juan Agustin Niccolini, who is credited with finding and fixing the bug, the vulnerability is specifically in the Linux kernel’s TCP implementation, and it’s been present since the release of kernel 4.11 in April 2017 – nearly a decade. Niccolini told The Register there’s no evidence of exploitation in the wild yet, but the vuln could allow an unprivileged attacker not only to read all TCP traffic transmitted over a victim’s port, but to take it over as well. Niccolini told The Register that, like most of the flood of new vulns discovered in the last year, this one was discovered with the help of AI while he was looking for different issues in the kernel. If you’re familiar with TCP port binding, you’re likely going to make sense of this rundown quite quickly. Per Niccolini’s post to the oss-security mailing list on Monday, the issue starts from the very moment the vulnerable kernel binds a TCP port when it checks to ensure any sockets already on it won’t conflict. Once the socket request is cleared, the kernel caches details of a single socket on that particular port that already passed the check so that future port-binding operations will be faster. Were an attacker to submit a port reuse request that resembled the socket of record, the Linux kernel would simply accept the new one without checking because of the resemblance. "The attacker is now listening on the victim's address and port,” Niccolini explained. His writeup also includes a full proof of concept. A few specific conditions have to be met for an attacker to exploit the vulnerability, though. First off, the targeted service has to be listening on 0.0.0.0 – the IPv4 wildcard address. Second, the service can't also be listening on IPv6 on the same port. The attacker must also have permission to bind to the targeted port. If these conditions are met, an attacker could hijack incoming TCP connections without disrupting the legitimate application's listener. “The risk is high on services that run untrusted code or services that need multiple layers of security and can't tolerate a compromised app hijacking the traffic of another app,” Niccolini told us. To make matters a bit more serious, there’s really no good way to mitigate the issue without updating the kernel. “There is no general mitigation without side effects,” Niccolini noted, saying that the only solutions are things like unprivileged port binding, which can prevent the attack but could also mess with legitimate services. Linux kernel versions 4.11 to 7.4-rc3 are affected. V7.4-rc4 fixes the issue, as do stable releases 6.1.194, 6.6.164, 6.12.121, 6.18.67, and 7.3.8. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=255452&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=255452&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
-<link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
-<guid isPermaLink="false">b53b59c523b29b57d7a7eb0fcd4576311c2d272b905e2e24d0f8d48972a0d164</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 18:21:20 +0000</pubDate>
-<description>Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: "Humanity has lost control, collectively, over the AI we have created." The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>SQLite 3.55.0 ends the database's entirely human-written run</title>
@@ -477,17 +686,6 @@
 <media:content url="https://image.theregister.com/?imageId=230541&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Xbox brings GTA VI to Samsung’s smart TVs, no console required</title>
-<link>https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs</link>
-<guid isPermaLink="false">7b4ba74783456a630572674f4264ca23a3e0ae65f56967e9f24822b6a8496556</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 18:14:38 +0000</pubDate>
-<description>Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. "Samsung is expanding access to GTA VI on select Samsung Smart TVs via Xbox Cloud Gaming, marking the first time the game can be played directly on a Smart TV without a console," says Samsung . "With a copy of the game, a compatible Bluetooth controller and a high-speed internet connection, players can choose how they stream GTA VI : through their Game Pass subscription, by purchasing cloud playtime as needed or at … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Google just cut off support for Pixel 6 and Pixel 6 Pro – what to know if you own one</title>
 <link>https://www.zdnet.com/tech/google-ends-support-pixel-6-pixel-6-pro</link>
 <guid isPermaLink="false">3595d7dea8e91c788a082b7670c6665ce30887dcbab7a2a48d16828947f11b49</guid>
@@ -497,17 +695,6 @@
 <description>Google has ended support for the Pixel 6 and Pixel 6 Pro. Here’s what to know.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/6ba6c306-d808-45c2-936f-5662b42b1305.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/6ba6c306-d808-45c2-936f-5662b42b1305.jpg" medium="image"/>
-</item>
-<item>
-<title>Here's what you can do when your Fitbit won't sync</title>
-<link>https://www.engadget.com/2335587/what-do-fitbit-wont-sync</link>
-<guid isPermaLink="false">5fb37b1938884fb1696cc40c9256998ca68d6afe242aa1e975a1ead696c95b2c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-<description>Having trouble syncing your workout data from your Fitbit? Learn the most common causes of syncing issues and the steps that can get your tracker working again.</description>
-<enclosure url="https://www.engadget.com/img/gallery/heres-what-you-can-do-when-your-fitbit-wont-sync/l-intro-1796168782.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/heres-what-you-can-do-when-your-fitbit-wont-sync/l-intro-1796168782.jpg" medium="image"/>
 </item>
 <item>
 <title>Some businesses simply can’t stop a compromised agent, report finds</title>
@@ -530,17 +717,6 @@
 <description>Anyone looking to buy a new car could pay higher prices because of the global semiconductor shortage driven by AI data centers. It's the latest knock-on effect of Big Tech’s fierce competition for the world’s limited chip production capacity. The average cost of a new car will be $300 higher in 2027 because automakers are struggling to compete with tech companies in securing chip supplies, according to the automotive intelligence firm Mobility Global in Wall Street Journal reporting. Although automotive production delays have not yet become the norm due to chip shortages, The Wall Street Journal pointed to Japan’s Subaru being forced to temporarily idle its US factory for several days in October and November. Competition for scarce chips, especially memory chips, has worsened for anyone not building an AI data center, as chip suppliers divert production capacity to Big Tech’s needs. This supply shift is happening because data center developers are often “willing to pay up to 10 times the normal market price for semiconductors,” according to The Wall Street Journal. Read full article Comments</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>NYT sues SpaceX over copyright infringement</title>
-<link>https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement</link>
-<guid isPermaLink="false">8cb1d97585b03b42b2e3162e3b651800dbf53e850f1773ea841052433f4d0d89</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 17:53:00 +0000</pubDate>
-<description>The suit claims that Grok "recites Times content verbatim."</description>
-<enclosure url="https://www.engadget.com/img/gallery/nyt-sues-spacex-over-copyright-infringement/l-intro-1796752297.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/nyt-sues-spacex-over-copyright-infringement/l-intro-1796752297.jpg" medium="image"/>
 </item>
 <item>
 <title>A tale of two production designs: Ramayana and Whalefall</title>
@@ -851,28 +1027,6 @@
 <media:content url="https://image.theregister.com/?imageId=5315169&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Recovered files expose years of bar exam tampering in Arkansas</title>
-<link>https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open</link>
-<guid isPermaLink="false">b3142a31920c6ca71c8d052ff892edfa6c4922fe24ae77636f7b1f5500bcfee8</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 22:30:19 +0000</pubDate>
-<description>Nancie Givens spent decades working for the Supreme Court of Arkansas, most recently as the senior official in charge of the Arkansas bar exam for aspiring lawyers. But when she resigned that role in February 2026, a review of her office found that 11,400 important files had been deleted or "rendered unavailable." Most of the files related to the bar exam—including score sheets—should have been retained for 25 years. This sparked immediate concern; the court authorized Robert Brech, who ran the disciplinary Office of Professional Conduct, to look into the situation. What Brech found has upended the legal profession in Arkansas. Brech's review suggested that "at least eight" administrations of the state exam had been manipulated between 2020 and 2025. Points had been taken away from some candidates and given to others; in one case, the highest scorer on the exam had their score lowered so much that they were no longer the highest scorer. In other situations, the actual Scantron "fill in the bubble" test forms had been altered. As a result, some examinees passed the bar who should not have qualified. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg" medium="image"/>
-</item>
-<item>
-<title>New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head</title>
-<link>https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head</link>
-<guid isPermaLink="false">cdb0824ee81330dcce3cb2a096df26176dca72b9c44fef5fdb4ea9298aeeb8d3</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 22:07:54 +0000</pubDate>
-<description>The highly anticipated, triple-acting obesity drug retatrutide has outperformed the most potent GLP-1 class drug currently on the market, tirzepatide, in a head-to-head trial for weight loss, according to pharmaceutical giant Eli Lilly, which makes both drugs. In an announcement of topline results of a phase 3 trial , Lilly said that people with obesity (but not Type 2 diabetes) lost an average of 29 percent of their body weight (about 77 pounds) while taking retatrutide for 80 weeks; those taking tirzepatide (sold as Zepbound for obesity) lost 23.5 percent (about 62 pounds). In participants with obesity and Type 2 diabetes, retatrutide led participants to lose an average of 23 percent of their starting body weight, while tirzepatide (sold as Mounjaro for Type 2 diabetes) led to a loss of 17 percent, on average. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682.jpg" medium="image"/>
-</item>
-<item>
 <title>AI giants try to solve problem of too many agent standards by creating yet another standards group</title>
 <link>https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144</link>
 <guid isPermaLink="false">4f954ded9c2951c1dce0d96368f304b0ad0c2cb4bee6f13d1ad79cc13eeccaac</guid>
@@ -882,17 +1036,6 @@
 <description>There is no shortage of protocols and standards for managing large language model (LLM) context. Over the past two years, we've covered several . Now, in an effort to make model and agent context more fungible, a consortium of tech giants has come together to form a standards body to ensure the context generated by emerging agents and models is interoperable. Think the IEEE, but for AI agents. On Monday, OpenAI, Notion, Microsoft, and Nvidia announced the formation of the " Interoperable Context " initiative. XKCD fans already know the answer : It's another standard of course. Or is it? The goal is rather simple: promote and develop standards that give enterprises the flexibility to build on one platform and deploy on another as the AI ecosystem grows and evolves. "Every era has had its own ways to store and share context: ledgers, filing cabinets, documents, databases. Agents are the latest way to put that context to use. We believe this next era requires 'interoperable context,'" the group wrote in a statement. The effort comes at the same time as more and more people and orgs adopt AI tools and services like Claude Code, OpenAI Codex, and OpenClaw. These agents consume large quantities of data, including codebases, standard operating procedures, user preferences, or database schemas, and use them to build software, automate processes, and perform tasks. This context, the consortium argues, needs to be made available to different agents in common formats so users don't find themselves investing in a walled garden. As such, the philosophy behind interoperable context is less about building some new universal standard and more about ensuring that existing standards work together. “Where standards already exist, we will adopt and extend them. Where they don’t, we will develop them," the announcement reads. “The foundations are already taking shape. Widely adopted standards such as MCP, AGENTS.md, Agent Skills, and Agent Plugins already make it easier for users to reuse their context across agents.” We've covered many of these technologies over the past few years, and while specs like model context protocol (MCP) may seem like they've become the de facto standard, that's not necessarily the case. Standards are like opinions; everyone has one. For example, Pi Coding Agent, one of the most popular AI agent harnesses today, only recently added support for MCP. The project's creator has previously dismissed it as an unnecessary inclusion. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=1681567&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=1681567&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>California orders wireless carriers to publish accurate signal strength maps</title>
-<link>https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps</link>
-<guid isPermaLink="false">5fef59c04bd09ff618b30223a74266119970e7b8f3d813d495aa5de73f803aad</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 21:41:12 +0000</pubDate>
-<description>California's telecom regulator ordered wireless phone providers to publish detailed signal-strength maps in a rule that aims to give mobile customers more accurate data than the coverage maps carriers typically post on their websites. The maps should be accurate enough to show whether customers can make calls indoors or in vehicles, the state agency said. The new rule isn't scheduled to take effect until January 2028, and California state officials may have to fight a lawsuit from major carriers before they can enforce it. AT&amp;T, Verizon, T-Mobile, and the wireless lobby group CTIA all opposed the plan. Carriers could also get help from the Trump administration, which has tried to stop California from enforcing other phone service rules. The California Public Utilities Commission (CPUC) said on Friday that the rule requires facilities-based wireless carriers to "publish more detailed mobile coverage maps that show where customers can expect reliable phone service indoors, inside vehicles, and outdoors." The mapping requirement and other rules were adopted by CPUC commissioners in a 5-0 vote on Thursday. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-1152x648-1796672423.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-1152x648-1796672423.jpg" medium="image"/>
 </item>
 <item>
 <title>Windows XP desktop photog passes on to greener pastures</title>
@@ -1060,160 +1203,6 @@
 <media:content url="https://image.theregister.com/?imageId=1681829&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Tech workers say AI means more work, more stress</title>
-<link>https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817</link>
-<guid isPermaLink="false">a72ebf1efde67f32f884ab53dd7c00eaeb11be9aafe73652cdb9abcca4a73695</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
-<description>Nearly eight in ten employed tech workers surveyed by Oakland-based TechEquity say AI has increased stress at work, while most report heavier workloads. The nonprofit , founded by Catherine Bracy, a former Obama campaign technology official and author, surveyed 373 tech workers with help from labor advocacy group What We Will . About half of whom said they're employed and about a third of whom said they've been laid off. In a report released on Monday, TechEquity documents how US-based tech workers say AI has affected them, drawing on survey responses and interviews with 30 respondents. "Our research…shows how AI adoption and use are transforming tech work in significant ways that receive less attention," the report says. "These include productivity pressures without the efficiency gains, increased stress at work, shortfalls in the social safety net, and the proliferation of AI throughout the hiring process – along with tech workers’ increased interest in organizing and their reactions to prominent policy ideas in response to AI." The survey suggests AI is widely adopted in the tech sector, with 64 percent of respondents saying it has significantly altered how work gets done at their workplace. More than half (54 percent) of employed workers said that their employer tracks their use of AI tools, something that's likely true of many other telemetry-enabled applications and any cloud-tethered tools. Some 59 percent of employed respondents said AI had increased their workload, with 17 percent saying AI had increased their workload dramatically. Seventy-one percent among the employed said AI had shortened project timelines. And 78 percent said AI had increased stress at work. In the report, a respondent identified as Lisa said, "We’re not automating the right things. We’re just replacing ourselves, which really sucks. I feel like every artist is losing their craft to AI right now, programmers included. It’s very sad. I feel… some days I’d say I’ve been lobotomized, because I don’t know if I would even be able to code anymore manually." About half (48 percent) of respondents said they believed their work was being used to train their replacement or that AI was displacing workers more generally, a sentiment that has some considering leaving the tech industry. Just over three-quarters (76 percent) of employed respondents expressed concern about the effect of AI on their job security. Those fears appear to be well-founded. Outplacement firm Challenger, Gray &amp; Christmas on Thursday issued a report [PDF] indicating that US-based employers announced 75,321 job cuts in November, an increase of 71 percent from October. Andy Challenger, the firm's chief revenue officer, said, "Two things are behind the increase: companies responding to economic conditions and companies reorganizing around automation and AI." And on Wednesday, a report from a Goldman Sachs analyst noted that the impact of AI on the labor market is starting to show . In August, similar signals s</description>
-<enclosure url="https://image.theregister.com/?imageId=5314821&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314821&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>LG battery biz pulls plug on factories worldwide after cyberattack</title>
-<link>https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932</link>
-<guid isPermaLink="false">b67c0a7cfd14b3bf90d6d5dfc91fdc303e47334f47101b65258de55c462a644c</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 13:15:00 +0000</pubDate>
-<description>South Korean battery giant LG Energy Solution has hit the brakes on production at all 15 of its manufacturing facilities worldwide following a cyberattack. The Tesla and General Motors supplier said it detected an external attack on its computer systems early Sunday morning and promptly pulled the plug on its networks to prevent the intrusion from spreading. "As of 3:00 PM today (Dec. 7 Korea Standard Time), seven of our 15 global production facilities have completed system inspection and resumed production," an LG Energy Solution spokesperson told The Register . "The remaining facilities are expected to resume production in phases following safety checks, and we will provide an update on the timing of full resumption once it is confirmed." LG Energy Solution, which manufactures batteries in South Korea, the US, Canada, Poland, and China, hasn't disclosed which factories remain out of action or when it expects to have its entire manufacturing operation back online. Local media reports suggest ransomware is to blame, although the battery biz has yet to confirm this publicly. The company did not respond to specific questions about the nature of the attack or whether any customer deliveries are affected. In a regulatory filing on Monday, LG Energy Solution said it was still assessing the financial impact of the shutdown. Its South Korean entity alone generated 7.66 trillion won ($5.8 billion) in revenue last year, accounting for 32.4 percent of the battery maker's global revenue. The security snafu may extend well beyond LG's battery business, however. LG CNS, the conglomerate's IT services and cloud computing arm, disclosed on Monday that it too had detected signs of a suspected intrusion on Sunday, this time involving virtual desktop infrastructure (VDI) it operates on behalf of several LG subsidiaries. The IT outfit subsequently blocked access to the affected systems, leaving employees at some LG companies temporarily unable to access their cloud-hosted desktops. In a statement reported by Yonhap, LG CNS said some of those systems had since been restored and it had yet to uncover evidence that personal or customer information was stolen. LG hasn't said whether the same attackers were behind both incidents, nor has either business disclosed how its systems were breached. The battery maker shut down its own networks to contain the attack, and there's no evidence that the crooks had access to the factory floor equipment. South Korea's Ministry of Science and Information and Communication Technology has launched an investigation into both incidents, having received reports from the companies via the Korea Internet and Security Agency (KISA). The cybercrime arm of the Korean National Police Agency is also looking into the intrusion , including whether other businesses under the LG umbrella have been compromised. "We are continuing to work closely with relevant authorities to investigate the precise circumstances surrounding the incident and the extent</description>
-<enclosure url="https://image.theregister.com/?imageId=5314935&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314935&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Most Brits are still unaware of January landline switch-off</title>
-<link>https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957</link>
-<guid isPermaLink="false">35965f0b413539df0e7eda10c8cd7dea0ac123c4d828797856c3b8067b18276c</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 12:32:00 +0000</pubDate>
-<description>UK residents remain blissfully unaware that the landline phone network will be switched off at the end of January, with 85 percent of users reporting they did not know the deadline. This figure comes from price comparison service Uswitch , which claims that the vast majority of users still do not know the switch-off date is 31 January 2027, half aren’t even aware this is happening at all, and a further 28 percent are unsure. Its research shows that the industry has largely failed to make the general public aware of the looming deadline in the country-wide migration to all-digital services. This only applies to those with a BT line: many customers have their phone service provided by companies such as Virgin Media on a different network with a different schedule for the switchover. Openreach, the infrastructure arm of the UK’s former telecoms monopoly BT, issued a warning letter at the end of October to telecoms providers that use its nationwide network, as The Register reported at the time . Uswitch claims that Openreach’s own figures showed that roughly a million lines still hadn't migrated to Digital Voice services at the time that letter was sent. We asked Openreach for comment on the Uswitch findings, and if it was planning any further action to make people aware of the switch-off. Openreach already has an information page about the switch-off , but this is of little use if customers are unaware it is happening in the first place. For most home users, the switch-off will mean plugging their telephone into the back of their broadband router instead of the traditional wall socket. This is if they choose to continue with a landline phone service, as many people simply use a mobile phone for all calls these days. However, there are other devices than phones that rely on the legacy public switched telephone network (PSTN), which may include point-of-sale terminals, fire and security alarms, and personal care alarms for elderly and vulnerable people. Uswitch also highlights one of the drawbacks of the switchover to a Digital Voice service; if there is a power cut or your router loses power some other way, your phone will not work. This is in contrast to the legacy PSTN, where the exchange supplies a small amount of power to the handset. More than one in five (22 percent) of landline users believe their phone will still work in a power cut after the switchover, it says, while some expect their phone to stop working completely, that they will have to pay more, or will need a new handset to use digital services. “Most lines have already moved over, and for those that haven't, your provider will arrange the switch. With eight weeks until the old landline network closes, now is a good time to check where your line stands and what support is on offer,” said Uswitch broadband expert Max Beckett. "Most providers are writing to customers before their switch and offering extra help to vulnerable customers, including people with telecare alarms. Anyone who ha</description>
-<enclosure url="https://image.theregister.com/?imageId=254075&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=254075&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?</title>
-<link>https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769</link>
-<guid isPermaLink="false">c4ac782281e209f81e80ea3e6c72e4071992191b7b4cbae960bfa8a64c3047ac</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 11:45:00 +0000</pubDate>
-<description>Forgive us if we're feeling a bit like we've been listening to Chicken Little, but once again it seems like we need to dispel rumors that AI is destroying the world. You can listen to the latest episode of The Kettle right here on this page, as well as on Spotify , Apple Music , or YouTube . Those platforms also let you subscribe to The Kettle, so you are always notified when the latest episode goes live. No, the sky is not falling, and yes, encryption still works – but there is a "but." Join Kettle host Brandon Vigliarolo, security editor Jessica Lyons, and senior reporter Tom Claburn, who this week are breaking down why all of us, and our encrypted stuff, are still safe, but why you should still probably get moving on post-quantum cryptography now before AI actually breaks it. What, you didn't think a quantum computer was going to be the thing to destroy cryptography, did you? A lightly edited transcript is included below: Brandon (00:06) Hey folks, welcome to another episode of The Register' s Kettle podcast. I'm your host, Reg reporter Brandon Vigliarolo, and oh my gosh, wouldn't you know it? The sky is falling again. This time around, it's the cryptography apocalypse, with everyone freaking out and saying we all need to move to post-quantum crypto ASAP, but not because of quantum computers – it's all AI that's the source of fear now, unsurprisingly. With me to talk about the latest digital world-ending threat that we're facing is Reg cybersecurity editor Jessica Lyons. And our senior reporter Tom Claburn, thanks to you both for coming on. So I wrote a story earlier in the week about what I thought was going to be a one-off warning from the NSA about accelerating PQC adoption. But lo and behold, it turned out to be the start of a whole big hubbub this week. Jess, walk us through a bit about what just happened, because I felt like it was coming out of nowhere relative to the level of drama it's caused. Jessica Lyons (01:06) Right. I think also now in the age of X and social media, that kind of amplifies all of these world-ending crises. But we could go back 30 years, because fears of Q-day and quantum computers breaking cryptography have been around over the last three decades. These fears that eventually there is going to be a quantum computer that is going to break cryptography as we know it—that hasn't happened yet. Every time you talk to someone, they're like, "Oh, it's ten years out. It's ten years out." And that's been going on for thirty years now. So now we have AI. Brandon (01:44) Modern current quantum computers aren't even really a threat to existing cryptographic models, right? Jessica Lyons (01:50) No, they're not. So again, this has been this theoretical threat for a really long time. And then now we have AI, which seems to threaten everything on the internet at any given week. And this week, it's cryptography. So over the weekend, there are these rumors and blog posts, and one of them titled "Holy Shit, Holy Shit, Holy Shit," ab</description>
-<enclosure url="https://image.theregister.com/?imageId=5314795&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314795&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Airbus builds a 'Plan B' for the day AI stops being cheap</title>
-<link>https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655</link>
-<guid isPermaLink="false">7a65a9c5acd1807f6113bff1d2157f965c51714f66e63ac7d7029d62a554b41d</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
-<description>AI price inflation is something Airbus is factoring into its disaster recovery blueprint, according to the aerospace designer’s executive vice president of digital. "T he price that we are currently paying for AI solutions is very low," Catherine Jestin, executive vice president of digital at Airbus, told The Register . She said software vendors always try to ratchet up licensing bills when negotiating renewals and suspects " the same mechanism with the AI providers." Tokenomics, the economics of tokens (the currency of AI), is a major challenge for enterprises. Forrester warned in July that software budgets will expand next year as vendors raise their prices or add usage charges to "pass on their AI costs." Gartner questioned in January whether the all-you-can eat AI buffet will last . Microsoft, OpenAI, Anthropic and GitHub all moved to usage-based billing this year, causing some concern for customers. Airbus uses Anthropic's Claude for development, Google's Gemini alongside Google Workspace, and is creating 17 agents in various functions of the organization. To protect itself against what seem like inevitable price rises, Airbus builds risk into every business case, Jestin said. " My business case needs to be resilient, even if the price of the AI engine is increasing by five times," she said. "If we don't get there, then we start to be very, very cautious in the development." The second safeguard is a fallback. "If the price of your agent is becoming too high, you need to have a B plan where you can go back to human." Airbus already budgets for staff and contractors. " Tomorrow we ask the business to say, 'okay, now you will have to budget for your agents, and it will be your decision to balance your workforce between humans internal, humans external, and the agents'." Keeping meatbags in the loop also maintains balance and means Airbus is not exposed if the AI goes down or becomes too expensive. "We build the disaster recovery plan from day one, which is much easier than to build it retrospectively," said Jestin. "Just [to] make sure that we have this sensitivity analysis from day one to only build AI where it makes sense and not necessarily everywhere. Because we're saying that at some point, the price that we will have to pay for AI agents will be much higher than what we pay today." Rising energy and water costs won’t help, and a combination of both could "really hurt," she added. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5314659&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314659&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Behold a Blue Screen of Bus Stop</title>
-<link>https://www.theregister.com/offbeat/2026/12/07/behold-a-blue-screen-of-bus-stop/5314713</link>
-<guid isPermaLink="false">da32e6f55440d0239e62bc06a3744a42b3d0899e397f39c91b2f8a873827af01</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 10:15:00 +0000</pubDate>
-<description>Being a bus driver is a tough job. You have to watch out for oblivious pedestrians, drivers who won't let you pull out, and now Windows telling the world you unloaded without canceling pending operations. Wait. What? Spotted by eagle-eyed Register reader Ian McCallion in the Hampshire town of Romsey, the display is either telling waiting passengers the bus driver is an impatient soul, or Windows is having a bit of a moment. It's a classic Windows Blue Screen of Death, which certainly makes a change from a tedious list of public transport vehicles due at the stop. There is a Windows bugcheck message , DRIVER_UNLOADED_WITHOUT_CANCELLING_PENDING_OPERATIONS ( 0xCE ), which indicates that the driver (probably not the meatbag behind the wheel) failed to clean up after itself. Helpfully, the blue screen points to hardlock.sys , a legacy software licensing driver rather than a bus driver barring the door to keep the night's drunks off the vehicle. Ian told us: "'The driver unloaded without cancelling pending operations' sounds as though Windows is blaming a bus driver for ordering everyone off the bus part way through the journey." Microsoft is not above blaming somebody – anybody – else when Windows has a whoopsie. Still, the operating system could show more resilience than jelly nailed to the ceiling when a driver soils itself. The version of Windows running behind the scenes looks a few years past its prime, too. Unfortunately, the screen isn't tall enough to show a fix. After the words "follow these steps:" there's only the bezel and the fresh Hampshire air. It does invite suggestions, though, and we're surprised nobody has stuck a Post-It note beneath it that says "Use Linux instead" or something equally helpful. Less technically minded passengers might be confused by this message and regard the next bus driver with suspicion. Nobody wants someone unloading prematurely on a bus, do they? ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5314717&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314717&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself</title>
-<link>https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563</link>
-<guid isPermaLink="false">c6f7f1d25f22b07d4ee1f7376e9c18dca7ac5368294d23c7f8dca2c5029d3959</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 09:33:00 +0000</pubDate>
-<description>As usual, Douglas Adams got it right 50 years ago in The Hitch-Hiker's Guide To The Galaxy , where the philosopher Majikthise protests the activation of Deep Thought, the supercomputer intended to calculate the Answer to the Ultimate Question of Life, the Universe, and Everything, fearing it will put philosophers out of work. "I mean," he grumbled. "What's the use of our sitting up half the night arguing that there may or may not be a God if this machine only goes and gives you his bleeding phone number the next morning?" Welcome to being a mathematician in the year of our AI 2026. There is an urgent and apprehensive discussion going on within the math tribe. What problems do you spend your 50-year career on if AI can crack out proofs of hard problem solutions in the time it takes an intern to learn how to spell Lobachevsky? What do you even teach math graduates? There are plenty of reasons for the laity to pay close attention to this debate, not least because it prophesies the future of all professions. If even math, with its cadre of the most off-the-scale intellects on Earth, is vulnerable, resistance is futile. More immediately, this business of hard problems being nothing to the churning megabrains has direct and worrying consequences. At the time of writing the details are unclear, but something has been issued from the frontier labs that has scared the holy bejeezus out of numerous tech companies and not a few security agencies. It's something to do with online encryption , and organizations must move to post-quantum encryption as soon as they can. Encryption is the textbook case of a hard problem, being based on one-way functions that trivially create keys but are too computationally intensive to be used in reverse to reveal them. You can multiply very large prime numbers together to create another even larger number, but there's no reverse process except working through the options. Quantum computing (QC) can theoretically use physics to factor out the primes, so even though QC still does nothing useful, a whole new set of QC-proof cryptographic techniques have been evolved in the off-chance that one day they might. You can even create your own uncrackable encrypted messages by using a couple of dice, a pencil and a notebook to create a one-time pad. (The safe transfer of keys is left as an exercise for the reader.) Now, rumors have it, AI has found a way to bypass the number theory that stops conventional computers from factorizing large numbers. The more febrile say that they can actually do this quickly enough to blow the doors off internet secrecy overnight. The more sensible say it's more likely that a theoretical possibility has been uncovered, and it's not actually useful enough yet to be a danger right now. There are many nuances here, for example the new direction isn't just about factorization but is attacking more fundamental problems, such as P ≠ NP. P ≠ NP is the conjecture that there are two classes of problems, those that</description>
-<enclosure url="https://image.theregister.com/?imageId=5314566&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314566&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Power isn't enough — the shift to AI inference means enterprises need to focus on maximum efficiency</title>
-<link>https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579</link>
-<guid isPermaLink="false">71d0fd2e9228b05397d9bef5e39f819b2a146d0e4e0d6331937073fba17785d2</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
-<description>For the last two years, the enterprise AI conversation has been dominated by one obsession: how many GPUs can you squeeze into a rack? It was an era defined by brute-force training and the frantic search for accelerator capacity. But that era was also relatively short-lived. That's all changing as the nature and location of AI workloads shifts. Today, inference is replacing training as the most common workload. McKinsey believes that it will become the dominant AI datacenter workload by 2030, accounting for more than half of all AI compute. Inference is less power intensive than the training workloads which led to the creation of the LLMs developed by AI frontier labs. That shift still impacts AI budgets. Inference models running continuously draw power for every query. Their cost arrives every month as an operating expense rather than a single capital event. So, when Gartner projects 55 percent of AI-optimized Infrastructure-as-a-Service spending as inference-based this year, FinOps folks should sit up and take notice. Running a single training job costs you dearly if your infrastructure isn't working at its best, but at least that cost ends with the training run. Inference loads never switch off, which means that every wasted watt is a constant cost that keeps eating into your bottom line, soaking up resources that could be directed towards innovation. Conversely, every efficiency gain you make is a cost saving that compounds for as long as the service runs. With this in mind, AI deployment and operations teams should ask themselves two questions. First, where is the always-on work running? And second, what silicon is it running on? Increasingly, the answer to the first question is "on hardware that we control". According to Fujitsu, more organizations are now prioritizing the repatriation of AI infrastructure to maintain control over their data stack and avoid the unpredictable costs of public cloud egress. Power, cooling, density, cost — and sovereignty It's more than budgets that determine how much AI capacity gets built these days. Upstream constraints play an important part as datacenters contend with other factors like EVs for power. The International Energy Agency (IEA) expects installed datacenter capacity in Europe to spike by about 70 percent on 2024 levels by 2030. The datacenter industry would like it to be more than that, with a projected growth of 130 percent based on the analysis of project pipelines, but there's only so much grid to go around. Delays and constraints are holding deployments back. The problems facing AI deployment teams aren't just about energy availability. They're also about red tape. Under the EU's Delegated Regulation 2024/1364, datacenters with at least 500 kilowatts of installed IT power must report their key performance indicators to a European database. Beyond that, in September the EU proposed a common rating scheme for datacenter energy use. So, for AI teams, parsimony - the quest to do more with less -</description>
-<enclosure url="https://image.theregister.com/?imageId=5314592&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314592&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Techie read the manual and learned how to anonymously troll a horrible boss</title>
-<link>https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550</link>
-<guid isPermaLink="false">1e54ec9db8cfab52070310e7d08c15fe617a314bc6cbd01b342e23877e3db1de</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 07:34:00 +0000</pubDate>
-<description>Have you really gone back to work for another week? Before you resume your toil, ask another question: " Who, Me? " It's the name of the weekly reader-contributed column The Register runs each Monday morning to share your errors of judgement, fact, and execution. This week, meet a reader we'll Regomize as "Gerald" who told us he learned to program in C with an ancient Microsoft IDE called QuickC. "I figured out how to make libraries on my own," Gerald wrote. "Then, I got an itch to learn better, and I made the mistake of reading the Microsoft reference books that came with QuickC." "After the books got done with me, I could no longer make a library," he wrote. We mention this because Gerald's career eventually saw him work with Novell’s Netware, a product he said offered vastly better and brilliantly clear documentation and a searchable database with which to explore it. "I was be-bopping around through the documents, and then, me being me, I just had to search with the keywords 'security,' 'password'," Gerald told The Register . "Up came a number of references to guest accounts, which I thought would be irrelevant since we would of course have sealed those off." Gerald was wrong because when he tried to send a terminal message from a guest account to his own PC, it worked. At this point in his story, Gerald introduced his two managers who he urged us to call Bob 1 and Bob 2 in homage to members of DEVO. Your correspondent is totally cool with that and owns an Energy Dome to prove it! But we digress. The two Bobs sat in offices across from each other. Gerald found Bob 1 was a nasty paranoid bully. "If you said good morning to him, he would squint and often respond with something like 'What are you trying to say?'" Bob 1 was also very controlling. Gerald jumped through all the right hoops to arrange travel to another site for an important project. "I scheduled production time, coworkers, and materials for a machine trial," he wrote. "Bob 1 decided to set up a meeting for that week and told me I would have to reschedule everything, including flights." Gerald pushed back, and Bob 2 supported him. The incident left a bad taste in Gerald's mouth, until a few days later he remembered the Netware guest account and realized he could use it for evil. "I sent 'We saw what you just did' to Bob 1," Gerald confessed. He then made a habit of sending similar anonymous missives to his annoying manager. "Every week or so, I would send something like 'We're watching you' or 'Don't do that again.'" After Gerald had sent a few of these messages, Bob 2 said he had seen Bob 1 occasionally flinging his door open and looking up and down the hallway in a nervous state. Gerald couldn't stop himself from reacting to that news, and Bob 2 picked up on that and demanded to know what was going on. A full confession followed. Bob 2 didn’t discipline Gerald and instead sometimes told him to send more messages after moments in which Bob 1 misbehaved. "I would then send something</description>
-<enclosure url="https://image.theregister.com/?imageId=5314571&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314571&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Hardware shortages saw Docusign shift 300TB from on-prem to the cloud</title>
-<link>https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896</link>
-<guid isPermaLink="false">bef4e87c362dbb254b7bf8bf36d1a838c24c781e260b0ad53c31b8c1ad966ae0</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 05:50:29 +0000</pubDate>
-<description>Cloudy contracting-as-a-service platform Docusign has shifted its flagship eSignature service into Azure, largely because it couldn’t reliably procure the hardware needed to scale it on-prem. Docusign revealed its move in a December 4 post in which senior principal engineer Josh Meier points out that the company was founded in 2003 – “well before cloud infrastructure existed at enterprise scale, and until recently eSignature ran almost entirely on infrastructure we owned and operated ourselves.” That infrastructure was substantial: Meier said Docusign calls its core database the “DSDB”, runs it on Microsoft’s SQL Server, and stores over 300TB of data across five sites. The company has scaled the infrastructure supporting it for years. “For most of those two decades our answer to growth was a bigger machine,” Meier wrote. “More cores, more memory, faster storage, a new generation of hardware every few years. That worked well enough that we had no particular reason to revisit it.” But the company eventually reached a point at which scaling its infrastructure by adding more cores worsened performance problems. “The database engine itself was the limit,” Meier wrote. “We did the tuning work anyway, and it mattered. Index changes, query rewrites, moving some read workloads off the instance entirely. All of it bought us quarters rather than years. By that point we were tuning to hold steady rather than to grow.” The company eventually devised an architectural fix: decomposing DSDB and sharding the highest-volume data horizontally. “Sharding is an operating model more than a one-time split of a database into N pieces, and it assumes you can add a shard when one gets hot,” Meier explained, before revealing “That assumption is the part we couldn't satisfy on-prem.” “In our own data centers, a new shard is a purchase order. It's rack space, power, network, a hardware lead time measured in months, and a capacity forecast you have to commit to roughly a year ahead of when the load actually shows up,” he wrote. But Docusign has struggled to get the hardware it needed. “Supply chain conditions over the last several years made those lead times both longer and considerably less predictable. So we would have been building an architecture around a promise we couldn't keep: add capacity when you need it,” the engineer lamented. Customer demand was another factor behind Docusign’s cloudy choice. “Our customers increasingly want their data processed and stored inside a specific country rather than a specific region, and that trend shows no sign of reversing,” Meier wrote. “Operating a data center in every country we sell into is not a business we want to be in. Cloud regions make in-country presence a project measured in months instead of years.” The company also wanted to modernize other parts of its stack, including managed data services, Kubernetes, elastic capacity for test environments, plus modern identity and secrets handling. “On-prem, each one means standing</description>
-<enclosure url="https://image.theregister.com/?imageId=248518&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=248518&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Linus Torvalds plans to ‘drag my feet’ on next kernel, due to ‘holiday food coma hibernation mode’</title>
-<link>https://www.theregister.com/os-platforms/2026/12/07/linus-torvalds-plans-to-drag-my-feet-on-next-kernel-due-to-holiday-food-coma-hibernation-mode/5314887</link>
-<guid isPermaLink="false">12b14d4afe3da03accd005bd663570c71f08c6413187c185d57eb326f6bb656d</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 04:40:39 +0000</pubDate>
-<description>The development cycle for version 7.5 of the Linux kernel is going to be a little longer and more relaxed than usual, after Linus Torvalds explained that he and other key kernel maintainers deserve a proper break over the festive season. Writing in his weekly state of the kernel post, Torvalds announced release candidate 6 for version 7.4 of the kernel. Each new version of the kernel usually requires seven release candidates, and Torvalds usually announces them and final releases on Sundays, meaning version 7.4 will likely debut on December 20 – just in time for Christmas. Another of Torvalds’ rules is that the merge window for the next version of the kernel opens as soon as the latest full version drops, and anyone hoping to contribute needs to have their code ready at that time. He and other maintainers then spend a couple of weeks working on new submissions, before releasing rc1 for the next kernel. Plenty of developers submit code later than that, a practice Torvalds has often bemoaned. The timing of Linux 7.4, and Torvalds’ desire for a break, mean he wants kernel devs to stick with the rules this time around. “I expect everybody to relax over the holidays. Including me,” he wrote. “So I don't actually think I'll start doing much merging immediately after the 7.4 release - ('ll certainly do some of it, but not very actively.)” “But I *also* don't want to see people sending me delayed pull requests,” he added. “Put another way: the next merge window will be a very leisurely one and I expect to drag my feet because I have family around and other things to do. But that does *not* mean that pull requests could then be late.” “Quite the reverse: I would want everybody else to get their pull requests lined up early, so that all the other maintainers can also go into holiday food coma hibernation mode.” “Let's make the holiday season quiet and calm for everybody. Line everything up *before* Xmas. Send me your pull request for 7.5, and then just close up shop.” If developers can’t meet that deadline, it’s not the end of the world. “Don't think things are so critical that they have to happen for 7.5 if you can't get it done before Xmas,” he wrote. “There's a whole new year coming up, and we'll have releases that don't have holidays.” One thing standing in the way of Torvalds’ plan is the size of Linux 7.4 rc6. “The release candidates are slowly — oh so slowly — starting to shrink,” Torvalds wrote. “Of course, ‘starting to shrink’ is still way above the historical sizes: this is not a small rc6 release by any means.” That’s likely due to the use of AI increasing the number of kernel contributions . Other than the size of the release, Torvalds can find nothing that “looks off.” So hopefully those who want it will be able to put Linux 7.4 under the tree this year. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=251981&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=251981&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>VMware sues Rimini Street for alleged license breaches</title>
-<link>https://www.theregister.com/virtualization/2026/12/07/vmware-sues-rimini-street-for-alleged-license-breaches/5314878</link>
-<guid isPermaLink="false">5dba9b92ebda79f8794f21ce3e0809fb1803d3b023fcd0d1851d7dde613308a6</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 03:04:15 +0000</pubDate>
-<description>VMware has sued third-party support provider Rimini Street for breach of software licenses, 13 days before some of its software licenses are due to expire. In a December 3 court filing [PDF], VMware acknowledges that Rimini Street has multiple licenses and subscriptions for its wares and alleges “unauthorized reproduction and distribution” of its products. The licenses cover vSphere versions 7 and 8. VMware claims its deals allow Rimini Street to run vSphere in the USA, but that the third-party support provider “has obtained and made unauthorized copies of VMware software products in the United States and distributed them to its affiliates and operations in Brazil and India.” Another allegation stems from VMware’s attempts to audit Rimini Street. Virtzilla says it informed Rimini Street of its intention to conduct an audit on March 31, 2026, and suggested the audit would take seven weeks. “Over the following months, Rimini repeatedly delayed its responses, required repeated follow-ups before responding to routine requests, refused to provide contractually required information VMware needed to verify Rimini’s compliance, and failed to schedule the validation session needed to complete the review,” VMware alleges. “Since September 25, 2026, Rimini has stopped responding altogether.” The limited audit VMware says it was able to conduct yielded evidence of what the Broadcom business unit claims is “an unusually large development environment and hundreds of virtual machines that appear in Rimini’s own backup systems but are absent from the deployment data Rimini provided.” VMware thinks that’s an indicator of “potential additional unauthorized deployments or uses of VMware software that Rimini has refused to explain.” One of Rimini Street’s deals with VMware covers vSphere+ and VMware Site Recovery Manager and expires on December 16 th . VMware filed this suit on December 3 rd . A Rimini Street spokesperson told The Register, “The subject of the litigation is an apparent contract dispute between VMware and Rimini Street regarding Rimini Street's VMware licenses,” before adding “Rimini Street does not comment on active legal matters.” This is about more than compliance The Register ’s virtualization desk can’t help but think that this lawsuit is about more than whether Rimini Street’s VMware licenses and subscriptions are in order. We advance that argument because VMware will end support for version 8 of its vSphere and Cloud Foundation products in October 2027. VMware very much wants its customers to jump to version 9, but some customers have perpetual licenses for vSphere version 8 and can therefore keep using it forever if they are willing to go without official support. Migrating away from VMware is a complex and risky process . Working with a service provider like Rimini Street may be a more palatable way to keep vSphere 8 alive – but also deprives VMware of some revenue. Rimini Street has told your correspondent that its VMware support service is</description>
-<enclosure url="https://image.theregister.com/?imageId=5314884&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314884&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Infosys founder says not hiring entry-level staff due to AI is a business-killer</title>
-<link>https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871</link>
-<guid isPermaLink="false">94178ac262d76e087031b79de0c912a4a0ddbb6e122c8e95ebbc7296014c7eb7</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 00:32:33 +0000</pubDate>
-<description>Infosys founder Narayana Murthy has urged Indian tech businesses to continue hiring entry-level staff, arguing that relying on AI instead is counterproductive. Murthy last Friday delivered a lecture in honor of Prof. Vaidyeswaran Rajaraman, an early champion of computer science education in India who is widely credited as a major influence for the rise of the nation’s technology sector. “When the cost of building software falls, the world will want far more of it,” Murthy argued. “Every function of a large corporation will need systems rebuilt for AI. Every AI system … must be fed with clean data. Therefore the challenge is to provide this AI system with clean data, well-tested data, secure data, and well-governed data.” “Our task therefore is to make sure that Indians build it and they turn AI from a job eliminator to a job creator.” Murthy advised Indian companies to continue hiring graduates. “An industry that stops hiring young people today will have no architects, no designers, no project managers ten years from now. Therefore, that's a big mistake.” He thinks businesses should hire graduates and place them in small teams that are responsible for verifying the output of AI. “Verifying AI's work is a valuable skill and an excellent way to learn,” he said. The Infosys founder also thinks tech services businesses must adopt value-based pricing to keep their pricing high. “If a task needed 10 engineers earlier, but it needs only four today, a headcount-based contract simply hands down our productivity gains back to the customer as a price cut and our companies will shrink in revenue,” he argued. “On the other hand, if we price deliverables by outcomes that we deliver to our customers, those gains will become our growth and growth is what creates jobs.” Japanese artist leaks personal information to confuse crims Sogen Handa, a Japanese artist, says he created a deliberately insecure WordPress site and filled it with 600 million AI-generated fake personal records, in the hope that they leak. “The 600 million figure refers to the number of data breaches that occurred in Japan from January through November 25,” he wrote . “I think we need to adopt a new approach to protecting personal information, and to do that, we need to strip the information itself of its meaning.” Handa said he will publish details of his honeypot sites and visualize attacks in real time. China grabs asteroid sample China’s Tianwen 2's mission has successfully obtained a sample of asteroid 2016HO3, aka 469219 Kamoʻoalewa. The probe launched in May 2025 and arrived at the asteroid in July 2026. On Saturday morning, according to Chinese state media , the craft “synchronized its velocity and attitude with the asteroid's rotation and aligned with the target sampling site through autonomous navigation and control.” From a distance of just 30 meters, the probe “descended vertically, made high-precision contact with the designated area on the 2016 HO3 at 11:59 am, and soon collected s</description>
-<enclosure url="https://image.theregister.com/?imageId=241566&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=241566&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Lisp machines refuse to stay consigned to the parentheses of history</title>
-<link>https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377</link>
-<guid isPermaLink="false">65bb40006da92a6d4552c5bbc2a396c315bd502a4ec79e7cfa7ed9da163aed2f</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Sun, 06 Dec 2026 11:45:00 +0000</pubDate>
-<description>Lisp machines are enjoying a revival, with emulators bringing old software to modern hardware as Symbolics resumes development of its Genera environment. On November 19, the Computer Conservation Society organized and hosted a talk by Dr Stephen Kaisler , called Lisp Machines: Hardware and Software Architecture Influence . Kaisler's talk was recorded and it's available on YouTube . It's worth a watch. The talk covered the evolution and development of the original Lisp Machines, which evolved into graphical single-user workstations from the same roots as the seminal Xerox Alto , whose windowing Smalltalk interface famously inspired the Apple Lisa's pioneering GUI. In the 1970s and 1980s, multiple companies made Lisp Machines: very expensive, high-powered machines designed and built to run Lisp right from the CPU microcode upward. Kaisler talked about the different families of Lisp Machine, from Xerox, Tektronix, Texas Instruments, and perhaps most famously, from Symbolics. This company had the very first dotcom domain on the internet, and we wrote at length about their OS and its profound differences from the Unix world later in 2023 in the War of the Workstations. Kaisler dissected the different companies' microcode approaches, what the differences mean, and more besides. This year's talk had two main themes. One was the very different development model that Lisp machines enable, far from the Unix model most people know today. Conventional development on Unix and Windows generally treats source files, development tools, and executable programs as separate components. Lisp machines kept these as one integrated whole: your OS is in the same language that you're editing, meaning that you can stop a program, change the value of some variables, and then continue running it from where it left off. The other theme was more timely: he talks about the difference between 1970s-style symbolic AI and modern generative AI. Modern LLMs learn statistical patterns from training data and generate text by predicting successive tokens. Their responses can vary even when given the same prompt, complicating testing and verification. Symbolic systems instead represent knowledge and manipulate it through explicit rules. Kaisler gave a previous talk at the same venue, which we reported on back in 2023 , focusing on the effort to revive and modernize Medley Interlisp. The modernization project is still ongoing, and he encouraged people to give Medley a try. Interlisp gained some significant new programs just days after The Register published that article. The late great Doug Lenat, founder of one of the most ambitious symbolic AI efforts ever, the continuing Cyc Project, achieved his early fame for two pioneering symbolic AI projects. They're famous enough that both have their own Wikipedia articles: Artificial Mathematician , or "AM" for short, and Eurisko. Both were written in Interlisp, and at the time of Kaisler's 2023 talk, were thought to be long lost. However, a f</description>
-<enclosure url="https://image.theregister.com/?imageId=5314393&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314393&amp;width=1280" medium="image"/>
-</item>
-<item>
 <title>83% of businesses delete data to cut costs – and most regret it, study shows</title>
 <link>https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study</link>
 <guid isPermaLink="false">5e82b3da0efaa3f6ba5a1efd2388ffd31fbff6e4c370e825e18873a70010fe47</guid>
@@ -1311,39 +1300,6 @@
 <description>With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threats. Here’s what’s new.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Advanced-Protection-on-Android.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Advanced-Protection-on-Android.jpg" medium="image"/>
-</item>
-<item>
-<title>Your Pixel Watch can unlock itself and turn prompts into widgets now – here’s how</title>
-<link>https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1</link>
-<guid isPermaLink="false">e41a43f79916b02eee7b87dbcc7cdd12e77a035b715a22bc1521aff8355201fa</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Wed, 02 Dec 2026 17:38:56 +0000</pubDate>
-<description>A new Wear OS 7.1 update brings two exciting features to recent Pixel Watch models. Here’s how they work.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg" medium="image"/>
-</item>
-<item>
-<title>The iPhone Duo is outselling better foldables from Samsung – but why?</title>
-<link>https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy</link>
-<guid isPermaLink="false">7feff6445e4722c9f2db2aa490a86b990c4c60fc004917e459025893457d8d32</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Wed, 02 Dec 2026 17:35:50 +0000</pubDate>
-<description>Reports say Apple’s first foldable is on pace to beat Galaxy Z Fold 8, despite issues.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/DSC01129.jpeg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/DSC01129.jpeg" medium="image"/>
-</item>
-<item>
-<title>Proton’s new free password manager lets small businesses share logins – easily and securely</title>
-<link>https://www.zdnet.com/tech/proton-pass-basic-free-password-manager-for-small-business</link>
-<guid isPermaLink="false">d4a155dc7315de1bdcf30d81724f3435c4eb4e301e7ff76ea8fc22eacc0dede4</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
-<description>The new Pass Basic app is built for teams of 30 or fewer members, and promises to make secure password sharing as easy as sending a Slack message – for free.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Proton.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Proton.jpg" medium="image"/>
 </item>
 <item>
 <title>The state with the most AI-related layoffs – and what it costs per person</title>

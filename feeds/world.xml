@@ -4,114 +4,323 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>WATCH: 'Home Alone' comes to life in holiday ice sculpture experience</title>
+<link>https://abcnews.com/video/138938275</link>
+<guid isPermaLink="false">a7e62f0f6115b45350939ec01717400c658ca0e588ee8e2f4bfa0b79c6e963dc</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 16:37:03 +0000</pubDate>
+<description>WKRN chief meteorologist Danielle Breezy takes viewers inside the holiday attraction at Gaylord Opryland in Nashville, Tennessee.</description>
+<enclosure url="https://s.abcnews.com/images/GMA/261215_gma_zee_home_alone_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/GMA/261215_gma_zee_home_alone_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Chris Evans, Chris Hemsworth and more talk 'Avengers: Doomsday'</title>
+<link>https://abcnews.com/video/138937572</link>
+<guid isPermaLink="false">1bc610a304bd6e484957f24eedd8d918dca89001a002a6b15c8e5df1cb739496</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 16:36:35 +0000</pubDate>
+<description>The Marvel stars, joined by Paul Rudd, Pedro Pascal and Anthony Mackie, discuss the highly anticipated film ahead of its Dec. 18 theatrical release.</description>
+<enclosure url="https://s.abcnews.com/images/GMA/261215_gma_connelly4_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/GMA/261215_gma_connelly4_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Major storm brings thunderstorms, snow to East Coast</title>
+<link>https://abcnews.com/US/major-storm-brings-thunderstorms-snow-east-coast/story?id=138940847</link>
+<guid isPermaLink="false">f46c144b8da1dc6cecac972820a3cc08f6a65b43e9bdebc072ff54f2f587f54a</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 16:29:52 +0000</pubDate>
+<description>A major storm is forecast to bring thunderstorms to South Florida, the Mid-Atlantic and Northeast on Tuesday</description>
+<enclosure url="https://s.abcnews.com/images/US/rain-2-nyc-gmh-261215_1797348504272_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/rain-2-nyc-gmh-261215_1797348504272_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side</title>
+<link>https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195</link>
+<guid isPermaLink="false">a9fa875f0caca308c2bfc58e2549e691d28b16325787b264e8c6152607a63424</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 16:18:17 +0000</pubDate>
+<description>Russia and Ukraine say they have exchanged at least 500 prisoners of war from each side, in the first stage of a large-scale swap that was negotiated at U.S.-mediated talks last month</description>
+<enclosure url="https://s.abcnews.com/images/International/wirestory_80cd80e16240f05f9f13f17ba5768142_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/wirestory_80cd80e16240f05f9f13f17ba5768142_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Trump-Xi bilateral dinner planned as 2nd day of G20 kicks off</title>
+<link>https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363</link>
+<guid isPermaLink="false">eee462bd23aca3ef41d4daa341bf207ab344f59a4763c499a7096ff8c8861471</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 15:39:39 +0000</pubDate>
+<description>The dinner will be the leaders' fourth face-to-face meeting this year.</description>
+<enclosure url="https://s.abcnews.com/images/US/G20-summit-83-rt-gmh-261214_1797303066518_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/G20-summit-83-rt-gmh-261214_1797303066518_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Rescuers in India race to reach dozens trapped underground after mine blast</title>
+<link>https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast</link>
+<guid isPermaLink="false">f85bc77fae3856f31f2c135c190f08bdcf8ee750910fefe5a52bb57ad6e5a0b7</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 13:58:16 +0000</pubDate>
+<description>The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol. (Image credit: AP Photo)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3874x2583+0+0/resize/3874x2583!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2F64%2Fbf5a4e9647228c99fed3f66f51a0%2Fap26349156948053.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3874x2583+0+0/resize/3874x2583!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2F64%2Fbf5a4e9647228c99fed3f66f51a0%2Fap26349156948053.jpg" medium="image"/>
+</item>
+<item>
+<title>Ohio Democrat Sherrod Brown being sworn into office, cutting GOP's Senate majority</title>
+<link>https://abcnews.com/US/wireStory/ohio-democrat-sherrod-brown-sworn-office-cutting-gops-138937324</link>
+<guid isPermaLink="false">e85a5539c59b0e7babd0b6faf4cc9d00be58cd2d6bb93dd372020eca86780278</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 13:38:25 +0000</pubDate>
+<description>Democrat Sherrod Brown of Ohio is returning to the Senate two years after suffering defeat</description>
+<enclosure url="https://s.abcnews.com/images/US/wirestory_cee68a4b5540231a0a638b25836010cf_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/wirestory_cee68a4b5540231a0a638b25836010cf_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says</title>
+<link>https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone?id=138898700</link>
+<guid isPermaLink="false">512eef13a54026d6f2d1d1a4754d6706665b57c569a274c1ddbf91383e2eac98</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 13:31:38 +0000</pubDate>
+<description>Iranian forces have continued to claim attacks on shipping in the Strait of Hormuz.</description>
+<enclosure url="https://s.abcnews.com/images/International/Strait-Hormuz-DB-261215_1797323919822_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/Strait-Hormuz-DB-261215_1797323919822_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Some advocates step up as guardians for children of deported parents</title>
+<link>https://abcnews.com/US/immigration-crackdown-advocates-step-guardians-children-deported-parents/story?id=138914148</link>
+<guid isPermaLink="false">786ef765514a2ebeb380f9488de004aa4d94c3ff576b5502725acc7e19ff6386</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 13:20:27 +0000</pubDate>
+<description>Across the country, community members and other advocates are becoming legal or temporary guardians of children left behind following their parents' deportation.</description>
+<enclosure url="https://s.abcnews.com/images/US/immigration-gty-er-261214_1797279541408_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/immigration-gty-er-261214_1797279541408_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Man and his robot make music together</title>
+<link>https://abcnews.com/video/138934190</link>
+<guid isPermaLink="false">ae75f03770051c9854a2587be3c8d22d3aa1da697b2c1cd501e339e65715cb24</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 12:31:47 +0000</pubDate>
+<description>ABC News' Danny New talks to an electrical engineer whose real-life robot has turned into quite the crooner.</description>
+<enclosure url="https://s.abcnews.com/images/US/261215_gmafl_singing_robot_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/261215_gmafl_singing_robot_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Sainsbury's hit by cyber attack with some customer data potentially breached</title>
+<link>https://news.sky.com/story/sainsburys-hit-by-cyber-attack-with-some-customer-data-potentially-breached-13624072</link>
+<guid isPermaLink="false">aa9a19ead00d5221724ef773496dc3bec687cd5089c4e50c011fb755e39ddb43</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 12:25:00 +0000</pubDate>
+<description>Sainsbury's has been hit by a cyber attack, the company said in an email to food to order customers.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-sainsbury-drivers-delivery_7433732.jpg?20261215125704" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-sainsbury-drivers-delivery_7433732.jpg?20261215125704" medium="image"/>
+</item>
+<item>
+<title>Midterm wins for Democrats raise prospects of fewer book bans in red states</title>
+<link>https://abcnews.com/Politics/wireStory/midterm-wins-democrats-raise-prospects-fewer-book-bans-138934630</link>
+<guid isPermaLink="false">e95fd30a9d7d3d38144516154d6a8e91ff9a7df9007be828871cfe29ec33aa65</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 11:12:16 +0000</pubDate>
+<description>George M</description>
+<enclosure url="https://s.abcnews.com/images/Politics/wirestory_b104513ee29e3cba4827cb0b4e002c48_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/wirestory_b104513ee29e3cba4827cb0b4e002c48_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Europe agrees funds to kickstart human spaceflight programme</title>
+<link>https://news.sky.com/story/europe-agrees-funds-to-kickstart-human-spaceflight-programme-13624052</link>
+<guid isPermaLink="false">2b4ffeb9c89824c2b71a911f9ce21b6a1fd0ca5b435591bc58adff54adbf4fe1</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 11:12:00 +0000</pubDate>
+<description>European governments have voted to reallocate €260m (£217m) of funds towards human and robotic space exploration.</description>
+<enclosure url="https://e3.365dm.com/26/08/1920x1080/skynews-breakingnews-uk_7322499.jpg?20261204144551" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/08/1920x1080/skynews-breakingnews-uk_7322499.jpg?20261204144551" medium="image"/>
+</item>
+<item>
+<title>Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny</title>
+<link>https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny</link>
+<guid isPermaLink="false">45df3661d0cdbadd0bf551232b4a5118ed8459b4a404d6d6bfb18ce5c9bbbc88</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 11:11:00 +0000</pubDate>
+<description>As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls. (Image credit: David Paul Morris/Bloomberg via Getty Images)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2666+0+0/resize/4000x2666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F9a%2F08b6c0e845f78a579add1e7d46f8%2Fgettyimages-2304389203.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2666+0+0/resize/4000x2666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F9a%2F08b6c0e845f78a579add1e7d46f8%2Fgettyimages-2304389203.jpg" medium="image"/>
+</item>
+<item>
+<title>Deaths of mother and four children in petrol-bomb attack 'probably preventable', inquest hears</title>
+<link>https://news.sky.com/story/deaths-of-mother-and-her-four-children-in-petrol-bomb-attack-were-preventable-inquest-hears-13624048</link>
+<guid isPermaLink="false">0c114524a3bbbdb2728f209b80ad6a75aefa266d2929f00a075f98f5b7e5cb01</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 11:07:00 +0000</pubDate>
+<description>The deaths of a mother and her four children who were murdered in a petrol-bomb arson attack on their home were "probably preventable", an inquest heard.</description>
+<enclosure url="https://e3.365dm.com/26/10/1920x1080/skynews-michelle-pearson_7377012.jpg?20261014181011" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/10/1920x1080/skynews-michelle-pearson_7377012.jpg?20261014181011" medium="image"/>
+</item>
+<item>
+<title>Putin tells the G20 in a video address that Russia is open to peace with Ukraine</title>
+<link>https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine</link>
+<guid isPermaLink="false">998d6a05c3b6c97bd7626873ed5c8aca67d286e93079912d6927cefc26ef234c</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 10:16:20 +0000</pubDate>
+<description>Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine. (Image credit: Julia Demaree Nikhinson)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg" medium="image"/>
+</item>
+<item>
+<title>'Very random': Trump's Truth Social venture is merging with a nuclear fusion company</title>
+<link>https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion</link>
+<guid isPermaLink="false">5366234c9b6caf8b17bf4a75a0770ea0417460a05ed1c345c97be20d7771d276</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
+<description>Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand. (Image credit: Kevin Dietsch)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1764+0+0/resize/3000x1764!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F25%2F8cbf2b7b4490a320527281cc6846%2Fgettyimages-2252063606.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1764+0+0/resize/3000x1764!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F25%2F8cbf2b7b4490a320527281cc6846%2Fgettyimages-2252063606.jpg" medium="image"/>
+</item>
+<item>
+<title>How Indiana businesses got Republicans and Democrats to tackle hospital prices</title>
+<link>https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana</link>
+<guid isPermaLink="false">fd5dc84346bc412de813f54d59116983eb1660acc4504a67d801d31699402de3</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
+<description>Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state. (Image credit: Hannah Norman)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F09%2F6895c2014639a8cd639fa30cc828%2Fiu.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F09%2F6895c2014639a8cd639fa30cc828%2Fiu.jpg" medium="image"/>
+</item>
+<item>
+<title>Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores</title>
+<link>https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store</link>
+<guid isPermaLink="false">b5383421dbc127659beacd854d7a40ce4ff650abed83fa73b67a6bf73d93411b</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 09:30:15 +0000</pubDate>
+<description>Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars (Image credit: Mark Baker)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7657x5105+0+0/resize/7657x5105!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5f%2F73%2F9befb36b4baa8103b04ead530579%2Fap26349215935660.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7657x5105+0+0/resize/7657x5105!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5f%2F73%2F9befb36b4baa8103b04ead530579%2Fap26349215935660.jpg" medium="image"/>
+</item>
+<item>
+<title>Supreme Court allows Ten Commandments laws in Texas, Louisiana</title>
+<link>https://abcnews.com/Politics/supreme-court-allows-ten-commandment-laws-texas-louisiana/story?id=138906368</link>
+<guid isPermaLink="false">3ce14d00045abeda29831f62cbde39450733aa9d487731ae9d26a3cd13df878e</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 09:25:21 +0000</pubDate>
+<description>The court turned away challenges to laws in Texas and Louisiana.</description>
+<enclosure url="https://s.abcnews.com/images/US/scotus-gty-gmh-261214_1797261867333_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/scotus-gty-gmh-261214_1797261867333_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Judge dismisses classified leak case against ex-FBI director James Comey</title>
+<link>https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey</link>
+<guid isPermaLink="false">d488dee4670095d87f0f79fee2d1066a5e51b0796331faf59000c79d520d7d35</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 08:38:01 +0000</pubDate>
+<description>A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey. (Image credit: Charles Krupa)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4448x2965+0+0/resize/4448x2965!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2F69%2F562211c246dcb963058627af3b99%2Fap26348751683450.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4448x2965+0+0/resize/4448x2965!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2F69%2F562211c246dcb963058627af3b99%2Fap26348751683450.jpg" medium="image"/>
+</item>
+<item>
+<title>A fake job offer led a couple into the world of Southeast Asia's scam compounds</title>
+<link>https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds</link>
+<guid isPermaLink="false">8e6a619bfc0c851b10c9ed6653dc5f086b085c34deff6ef69e0922290b85e384</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 08:21:29 +0000</pubDate>
+<description>Thousands of people are lured into Southeast Asia's scam compounds through fake job offers. A Thai couple tells NPR how they were trafficked to Cambodia and forced to help launder money from online fraud. (Image credit: Lorcán Lovett)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F89%2F6d%2F8cf04df44e49aba008e7727677e2%2Fimg-0494-1.JPG" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F89%2F6d%2F8cf04df44e49aba008e7727677e2%2Fimg-0494-1.JPG" medium="image"/>
+</item>
+<item>
+<title>UK's £9.1bn motor finance compensation scheme dropped by regulator</title>
+<link>https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994</link>
+<guid isPermaLink="false">5ec8a6c3ab5826a5d26e71dfe05dade921c5ccc49e0ab63a4e6bd24aab9227f9</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 07:31:00 +0000</pubDate>
+<description>The car finance compensation scheme planned by the Financial Conduct Authority (FCA) is being dropped, in a move that could complicate drivers' claims - and lead to a payment delay for some.</description>
+<enclosure url="https://e3.365dm.com/26/09/1920x1080/skynews-speeding-car_7361142.jpg?20260925142309" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/09/1920x1080/skynews-speeding-car_7361142.jpg?20260925142309" medium="image"/>
+</item>
+<item>
+<title>Warren Buffett's will reveals how much his family are receiving</title>
+<link>https://news.sky.com/story/warren-buffetts-will-reveals-how-much-his-family-are-receiving-13623956</link>
+<guid isPermaLink="false">a4d570fd34f99930725aa46b08f97bbce6e2ed2e23afb65901b22fd0ee9415be</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 03:11:00 +0000</pubDate>
+<description>Warren Buffett's will has emerged - with the late billionaire's wife to receive $100m (£78m), and his three children given $20m (£16m) each.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-warren-buffett-us_7421991.jpg?20261201232318" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-warren-buffett-us_7421991.jpg?20261201232318" medium="image"/>
+</item>
+<item>
+<title>WATCH: 7-year-old Florida drum major goes viral for HBCU marching band skills</title>
+<link>https://abcnews.com/video/138919881</link>
+<guid isPermaLink="false">14b7e343d12d455d96964066c334b746c34417818fa51f245bfaabc39ec3b240</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 02:56:48 +0000</pubDate>
+<description>Keith Jacobs, an aspiring drum major from Daytona Beach, Florida, and his mother, Tia Teah Culver, talk about his passion for HBCU marching band culture.</description>
+<enclosure url="https://s.abcnews.com/images/Lifestyle/261214_abcnl_6p_jacobs_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Lifestyle/261214_abcnl_6p_jacobs_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Avengers: Doomsday' world premiere in Los Angeles</title>
+<link>https://abcnews.com/video/138922427</link>
+<guid isPermaLink="false">d9e53c7eac760a4aa4403dd64a6c58c5c46d9822f09305c33d688a9efc9f3534</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Tue, 15 Dec 2026 02:01:58 +0000</pubDate>
+<description>Theaters are bracing for the highly-anticipated release of 'Avengers: Doomsday.' It's already become Disney's most-watched movie trailer in 24 hours with more than 563 million views.</description>
+<enclosure url="https://s.abcnews.com/images/WNT/261214_wnt_ender_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/WNT/261214_wnt_ender_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
 <title>WATCH: What to know about the growing popularity of lab-grown diamonds</title>
 <link>https://abcnews.com/video/138921505</link>
 <guid isPermaLink="false">4fe344ac8ba32b71d77454536db40074a3856ca3c01c751a3ec465ced3090048</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Mon, 14 Dec 2026 22:32:09 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 22:35:18 +0000</pubDate>
 <description>Paul Zimnisky, independent diamond industry analyst, shares why lab-grown diamonds are cheaper and Esther Lee, editorial director at The Knot, shares more about engagement ring trends.</description>
 <enclosure url="https://s.abcnews.com/images/US/261214_abcnl_searched_spiral_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/261214_abcnl_searched_spiral_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>17-year-old suspect pleads not guilty in subway beating of chef Jie Cai 'Jacky' Liang</title>
-<link>https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399</link>
-<guid isPermaLink="false">c359e3e4f39993eb780f53fc563407cc651548a9e8c71a1b7af40db0e189aeac</guid>
+<title>WATCH: Brothers speak out after 73 days in ICE detention</title>
+<link>https://abcnews.com/video/138918356</link>
+<guid isPermaLink="false">5ecff745184263253e85e446ebfb5cf85ce710d47fce1898db3be0715600ee89</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Mon, 14 Dec 2026 22:23:28 +0000</pubDate>
-<description>The three teenage suspects arrested in connection with the death of Jie Cai "Jacky" Liang are back in court Monday as calls for justice grow.</description>
-<enclosure url="https://s.abcnews.com/images/US/liang-memorial-gty-jt-261212_1797093738639_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/liang-memorial-gty-jt-261212_1797093738639_hpMain_16x9_1600.jpg" medium="image"/>
+<pubDate>Mon, 14 Dec 2026 21:46:04 +0000</pubDate>
+<description>Javier, 15, his brother Yeshua, 7, and their mother went to a scheduled appointment with DHS as part of the immigration process but never went home.</description>
+<enclosure url="https://s.abcnews.com/images/US/261214_abcnl_2p_javier_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/261214_abcnl_2p_javier_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Judge dismisses classified leaks charges against former FBI Director James Comey</title>
-<link>https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996</link>
-<guid isPermaLink="false">8108d886a615246c28da312bcbc17bc5cc90c1350db6e2ce0ec0889e6702ddf9</guid>
+<title>GOP pushing agenda before handing congressional control to Democrats in January</title>
+<link>https://abcnews.com/Politics/republicans-pushing-agenda-handing-congressional-control-democrats-january/story?id=138907736</link>
+<guid isPermaLink="false">b36be644867acd5cfdc825267bf800726d448ccad5497a3917c47cced6f3c1aa</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Mon, 14 Dec 2026 22:02:00 +0000</pubDate>
-<description>A judge has tossed charges the Justice Department sought to file against former FBI Director James Comey related to alleged leaks of classified information in 2016.</description>
-<enclosure url="https://s.abcnews.com/images/US/james-comey-1-ap-gmh-261214_1797281972961_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/james-comey-1-ap-gmh-261214_1797281972961_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>EU sanctions top Rwandan mining CEO over DRC mineral trafficking</title>
-<link>https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking</link>
-<guid isPermaLink="false">6276557df95e17237aba3e874d7357e449487441cdd68db3722e923b96e39682</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 21:19:27 +0000</pubDate>
-<description>In tonight's edition, the head of Rwanda's mines board is hit by EU sanctions ​over the trade in minerals trafficked from rebel-occupied areas of DRC. Also, UNESCO and Google have put out what they call the first toolkit to help creators use AI responsibly. And the Kivu Fashion Week took place this weekend, combining messages of peace with awareness-raising efforts regarding the fight against Ebola.</description>
-<enclosure url="https://s.france24.com/media/display/2d09760a-f803-11f1-b31f-63c20a147f40/w:1024/p:16x9/DL00006232-VOD-00023687-01.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/2d09760a-f803-11f1-b31f-63c20a147f40/w:1024/p:16x9/DL00006232-VOD-00023687-01.jpg" medium="image"/>
-</item>
-<item>
-<title>French presidential candidates promising "some kind of magic" to bring down debt, expert says</title>
-<link>https://www.france24.com/en/french-presidential-candidates-promising-some-kind-of-magic-to-bring-down-debt-expert-says</link>
-<guid isPermaLink="false">e7343cf8c46b98056c525d49af131545487021d6990188bd90f8be98c3949c52</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 21:00:29 +0000</pubDate>
-<description>International investors are increasingly concerned about French public debt, which stands at around 120 percent of GDP -- one of the highest levels in the eurozone and well above the European Union limit of 60 percent. Speaking with FRANCE 24's Mark Owen, Renaud Foucart, Senior Lecturer in Economics at Lancaster University, says that pensions "are at the root of the deficit" but the main candidates in the French presidential election are all promising "some kind of magic" because they are unwilling to antagonise pensioners, who are "the people who vote the most and that you cannot afford to lose if you're a candidate".</description>
-<enclosure url="https://s.france24.com/media/display/90ee2998-f800-11f1-83f9-bff35957a09a/w:1024/p:16x9/EN-20261214-213157-214030-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/90ee2998-f800-11f1-83f9-bff35957a09a/w:1024/p:16x9/EN-20261214-213157-214030-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories</title>
-<link>https://www.france24.com/en/tv-shows/truth-or-fake/20261214-notre-dame-s-new-stained-glass-windows-fuel-satanic-conspiracy-theories</link>
-<guid isPermaLink="false">7bf5ad12d3399f58afd22bb702ad34c32924dc89b8e77fec9ec876e29cb5a958</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 20:39:43 +0000</pubDate>
-<description>Notre-Dame's new stained-glass windows have fuelled satanic conspiracy theories, with a viral image appearing to show a serpent emerging from the Virgin Mary's mouth. But the photograph was inadvertently manipulated using AI. Meanwhile, a new investigation has uncovered how Russian-linked networks have exploited the controversy, spreading conspiracy theories that have generated over 17 million impressions on X and even reached Russian state television, as Vedika Bahl explains in Truth or Fake.</description>
-<enclosure url="https://s.france24.com/media/display/489cb6fa-f7fb-11f1-995b-2dd007c79b74/w:1024/p:16x9/capture-7a4d59b9.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/489cb6fa-f7fb-11f1-995b-2dd007c79b74/w:1024/p:16x9/capture-7a4d59b9.jpg" medium="image"/>
-</item>
-<item>
-<title>Morocco appoints Zineb Bentahila as first ever ambassador to Israel</title>
-<link>https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel</link>
-<guid isPermaLink="false">656fe6562974582044880c6a1570b493d1de7da72001a36e0eb90bf6624f7d11</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 20:13:27 +0000</pubDate>
-<description>Morocco’s King Mohammed VI named Zineb Bentahila as the country’s first ever envoy to Israel on Monday, according to a government statement, years after a deal normalising relations between the two countries.</description>
-<enclosure url="https://s.france24.com/media/display/7a1da7d0-f7fa-11f1-9acd-bff35957a09a/w:1024/p:16x9/AFP-20260116-bial06642-v1-HighRes-Bial06642.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/7a1da7d0-f7fa-11f1-9acd-bff35957a09a/w:1024/p:16x9/AFP-20260116-bial06642-v1-HighRes-Bial06642.jpg" medium="image"/>
-</item>
-<item>
-<title>Massachusetts court blocks Kalshi from offering sports betting in the state</title>
-<link>https://abcnews.com/US/massachusetts-court-blocks-kalshi-offering-sports-betting-state/story?id=138913306</link>
-<guid isPermaLink="false">3d3058a7202f40ba3c80adae4986dc5565ac47b762c69e702e2dbf2eea89c299</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 19:57:38 +0000</pubDate>
-<description>Massachusetts' highest court has blocked Kalshi from offering sports betting in the state, deciding the prediction market is skirting regulations.</description>
-<enclosure url="https://s.abcnews.com/images/US/kalshi-1-rt-er-261214_1797271188188_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/kalshi-1-rt-er-261214_1797271188188_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>David who? 'French Milei' Lisnard surges in presidential race</title>
-<link>https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race</link>
-<guid isPermaLink="false">f2eea37441d7ceef29b02696971184ef895579b28570784e2554f22f266f4f4f</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 19:55:41 +0000</pubDate>
-<description>Could France - poster child of the welfare state in all its glory - really elect the French Riviera’s answer to Argentina’s Javier Milei? Cannes mayor David Lisnard drawing 15-thousand to his first major campaign rally Sunday. In just a few weeks, an astute social media campaign pushing the name recognition of the former conservative and propelling him from dark horse candidate to strong contender for a runoff spot next May against the far-right’s Marine Le Pen.</description>
-<enclosure url="https://s.france24.com/media/display/647a3b50-f7f0-11f1-9a3a-39a63247833c/w:1024/p:16x9/2026-12-13T174709Z-120503430-RC227PAK4HMJ-RTRMADP-3-FRANCE-POLITICS-LISNARD.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/647a3b50-f7f0-11f1-9a3a-39a63247833c/w:1024/p:16x9/2026-12-13T174709Z-120503430-RC227PAK4HMJ-RTRMADP-3-FRANCE-POLITICS-LISNARD.jpg" medium="image"/>
-</item>
-<item>
-<title>Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94</title>
-<link>https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies</link>
-<guid isPermaLink="false">f9b452072c736f7f9559d81ca71493103116ae7a37d85fd8e5a824ee651a76c9</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 19:04:49 +0000</pubDate>
-<description>Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy. (Image credit: Evaristo Sa)</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/5787x3858!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3858+0+0/resize/5787x3858!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg" medium="image"/>
+<pubDate>Mon, 14 Dec 2026 20:11:23 +0000</pubDate>
+<description>Republicans push ambitious agenda before turning majority to Democrats in January</description>
+<enclosure url="https://s.abcnews.com/images/Politics/thune-1-rt-er-261214_1797272541771_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/thune-1-rt-er-261214_1797272541771_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>White House holds hearing on Fed Governor Lisa Cook as Trump seeks to fire her</title>
@@ -136,61 +345,6 @@
 <media:content url="https://s.abcnews.com/images/US/261214_abcnl_1p_traffic_stop_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>G20 Summit: Russian FM absent from family photo</title>
-<link>https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo</link>
-<guid isPermaLink="false">4868ab8007ecbe8e7bf8ddce43cc6ed5568fd44b1e8622414c87534bf229ef03</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 18:39:13 +0000</pubDate>
-<description>US President Donald Trump hosted G20 leaders at his Miami golf club on Monday, with Russia's Foreign Minister Sergei Lavrov absent from the summit family photo amid tensions over Ukraine.</description>
-<enclosure url="https://s.france24.com/media/display/11ad8a52-f7ec-11f1-84ad-93569d379d92/w:1024/p:16x9/G20-2.png" type="image/png"/>
-<media:content url="https://s.france24.com/media/display/11ad8a52-f7ec-11f1-84ad-93569d379d92/w:1024/p:16x9/G20-2.png" medium="image"/>
-</item>
-<item>
-<title>Iran live updates: Kuwait's army reports fresh drone attacks</title>
-<link>https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone?id=138898700</link>
-<guid isPermaLink="false">512eef13a54026d6f2d1d1a4754d6706665b57c569a274c1ddbf91383e2eac98</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 18:36:42 +0000</pubDate>
-<description>Kuwait's army reported fresh drone attacks early on Monday morning.</description>
-<enclosure url="https://s.abcnews.com/images/International/Tehran-DB-261214_1797237531884_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/International/Tehran-DB-261214_1797237531884_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94</title>
-<link>https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94</link>
-<guid isPermaLink="false">7b6bf369471835d6ae0396175d10c2a7fef4e68afa5a6755c653e99bf73b9dba</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 18:26:28 +0000</pubDate>
-<description>Brazilian Indigenous chief Raoni Metuktire has died, Brazil’s minister for Indigenous peoples said on Instagram.</description>
-<enclosure url="https://s.france24.com/media/display/0f04d5a4-f7eb-11f1-9e74-d3b73001b8d4/w:1024/p:16x9/AP26099784636597.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/0f04d5a4-f7eb-11f1-9e74-d3b73001b8d4/w:1024/p:16x9/AP26099784636597.jpg" medium="image"/>
-</item>
-<item>
-<title>Supreme Court to weigh Calif. governor's move to change hundreds of death sentences</title>
-<link>https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807</link>
-<guid isPermaLink="false">b1bdd4ca33c2ce3186a906e7926ad51e1825c704692b87c344f46360c2431a70</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 18:20:05 +0000</pubDate>
-<description>California’s Supreme Court will hear arguments on Gov. Gavin Newsom’s request to change hundreds of death sentences in the state to life in prison without the possibility of parole</description>
-<enclosure url="https://s.abcnews.com/images/US/wirestory_55872e87eb8d265cf111a37351d066e9_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/wirestory_55872e87eb8d265cf111a37351d066e9_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: New Israeli prime minister to meet with Trump in US</title>
-<link>https://abcnews.com/video/138902266</link>
-<guid isPermaLink="false">e3338de52fd6e3152906c53c7dd4412c039d2b0cef60d703fa8c4e313e6e8a05</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 16:56:02 +0000</pubDate>
-<description>Gadi Eisenkot is scheduled to meet with President Donald Trump during the G20 summit, as protests continue in Israel after he formed a new government.</description>
-<enclosure url="https://s.abcnews.com/images/GMA/261214_gma_longman_israel1_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/GMA/261214_gma_longman_israel1_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>WATCH: Teens’ use of energy drinks continues to rise</title>
 <link>https://abcnews.com/video/138902267</link>
 <guid isPermaLink="false">c85d256c252157fa129432073d5b6802b93b8dda211389696af3000fdbdd61e4</guid>
@@ -200,28 +354,6 @@
 <description>ABC News' Dr. Tara Narula breaks down the findings of a new report and what parents need to know.</description>
 <enclosure url="https://s.abcnews.com/images/GMA/26121_gma_narula1_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/GMA/26121_gma_narula1_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>France's CNews hit with record €650,000 fines over broadcasting violations</title>
-<link>https://www.france24.com/en/france/20261214-french-regulator-fines-cnews-record-650-000-euros-over-broadcasts</link>
-<guid isPermaLink="false">9b39fad172a0b04e9af8069634de3c077809f54d68f61c452d8b754146769ccb</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 16:39:27 +0000</pubDate>
-<description>France’s media regulator Arcom on Monday imposed two record fines totalling €650,000 on CNews over "incitement to hatred" and a "lack of honesty" in several programmes featuring pro-Russian commentator Xenia Fedorova. The channel was also ordered to read out a statement on air, a rare sanction.</description>
-<enclosure url="https://s.france24.com/media/display/ecf00a96-f7dc-11f1-b2c2-79671445f994/w:1024/p:16x9/c0c8ee4322a8c2521734298c8560f225443368f6.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/ecf00a96-f7dc-11f1-b2c2-79671445f994/w:1024/p:16x9/c0c8ee4322a8c2521734298c8560f225443368f6.jpg" medium="image"/>
-</item>
-<item>
-<title>French Greens back France Unbowed Mélenchon for president</title>
-<link>https://www.france24.com/en/video/20261214-french-greens-back-france-unbowed-m%C3%A9lenchon-for-president</link>
-<guid isPermaLink="false">a38aea622ab4fae9590ef494febf47995382df8d9a1adbaaf3a35d4d31089f7c</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 16:37:59 +0000</pubDate>
-<description>France's Greens on Sunday threw their support behind hard-left presidential candidate Jean-Luc Mélenchon, boosting his chances of reaching the run-off in the 2027 election. Mélenchon and his party swiftly welcomed the announcement. "This decision is a tremendous encouragement to the millions of people already committed to pursuing a different future for France," the hard-left politician said on X.</description>
-<enclosure url="https://s.france24.com/media/display/f94d704a-f7d1-11f1-98b1-79671445f994/w:1024/p:16x9/EN-20261214-152855-153058-CS-01.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/f94d704a-f7d1-11f1-98b1-79671445f994/w:1024/p:16x9/EN-20261214-152855-153058-CS-01.jpg" medium="image"/>
 </item>
 <item>
 <title>UK military chief warns of weakness as NATO ordered to prepare for war</title>
@@ -246,28 +378,6 @@
 <media:content url="https://s.abcnews.com/images/Live/abc_news_live-abc-ml-250210_1739199021469_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Live: Trump says ‘it takes two to tango’ as he defends Putin at G20 over Ukraine war</title>
-<link>https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely</link>
-<guid isPermaLink="false">14a19dd2f5eaaa766b2c626c01b7f77d0991ac6b6cb0eb0f07f6114da9712d50</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 16:21:06 +0000</pubDate>
-<description>US President Donald Trump pushed back Monday on European criticisms of his Russian counterpart Vladmir Putin at the G20 summit in Miami, saying “it takes two to tango” and that Ukraine also had a responsibility to end Russia's war. Putin had earlier told the heads of state by video that Russia was ready to work with the US and Europe on settling the Ukraine war but denied it was a Russian 'invasion'. Follow our liveblog for all the latest developments.</description>
-<enclosure url="https://s.france24.com/media/display/c7278592-f803-11f1-8058-e3cb4e4733e8/w:1024/p:16x9/2026-12-14T210753Z-861277842-RC2W7PAVYQL4-RTRMADP-3-G20-SUMMIT.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/c7278592-f803-11f1-8058-e3cb4e4733e8/w:1024/p:16x9/2026-12-14T210753Z-861277842-RC2W7PAVYQL4-RTRMADP-3-G20-SUMMIT.jpg" medium="image"/>
-</item>
-<item>
-<title>Earthquake in northwestern China kills scores</title>
-<link>https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores</link>
-<guid isPermaLink="false">0554df3da0005910b8e5b24b80bace2eafae665a7af8ed84bac08b25d32f3dc8</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 16:15:30 +0000</pubDate>
-<description>An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any victims trapped under the rubble and minimise casualties, the state news agency Xinhua reported.</description>
-<enclosure url="https://s.france24.com/media/display/a0da6182-f7d8-11f1-b336-79671445f994/w:1024/p:16x9/Thumb-China-01.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/a0da6182-f7d8-11f1-b336-79671445f994/w:1024/p:16x9/Thumb-China-01.jpg" medium="image"/>
-</item>
-<item>
 <title>WATCH: Small plane flips over during emergency beach landing</title>
 <link>https://abcnews.com/video/138901882</link>
 <guid isPermaLink="false">59adb6c35bbca7561d5d6cfe3507e843e97c6eefa75bdfeaaba228b3b1a07e6a</guid>
@@ -277,149 +387,6 @@
 <description>Witnesses are speaking out after a small plane made an emergency landing on Flagler Beach in Florida, flipped over and was caught on camera.</description>
 <enclosure url="https://s.abcnews.com/images/GMA/261214_gma_oquendo_plane3_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/GMA/261214_gma_oquendo_plane3_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>New documentary highlights The Gambia's battle over FGM</title>
-<link>https://www.france24.com/en/tv-shows/perspective/20261214-new-documentary-highlights-the-gambia-s-battle-over-fgm</link>
-<guid isPermaLink="false">29f4006f1321db2261a0a0d3a7a82f487b3079a3e709d40f79d822054aa8f170</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 15:42:38 +0000</pubDate>
-<description>The makers of a new film about female genital mutilation (FGM) in The Gambia say the practice remains a big part of the culture in the country. FGM has been illegal in The Gambia for over a decade, but the filmmakers say there is a strong movement of rejection of Western cultural influence. The Arté documentary "Excision en Gambie : la lame et la loi", or "The blade and the law", meets those fighting to stop the practice but also those fighting to keep it alive. We spoke to filmmakers Hélène Lam Trong and Solenn Marcoux in Perspective.</description>
-<enclosure url="https://s.france24.com/media/display/9dd0bb9e-f7d3-11f1-b83d-2733bb4eb9ba/w:1024/p:16x9/capture-56cba9bd.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/9dd0bb9e-f7d3-11f1-b83d-2733bb4eb9ba/w:1024/p:16x9/capture-56cba9bd.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Wave of cyberattacks are 'the environment we're in': Former DHS official</title>
-<link>https://abcnews.com/video/138904505</link>
-<guid isPermaLink="false">e76ea9fb8443efcdb624aeaea35fed5f132da63edac25e3cd8ead40619e9e12f</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 15:25:17 +0000</pubDate>
-<description>ABC News contributor John Cohen discusses the recent string of cyberattacks targeting U.S. systems.</description>
-<enclosure url="https://s.abcnews.com/images/Technology/261214_abcnl_9a_cohen_cyberattacks_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Technology/261214_abcnl_9a_cohen_cyberattacks_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Russia confirms three holiday ceasefires in Ukraine</title>
-<link>https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine</link>
-<guid isPermaLink="false">196fd595c4ee62411f214a19a232263f54f244bc83d513519c089eaa45f6756d</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 15:12:51 +0000</pubDate>
-<description>Russia's armed forces on Monday pledged to observe ceasefires in Ukraine over Christmas and New Year holidays as the United Nations released figures showing the numbers of civilians killed and injured on Ukraine controlled territory had surged by 76 percent compared to the same period last year.</description>
-<enclosure url="https://s.france24.com/media/display/528a9ffc-f7cd-11f1-ab93-2733bb4eb9ba/w:1024/p:16x9/AP26347349567783.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/528a9ffc-f7cd-11f1-ab93-2733bb4eb9ba/w:1024/p:16x9/AP26347349567783.jpg" medium="image"/>
-</item>
-<item>
-<title>Rising French right-wing hopeful rallies 15,000 supporters at Lyon rally</title>
-<link>https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally</link>
-<guid isPermaLink="false">adbb8098dd963b2e58bf4555f4ccfc259efaff727c66744fe24e023c280b93c9</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 15:05:35 +0000</pubDate>
-<description>French presidential candidate ⁠David Lisnard, ​the conservative mayor of Cannes who wants to cut regulation and shrink the ​state, drew a crowd of some 15,000 people in Lyon on Sunday – marking the largest rally for a conservative candidate since François Fillon's event at the Trocadero ​in ‌2017. FRANCE 24's journalist Antonia Kerrigan tells us more.</description>
-<enclosure url="https://s.france24.com/media/display/55bf09a0-f7ce-11f1-b6ff-250d84a13695/w:1024/p:16x9/EN-20261214-141145-141632-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/55bf09a0-f7ce-11f1-b6ff-250d84a13695/w:1024/p:16x9/EN-20261214-141145-141632-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Serbia: Barić residents return to homes devastated by factory explosions</title>
-<link>https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions</link>
-<guid isPermaLink="false">f2393b0f7e5b4e42e5ddbd1a53bfef242e0bb68cc24316ffd6823b168efc98cd</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 15:01:51 +0000</pubDate>
-<description>Locals are beginning to return home to Barić, in the suburbs of Belgrade, after a series of deadly blasts at a nearby explosives factory killed at least 14 people, injured more than 1,700 and displaced thousands. The blasts devastated the surrounding area, damaging homes, shattering windows and forcing thousands of people to flee. FRANCE 24’s team on the ground reports.</description>
-<enclosure url="https://s.france24.com/media/display/162ac626-f7ce-11f1-a588-2733bb4eb9ba/w:1024/p:16x9/EN-20261214-140927-141115-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/162ac626-f7ce-11f1-a588-2733bb4eb9ba/w:1024/p:16x9/EN-20261214-140927-141115-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>World leaders arrive for Trump-hosted G20, Putin to join on Zoom</title>
-<link>https://www.france24.com/en/video/20261214-world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom</link>
-<guid isPermaLink="false">e783072c17737fd6f65246c67510f327e7967c27dd9d06c970620d4af1cbd9c3</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 14:53:17 +0000</pubDate>
-<description>China's Xi Jinping and other world leaders began arriving in Florida Sunday for the G20 summit hosted by Donald Trump, with simmering trade tensions and the intractable Ukraine conflict likely to top the agenda. Weakened at home by the Democratic rout of his Republican party in the US midterms, President Trump is seeking to show he is still a force to be reckoned with on the global stage.</description>
-<enclosure url="https://s.france24.com/media/display/912b28a4-f7cc-11f1-9a07-efe0e62d6892/w:1024/p:16x9/EN-20261214-150227-150424-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/912b28a4-f7cc-11f1-9a07-efe0e62d6892/w:1024/p:16x9/EN-20261214-150227-150424-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Wamen and Céline Dessberg on their multicultural musical identities</title>
-<link>https://www.france24.com/en/tv-shows/arts24/20261214-wamen-and-c%C3%A9line-dessberg-on-their-multicultural-musical-identities</link>
-<guid isPermaLink="false">f72f400a8843362eceba65beffadb953692ad8e1be6028b237181115e4e862e5</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 14:52:35 +0000</pubDate>
-<description>In this arts24 music show – the last of the season – Jennifer Ben Brahim chats with Wamen and Céline Dessberg, two artists with rich multicultural musical universes.</description>
-<enclosure url="https://s.france24.com/media/display/c4bc04b2-f7c3-11f1-ae60-2733bb4eb9ba/w:1024/p:16x9/capture-2cb81266.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/c4bc04b2-f7c3-11f1-ae60-2733bb4eb9ba/w:1024/p:16x9/capture-2cb81266.jpg" medium="image"/>
-</item>
-<item>
-<title>War in Ukraine: The underground battle inside abandoned gas pipelines</title>
-<link>https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines</link>
-<guid isPermaLink="false">97fa74159249d68e7053f759186ddffe0e95eae31bb751d5ba5b4e816579c09c</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 14:52:15 +0000</pubDate>
-<description>As drone warfare makes movement above ground increasingly dangerous, Ukrainian and Russian forces are fighting deep underground in abandoned gas pipelines near the eastern city of Kupiansk. Ukrainian soldiers describe spending weeks crawling through the narrow tunnels, facing harsh conditions and the threat of toxic gas attacks.</description>
-<enclosure url="https://s.france24.com/media/display/4136451c-f7cd-11f1-813b-2733bb4eb9ba/w:1024/p:16x9/EN-20261214-140620-140852-CS-01.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/4136451c-f7cd-11f1-813b-2733bb4eb9ba/w:1024/p:16x9/EN-20261214-140620-140852-CS-01.jpg" medium="image"/>
-</item>
-<item>
-<title>Australia remembers Bondi shooting, vows to curb anti-Semitism</title>
-<link>https://www.france24.com/en/video/20261214-australia-remembers-bondi-shooting-vows-to-curb-antisemitism</link>
-<guid isPermaLink="false">06306a339fb43a827aa463eb3a5d1ae7e3791fd397a46efe945f653b47853e61</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 14:50:45 +0000</pubDate>
-<description>Australia paused Monday to remember victims of the worst attack on Jews in its history, as the interior minister said he was haunted by the government's failure to prevent the shooting. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens were wounded when a father and son allegedly opened fire on the bustling community gathering.</description>
-<enclosure url="https://s.france24.com/media/display/88253804-f7b7-11f1-aaaa-250d84a13695/w:1024/p:16x9/EN-20261214-120831-121025-CS-01.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/88253804-f7b7-11f1-aaaa-250d84a13695/w:1024/p:16x9/EN-20261214-120831-121025-CS-01.jpg" medium="image"/>
-</item>
-<item>
-<title>Xi arrives in Miami for G20 meeting, discusses trade imbalance with top EU officials</title>
-<link>https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials</link>
-<guid isPermaLink="false">a23fab7d62c8399b7f6720c6e9c89e8e7bc80a018f822dcc01d19c4e28ccbe87</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 14:48:55 +0000</pubDate>
-<description>President Xi Jinping arrived in Florida on Sunday, Chinese state broadcaster CCTV said, ahead of the G20 leaders' summit and his meeting with his US counterpart Donald Trump. Trade imbalance ​between China and the ​EU is an issue arising in the course of ​development, President ‌Xi ⁠Jinping told European Council President ‌Antonio Costa and European Commission ⁠President Ursula von der Leyen in Miami.</description>
-<enclosure url="https://s.france24.com/media/display/e4e2df96-f7c7-11f1-b623-79671445f994/w:1024/p:16x9/EN-20261214-140330-140518-CS-01.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/e4e2df96-f7c7-11f1-b623-79671445f994/w:1024/p:16x9/EN-20261214-140330-140518-CS-01.jpg" medium="image"/>
-</item>
-<item>
-<title>Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans</title>
-<link>https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors</link>
-<guid isPermaLink="false">84a60135e39275b3d69e8d70c0a2c50492e06bb9b11d6f1d750a20343923eeb5</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 14:33:06 +0000</pubDate>
-<description>This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought. (Image credit: Durrie Bouscaren/NPR)</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa8%2F21%2F9628c6ca4ce8a16a83382a19d33b%2Fground-water-10.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa8%2F21%2F9628c6ca4ce8a16a83382a19d33b%2Fground-water-10.jpg" medium="image"/>
-</item>
-<item>
-<title>Man City lawyer 'confident' as legal teams arrive for appeal hearing</title>
-<link>https://news.sky.com/story/manchester-city-lawyer-confident-as-legal-teams-arrive-for-appeal-hearing-13623749</link>
-<guid isPermaLink="false">0f85260b85bf41c3f354fac5e4542236b9ce75643fd11e5fe48fe6f8c75672cc</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 12:45:00 +0000</pubDate>
-<description>A lawyer for Manchester City said he was "confident" as he headed into court for the start of the club's appeal against a ruling finding it guilty of serious financial misconduct.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-man-city-manchester-city_7433099.jpg?20261214152245" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-man-city-manchester-city_7433099.jpg?20261214152245" medium="image"/>
-</item>
-<item>
-<title>Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry</title>
-<link>https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry</link>
-<guid isPermaLink="false">1fce51451e9b8508bcd61c001804ed030aea9af96daad023f2b426242c83f95f</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 12:42:40 +0000</pubDate>
-<description>Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures. (Image credit: Ohad Zwigenberg)</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7305x4870+0+0/resize/7305x4870!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F68%2F57%2Fe4f220f6414a8e549795a3758389%2Fap25281637940468.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7305x4870+0+0/resize/7305x4870!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F68%2F57%2Fe4f220f6414a8e549795a3758389%2Fap25281637940468.jpg" medium="image"/>
 </item>
 <item>
 <title>WATCH: Teen students build prosthetic limbs for athletes</title>
@@ -447,78 +414,12 @@
 <title>British tourist shot in Krakow reveals he still has bullet fragments in chest</title>
 <link>https://news.sky.com/story/british-tourist-shot-in-krakow-reveals-he-still-has-bullet-fragments-in-chest-13623701</link>
 <guid isPermaLink="false">514a83d69bb8abc9c06650a6faff4e94df97509599c483d9f4b4a38d2630dcc4</guid>
-<source>Sky News Home</source>
+<source>Sky News World</source>
 <category>world</category>
 <pubDate>Mon, 14 Dec 2026 11:01:00 +0000</pubDate>
 <description>A British man who was shot in Krakow has revealed he still has parts of the bullet inside his chest.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-harry-marchant-oland_7432834.jpg?20261214110801" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-harry-marchant-oland_7432834.jpg?20261214110801" medium="image"/>
-</item>
-<item>
-<title>Tommy Robinson denies breaking anti-terror law after return from Russia</title>
-<link>https://news.sky.com/story/tommy-robinson-denies-failing-to-provide-phone-pin-code-to-police-13623686</link>
-<guid isPermaLink="false">e3aaed3d6601fc1c214b12d4266fd1170bf87dff66836e086552e3b5b26bd8d4</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 10:39:00 +0000</pubDate>
-<description>Tommy Robinson has denied failing to hand over the PIN code for his phone to police after he returned to the UK from a visit to Russia.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-tommy-robinson_7432858.jpg?20261214111549" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-tommy-robinson_7432858.jpg?20261214111549" medium="image"/>
-</item>
-<item>
-<title>Meat grown from animal cells is showing up on menus. What is it?</title>
-<link>https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells</link>
-<guid isPermaLink="false">e7de52702f9b720b8fb10b92a41f7d4bb57bb94876885210f97b7b86f87a3bde</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
-<description>Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition. (Image credit: Malte Mueller)</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2070x1449+0+0/resize/2070x1449!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F16%2Ff00b62954b77957c12de13581c6b%2Fgettyimages-164848272.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2070x1449+0+0/resize/2070x1449!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F16%2Ff00b62954b77957c12de13581c6b%2Fgettyimages-164848272.jpg" medium="image"/>
-</item>
-<item>
-<title>Safety works under way after devastating fire tore through historic church</title>
-<link>https://news.sky.com/story/building-safety-works-under-way-after-fire-tore-through-east-lothian-church-13623641</link>
-<guid isPermaLink="false">f146c5c463a07b8c84f312fedd53eb442ac2763305a9c99649780ea769d9c4fa</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 09:28:00 +0000</pubDate>
-<description>Building safety works are under way following a devastating fire that tore through an East Lothian church.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-east-lothian-cockenzie-and-port-seton_7432776.jpg?20261214094724" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-east-lothian-cockenzie-and-port-seton_7432776.jpg?20261214094724" medium="image"/>
-</item>
-<item>
-<title>Father remembers son killed in Milwaukee mosque shooting</title>
-<link>https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting</link>
-<guid isPermaLink="false">fb1c5ee12d7dda641f240c16aef570d58855fe764bb184020282e12017220239</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 09:16:45 +0000</pubDate>
-<description>Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee. (Image credit: Andy Manis/Getty Images)</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2F08%2F5c4d09634140b7a80987920b0568%2Fgettyimages-2309011847-1.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2F08%2F5c4d09634140b7a80987920b0568%2Fgettyimages-2309011847-1.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump's Florida G20 summit begins Monday with some notable absences</title>
-<link>https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit</link>
-<guid isPermaLink="false">bc51cb7bc48a186323769c5cf4a4601895e5bcf9e9a3142bc30b0d8c562d65f7</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 09:03:21 +0000</pubDate>
-<description>The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa. (Image credit: Julia Demaree Nikhinson)</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4675x3116+0+0/resize/4675x3116!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F4d%2Fdd047fa44df7847242feb321802b%2Fap26348063313718.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4675x3116+0+0/resize/4675x3116!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F4d%2Fdd047fa44df7847242feb321802b%2Fap26348063313718.jpg" medium="image"/>
-</item>
-<item>
-<title>Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search</title>
-<link>https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china</link>
-<guid isPermaLink="false">c41e6d4ebe089e2f3bd14d521df07becb7a537b7dbe7682ab92b318754b4772e</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 14 Dec 2026 06:46:24 +0000</pubDate>
-<description>State media are reporting that a strong earthquake has struck a rural area of northwestern China, killing at least 62 people and injuring more than 120. (Image credit: Xinhua via AP)</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4265x3200+0+0/resize/4265x3200!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F53%2F6f659f2543eb888a5c751f0ee409%2Fap26348211252769.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4265x3200+0+0/resize/4265x3200!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F53%2F6f659f2543eb888a5c751f0ee409%2Fap26348211252769.jpg" medium="image"/>
 </item>
 <item>
 <title>Microsoft investigating 'network issue' stopping access to multiple services</title>
@@ -565,17 +466,6 @@
 <media:content url="https://s.abcnews.com/images/US/261213_abcnl_10a_silva_holidays_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>WATCH: ‘The soul of the Republican party is being fought for’: McHenry on 2028 jockeying</title>
-<link>https://abcnews.com/video/138887245</link>
-<guid isPermaLink="false">83304ba764d6221d1ec1ed025a8da34e20f424d59743494d8c98d88592a27ab3</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sun, 13 Dec 2026 16:48:36 +0000</pubDate>
-<description>The Powerhouse Roundtable breaks down the latest news on “This Week.”</description>
-<enclosure url="https://s.abcnews.com/images/ThisWeek/261213_tw_roundtable_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/ThisWeek/261213_tw_roundtable_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>Raskin: Democrats will 'reassert congressional power immediately' in new year</title>
 <link>https://abcnews.com/Politics/raskin-democrats-reassert-congressional-power-immediately-taking-majority/story?id=138883959</link>
 <guid isPermaLink="false">0966f9725a96518a7c2de214fbc71e47d2560669089102494ce0c80120510975</guid>
@@ -609,17 +499,6 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-puigdemont-catalonia_7431901.jpg?20261213113033" medium="image"/>
 </item>
 <item>
-<title>Three days of mourning begin after deadly blast at Serbia explosives factory</title>
-<link>https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247</link>
-<guid isPermaLink="false">ff0047923f00519ce06fb415645ae4ff40df0c757830cb97371d340c911ac2d9</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Sun, 13 Dec 2026 04:06:00 +0000</pubDate>
-<description>Three days of mourning have begun in Serbia after a deadly blast at a defence facility near the capital Belgrade.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-serbia-explosion_7430994.jpg?20261212080118" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-serbia-explosion_7430994.jpg?20261212080118" medium="image"/>
-</item>
-<item>
 <title>Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike</title>
 <link>https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246</link>
 <guid isPermaLink="false">f7a7fe3e66ad034405a5bb9be05de017fc84315400999f50fe588d5b6ee027ab</guid>
@@ -642,17 +521,6 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-newyork-china_7431793.jpg?20261213011349" medium="image"/>
 </item>
 <item>
-<title>WATCH: Bringing millennial nostalgia back to life</title>
-<link>https://abcnews.com/video/138873830</link>
-<guid isPermaLink="false">546dc72f6c06269d38fdc7b10c9f5778e8a161422e1cc3ea1d04a6114b91909c</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sat, 12 Dec 2026 20:02:51 +0000</pubDate>
-<description>Digital content creator Melissa Kristin has used millennial nostalgia viral comedy sketches to rack up millions of views online.</description>
-<enclosure url="https://s.abcnews.com/images/Lifestyle/261212_abcnl_12p_millenial_nostalgia4_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Lifestyle/261212_abcnl_12p_millenial_nostalgia4_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>WATCH: A sweet mall encounter between 2 strangers goes viral</title>
 <link>https://abcnews.com/video/138870017</link>
 <guid isPermaLink="false">d10aa1c070a14272ce9da59b214c95662b9030ffdb331def1d0aeab738726b3b</guid>
@@ -662,72 +530,6 @@
 <description>ABC News' Will Ganss shares how a chance encounter led a young girl to learn a powerful message about beauty.</description>
 <enclosure url="https://s.abcnews.com/images/GMA/261212_gma_ganss_alopecia2_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/GMA/261212_gma_ganss_alopecia2_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Appeals court upholds ruling Hegseth can't punish Kelly for unlawful orders video</title>
-<link>https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147</link>
-<guid isPermaLink="false">fdeab2e65da0238ca0a2c37a6db5df7108072781e92b8a0af9ea181548a630e6</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sat, 12 Dec 2026 14:04:56 +0000</pubDate>
-<description>Kelly and other lawmakers told service members they can refuse unlawful orders.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/mark-kelly-gty-jef-261211_1797004974576_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/mark-kelly-gty-jef-261211_1797004974576_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Made in America: Wiffle balls still made by same company in Connecticut</title>
-<link>https://abcnews.com/video/138863321</link>
-<guid isPermaLink="false">a28e01af2f5be6050ad462f6dba6141385314c769ddc8f9263269be78a03f481</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sat, 12 Dec 2026 03:02:46 +0000</pubDate>
-<description>In 1953, David Mullany invented the Wiffle ball. More than 70 years later, the same company still makes them in Connecticut. David Muir shares the home run gift.</description>
-<enclosure url="https://s.abcnews.com/images/WNT/261211_wn_ender_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/WNT/261211_wn_ender_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Punch the Monkey mourned around the world</title>
-<link>https://abcnews.com/video/138863639</link>
-<guid isPermaLink="false">bac917c5ebc829fa2841db9c5a5fc0d2b5513fc60efee4f23049f1a48406f5f0</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sat, 12 Dec 2026 02:58:13 +0000</pubDate>
-<description>The beloved monkey who captured the world’s heart when he clung to a stuffed orangutan at a zoo in Japan, has died at 16 months old. David Muir looks back at his story.</description>
-<enclosure url="https://s.abcnews.com/images/WNT/261211_wn_muir_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/WNT/261211_wn_muir_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>House passes farm bill that delays SNAP cuts for 2 years</title>
-<link>https://abcnews.com/Politics/house-passes-farm-bill-delays-snap-cuts-2/story?id=138857397</link>
-<guid isPermaLink="false">83d2b5044870b0509569304e699ecfca27c2ac7b4d4363489470527d8ae19034</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 23:27:06 +0000</pubDate>
-<description>The Senate supports it but could run out of time to vote before the break.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/snap-benefits-sign-gty-jt-261211_1797025321943_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/snap-benefits-sign-gty-jt-261211_1797025321943_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Tips for keeping your home germ-free this winter</title>
-<link>https://abcnews.com/video/138860155</link>
-<guid isPermaLink="false">032aa5d31b9ef1285bd09134e83f902ee2e8e4af39220275e586729e20c57ed0</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 23:22:19 +0000</pubDate>
-<description>ABC News contributor and pediatrician at Stanford Children's Health Dr. Alok Patel has more on the flu and a new study about food coloring and its impact on your heart.</description>
-<enclosure url="https://s.abcnews.com/images/Health/261211_abcnl_4p_patel_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Health/261211_abcnl_4p_patel_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Disney teases 'Frozen 3,' 'Zootopia 3' and 1st look at 'Hexed'</title>
-<link>https://abcnews.com/video/138856930</link>
-<guid isPermaLink="false">243084715e49bcb3197edd5a167908142914f782a02c3b7df1e0ae7d02102304</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 20:23:13 +0000</pubDate>
-<description>Will Ganss shares the buzziest stories of the day in "GMA" Pop News.</description>
-<enclosure url="https://s.abcnews.com/images/GMA/261211_gma3_pop_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/GMA/261211_gma3_pop_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Russia warns Ukraine as details of Christmas and New Year ceasefires released</title>
@@ -755,7 +557,7 @@
 <title>Facebook, Instagram and WhatsApp outages reported as 'high disruptions' hit Meta</title>
 <link>https://news.sky.com/story/facebook-instagram-and-whatsapp-outages-reported-as-high-disruptions-hit-meta-13622012</link>
 <guid isPermaLink="false">dab2c9c255af4dd9356d63618c21953455a74767aa7ee69c6e4eaca495ae46c6</guid>
-<source>Sky News Home</source>
+<source>Sky News World</source>
 <category>world</category>
 <pubDate>Wed, 09 Dec 2026 17:27:00 +0000</pubDate>
 <description>Thousands of users of Instagram, Facebook and WhatsApp have been hit by outages as Meta experienced "high disruptions".</description>

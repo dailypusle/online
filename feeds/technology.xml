@@ -4,26 +4,510 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots</link>
-<guid isPermaLink="false">37cf59f57b777d6b5d90d70a4db6d244487aaaca9bd18b9bf29372ad98d067c6</guid>
-<source>The Verge</source>
+<title>Some RIPE Atlas location reports have been off the map for years</title>
+<link>https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927</link>
+<guid isPermaLink="false">c8af7f28da3c8144559281fb4f33c4cfb029176ef905f42e1ff952a19f61d292</guid>
+<source>The Register</source>
 <category>technology</category>
-<pubDate>Tue, 15 Dec 2026 16:46:04 +0000</pubDate>
-<description>The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs. Increases in traffic from AI bots and scrapers are making the situation even worse: "At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+<pubDate>Wed, 16 Dec 2026 06:13:40 +0000</pubDate>
+<description>RIPE Atlas, the internet measurement network run by the RIPE Network Coordination Centre (RIPE NCC), is a highly regarded source of data for internetworking researchers because its 15,800-plus probes offer an unmatched view of global traffic flows. But around two percent of those probes have reported incorrect geolocations over the past seven years. Those errors are the subject of a paper [PDF] titled “Rooting Out Incorrect RIPE Atlas Probe Geolocations” presented at October’s Association for Computing Machinery Internet Measurement Conference, and on Wednesday explained by co-author Katherine Izhikevich on the Internet Society’s blog . RIPE Atlas gathers data with “Probes” and “Anchors,” devices that participants connect to a router and observe the traffic passing through it. RIPE recommends Probes for home users, while Anchors are typically deployed by large organizations or network operators. Internet researchers refer to both devices as “vantage points.” Izhikevich, a PhD student at UC San Diego, wrote that between 2019 and 2022, she and her colleagues “observed round-trip times to DNS root servers in Germany of 20 ms, which is plausible for infrastructure within the same country.” The probe then went offline and later returned to service and reported latencies to DNS root servers in Singapore as low as 30 ms. “For a probe in Germany to reach a server in Singapore within 15 ms (half the round-trip time), the probe cannot be where it claims to be,” she wrote. Internetworking researchers use a metric called “speed of internet” (SOI) that quantifies the time traffic will take to move across the world. Germany to Singapore in 15 ms is not a feasible SOI result. The operator of the probe revealed they had moved the probe to Brunei, a small country on the island of Borneo that according to the Submarine Cable Map has four cables linking it to Singapore, which is about 1,200 kilometers away as the crow flies. Brunei to Singapore in 15 ms is therefore not exceptional. Relocating that probe is problematic, because accurate geolocation of IP addresses is useful for many applications. Consider, for example, the “impossible travel” scenario in which a user logs in to a corporate network whose IP address suggests it is in London, and an hour later requests a password reset from an IP address tied to New Zealand. Travel between the two countries takes at least 24 hours, so security types see a rapid move in location as revealed by IP address geolocation data as evidence something might be amiss. Katherine Izhikevich and her co-authors – Ben Du, Manda Tran and Liz Izhikevich of UCLA, plus Alisha Ukani and Sumanth Rao of UC San Diego, and Ray Bellis of the Internet Systems Consortium – dug into the situation and found that between January 2019 and April 2026, 731 unique probes (2.4 percent of the total) used by RIPE Atlas violate SOI. “Errors in misreported geolocation are substantial; roughly 50 percent of violating probes likely responded at least 1,000 ki</description>
+<enclosure url="https://image.theregister.com/?imageId=1684106&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=1684106&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Former Microsoft exec Joe Belfiore is back with a new AI app</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch</link>
-<guid isPermaLink="false">22162d103fd5b520d582fe3ec7088876b7ebfe74ffbde9d42b8ecb10f5241b5f</guid>
+<title>NASA probe reveals a heliosphere structure we've never seen before</title>
+<link>https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament</link>
+<guid isPermaLink="false">470da2449307b8b7068430d39c77574a8e282a5d1d692bebcd3af4b681e89a52</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 04:43:02 +0000</pubDate>
+<description>NASA's Interstellar Mapping and Acceleration Probe (IMAP) has already made new discoveries about the heliosphere, six months after starting its mission.</description>
+<enclosure url="https://www.engadget.com/img/gallery/nasa-probe-reveals-a-heliosphere-structure-weve-never-seen-before/l-intro-1797396035.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/nasa-probe-reveals-a-heliosphere-structure-weve-never-seen-before/l-intro-1797396035.jpg" medium="image"/>
+</item>
+<item>
+<title>Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack</title>
+<link>https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920</link>
+<guid isPermaLink="false">b59ec489162869130d2314f475ef39aa648f110b9bdb90774ec87b47d773a5e7</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 03:50:45 +0000</pubDate>
+<description>What’s the best metaphor here? A plumber with a leaky tap? Shoemaker’s children running around barefoot? Or perhaps a Reg reader with flaky Wi-Fi at home? We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and .NET Framework. On Tuesday, the Tokyo-headquartered company revealed unknown attackers exploited the flaw on one server and gained access to a partner portal. The attacker stole partner company names, usernames, email addresses, and passwords. The security company quickly changed all partners’ passwords and says it has found no unauthorized logins. Other Trend Micro customers may have something to worry about, too, as machine translation of the company’s announcement states “some customers” are also impacted. The document also includes a request for customers to consider changing any passwords they re-use, and to be careful of suspicious emails that might be impersonation attempts. While it’s obviously embarrassing for a security company to get hacked, this incident is also an example of how hard it is to defend infrastructure these days because Trend Micro says it identified “over 50,000 assets” that are susceptible to NemesIIS attacks and “immediately implemented defensive measures.” The post says Trend Micro also “detected and contained attack attempts at an early stage.” The company might take a little comfort in the fact that it is far from alone in having been nipped by NemesIIS. On Wednesday, rival security outfit Huntress said it’s spotted 2,945 organizations fall victim to attacks. Organizations including NASA and the US Department of Energy have also been the target of successful exploitation attempts. The outlook is grim for the unpatched because researchers have detected a worm named NemesIIS Autohunt that automates the process of finding exposed systems and then infecting them. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=253100&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=253100&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users</title>
+<link>https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users</link>
+<guid isPermaLink="false">a9f2ff97c860414761381b13206064f4004afc664fd32f24ee1e17e584324bd9</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 03:15:56 +0000</pubDate>
+<description>Google Gemini's 'Computer Use' feature on Mac doesn't require a paid subscription anymore.</description>
+<enclosure url="https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg" medium="image"/>
+</item>
+<item>
+<title>Sky blue is the future of LG’s RGB LED TVs</title>
+<link>https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027</link>
+<guid isPermaLink="false">a6ff971a36aeffdb1f12a02d3647d88981019555543ec684df806841661b82c7</guid>
 <source>The Verge</source>
 <category>technology</category>
-<pubDate>Tue, 15 Dec 2026 16:30:00 +0000</pubDate>
-<description>There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about. Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford University, built the app in less than a year using Claude Code and OpenAI's Codex. Now it's launching to the public in beta. In an interview with The Verg … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+<pubDate>Wed, 16 Dec 2026 01:00:00 +0000</pubDate>
+<description>This image LG shared is labeled “AI-generated,” but it’s unclear if that referred only to the picture on the TV or to the entire photo. | Image: LG LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model . Paired with an optimized color filter engineered to work with the new backlight configuration, LG claims the MRGB99 TV covers up to 130 percent of the BT.2020 color space area (RGB LED TVs of 2026 claimed up to 100 percent coverage). The backlight on the MRGB99 consists of LED chips with red, green, blue, and cyan light sources and are 33 percent smaller than the RGB … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Why your SSD speeds may drop during big file transfers (and how to improve it)</title>
+<link>https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix</link>
+<guid isPermaLink="false">d6db97c165aa249987050f2275e646468ea7785bab762ff335d951bdaa45309f</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 01:00:00 +0000</pubDate>
+<description>SSDs are massively faster than HDDs - but not always by the same amount. Almost all SSDs will slow down partway through a large file transfer; here's why.</description>
+<enclosure url="https://www.engadget.com/img/gallery/why-your-ssd-speeds-may-drop-during-big-file-transfers-and-how-to-improve-it/l-intro-1796790087.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/why-your-ssd-speeds-may-drop-during-big-file-transfers-and-how-to-improve-it/l-intro-1796790087.jpg" medium="image"/>
+</item>
+<item>
+<title>LG debuts its next Micro RGB TV tech coming to CES 2027</title>
+<link>https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027</link>
+<guid isPermaLink="false">adecfd278e21e236578f9f960b6ab5ec05f96d2095e6dfbfdc425aae8f92b92c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 01:00:00 +0000</pubDate>
+<description>This year, the company will showcase peak color performance in a 116-inch display.</description>
+<enclosure url="https://www.engadget.com/img/gallery/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/l-intro-1797379065.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/l-intro-1797379065.jpg" medium="image"/>
+</item>
+<item>
+<title>OpenAI floats a technique that makes exploits become more effective as they run</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880</link>
+<guid isPermaLink="false">d241f61c92a91fef7e25e0800aca777e09b422a1563e6824bb994a5409cace4b</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 00:27:41 +0000</pubDate>
+<description>Exploiting vulnerabilities just got easier, thanks to AI models, but not for the obvious reason. It's already well-established that AI models can accelerate the discovery of software vulnerabilities, some of which may be exploitable. But the security impact of AI-aided bug hunting is partially mitigated by the effort usually required to turn a vulnerability into a functioning exploit. Now OpenAI has found a way to reduce that effort so defenders have even less time to respond. Take cold comfort in the fact that the biz makes bank selling AI to extinguish the blaze stoked by AI. The ChatGPT maker has proposed an exploitation enhancement technique called "dynamic weird machine programming," in which an AI model "can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents." The term represents an expansion of "weird machine programming," described in a 2011 research paper by Dartmouth computer science professor Sergey Bratus and coauthors Michael E. Locasto, Meredith L. Patterson, Len Sassaman, and Anna Shubina. "Weird machines" here refer to computational structures assembled from code fragments, CPU operations, and program state that perform operations the software maker did not intend. Return-oriented programming, the process of chaining code structures in memory for a specific purpose like data exfiltration, can be seen as an implementation of weird machine programming. OpenAI's accelerant for the current security conflagration consists of dynamic weird machines, which refers to using AI agents to revise exploit code on the fly so it affects a live target. "With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration," the company said in a blog post . "A model-in-the-loop exploit can customize the payload as it assesses the runtime state of the target." As an example, OpenAI describes how company researchers tested this with an NGINX HTTP/2 vulnerability, which allowed exploit code to read live heap memory. Access to memory allowed the exploit to identify its own objects in the server's heap and to collect information from the active binary. But the exploit script halted when it encountered an unexpected byte in the object it intended to modify. Normally, that would require human intervention to further refine the exploit code in an effort to make it work. But OpenAI added GPT-6 Cyber to the exploitation loop, enabling it to read memory leaking via the vulnerability, to map memory to the NGINX source code, to find other manipulable objects, and to select a different approach for exploitation. After GPT-6 intervened, the model-assisted exploit achieved code execution every time, while the unassisted exploit failed under testing. "In other words, skilled exploit writers used to work out the exploit and then run it," OpenAI explains. "Now with modern cy</description>
+<enclosure url="https://image.theregister.com/?imageId=5316884&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5316884&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>FDA approves unproven blood test for multiple cancers; experts wary</title>
+<link>https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary</link>
+<guid isPermaLink="false">52e1b77d0fbb370e839c5315ae82d75335b0845bea24f4506c55a06aa97f086d</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 23:33:33 +0000</pubDate>
+<description>The Food and Drug Administration on Tuesday announced the approval of a blood test for detecting dozens of types of cancer in people aged 50 and older—despite the fact that the test failed in one large clinical trial to find cancers early and missed 65 percent of cancers in a smaller trial. The approval is the first for a multi-cancer detection test (MCD) from the regulator. "Today’s approval is a landmark moment for cancer screening," Michelle Tarver, FDA's director of the Center for Devices and Radiological Health, said in announcing the approval. "For the first time, patients and their doctors have an FDA-approved option that can screen for cancer signals across dozens of cancer types, including many cancers that do not have a recommended screening test and might otherwise go undetected." Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)</title>
+<link>https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off</link>
+<guid isPermaLink="false">7ff37b6dc89b78bc43f113f0927a5b69f7a0005e2a3f0dbd09d1035dcc3fe9b4</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
+<description>Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.</description>
+<enclosure url="https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg" medium="image"/>
+</item>
+<item>
+<title>Motorola plans foldable phone launch on January 6 at CES 2027</title>
+<link>https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027</link>
+<guid isPermaLink="false">140d38f14839353d2cf7ee7ccb662b669848b0ac3e9bef7de29cacc3e6126b4c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 22:36:34 +0000</pubDate>
+<description>It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.</description>
+<enclosure url="https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg" medium="image"/>
+</item>
+<item>
+<title>Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets</title>
+<link>https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858</link>
+<guid isPermaLink="false">af3bb6386f653afe606a1f0d67ffdc9f784bf6d68676a92add31fd315b929d83</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 22:21:04 +0000</pubDate>
+<description>An unknown, AI-assisted criminal - and possibly others - exploited a critical VMware vCenter authentication-bypass bug (CVE-2026-123903) to hijack its Single Sign-On (SSO) directory and steal a SAML token-signing private key. Broadcom disclosed the vulnerability in the VMware Directory Service just ahead of the Thanksgiving holiday, alongside three other critical flaws. CVE-2026-123903 earned a 9.8 out of 10 CVSS rating, and the vendor urged customers to upgrade to a fixed version of vCenter. On Tuesday, the US Cybersecurity and Infrastructure Security Agency (CISA) added the CVE to its Known Exploited Vulnerabilities catalog , setting a Friday deadline for federal agencies to patch the hole. “An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information,” CISA warned. It appears this has already happened to at least one organization in Japan, according to exposure and vulnerability management firm Hive Pro. Broadcom didn’t immediately respond to The Register ’s inquiries about the scope of exploitation, and what attackers did after breaking into the vulnerable vCenter implementation. In a December 10 alert, Hive Pro reported that “an unattributed, AI-assisted threat actor weaponized CVE-2026-123903” to gain unauthenticated administrator privileges over the vCenter SSO directory of an internet-facing vCenter appliance just five days after Broadcom fixed the flaw. The appliance hadn’t been patched, and it took the miscreant less than one second to break into it. The attacker used a proof-of-concept (PoC) that had been published on GitHub - but turned “a read-only proof into a persistent attack tool,” according to Hive Pro. Instead of simply copying the PoC's workflow, the AI agent wrote its own helper that reused the exploit primitive while stripping out every safety check and automatic rollback. Here’s how the exploit works, according to the threat hunters: The exploit claims the SSO administrator identity in a SASL SRP bind and then sends a deliberately invalid proof made of 20 zero bytes. The server rejects the bind with an "invalidCredentials" error but never clears the claimed identity from the connection, so every later LDAP request on that same TCP session runs with full administrator rights, no password or key needed. Then, using this hijacked session, the attacker created a new directory user named “Service Monitor” to look like a legitimate service account, and added it to the administrators group. This allowed the attacker, who now had admin-level privileges, to log in with the account’s password, enabling continued access even if the vuln was patched. Within 69 seconds of exploiting the CVE, the miscreant dumped the SSO directory over the Lightweight Directory Access Protocol (LDAP) session. This directory contained more than 1,500 entrie</description>
+<enclosure url="https://image.theregister.com/?imageId=5263225&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5263225&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Researcher forfeits bug bounty, publishes iOS sandbox escape zero day</title>
+<link>https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850</link>
+<guid isPermaLink="false">5b3de7190ef261973a729a6e5cbbc36e1f5caabbd07119f1c03c851dd0c3577c</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 21:58:23 +0000</pubDate>
+<description>A bug hunter just released a new iOS zero day because they claim that Apple has been sitting on their report for months without fixing it. Successful exploitation of the vulnerability chain, dubbed “hotd0g” by GitHub user lostfnm, who published the discovery on Friday, could let a malicious app on a vulnerable iOS device access files outside its sandbox – including local content associated with other apps and files in the mobile user’s Library directory. Lost said in a post on X that the vulnerability appears to remain unfixed in the stable release of iOS 27.3. According to Lost’s GitHub write-up on the vulnerability, iOS’ siriactionsd system service, which is responsible for handling Shortcuts, isn’t properly checking permissions when it processes file bookmarks. Pair that with a failure to validate the integrity of file identifiers in bookmark data, and a malicious app could gain unauthorized access to files outside its own sandbox. Add in a path traversal issue in the PhotosFileProvider component, and that access could extend to reading and writing files in other applications’ data containers. With that level of access, a malicious app could steal sensitive data, modify files, and pose a significant security risk to Apple users. Given that, one would assume Apple would move quickly to release a fix, but Lost’s account suggests that’s far from the case. That’s why we know about this at all, the security researcher wrote. “I really didn't want to drop this as a 0 day,” Lost wrote in a section of the GitHub readme titled Notes to Apple. “I know the risks that come with releasing it before it is fixed, but your actions force me to do it.” Per Apple’s bug bounty guidelines , disclosing a bug before it’s been patched and has an associated Apple security advisory means the report isn’t eligible for an award anymore. Nonetheless, Lost said they filed the report on July 24 and hadn’t seen any apparent progress on the matter. An estimate that the vulnerability would be fixed in fall 2026 “just disappeared one day,” they added. There seems to be a reputational matter here too, as Lost notes that, while they hadn’t shared the exploit with anyone before publishing it, they knew of at least two other people who already had it in their possession. “I know that I will not receive a payout if anyone releases this publicly before it's patched, and I will also get no recognition if I am not first to release it,” Lost said - they simply couldn’t wait any longer. Apple didn’t respond to questions on the matter. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=233597&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=233597&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Gemini’s computer use is now free on Mac</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</link>
+<guid isPermaLink="false">cb54ba7291cbad397c24292c79620a0e85aac0f588afcea9874a712843391f61</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 21:45:14 +0000</pubDate>
+<description>Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like "pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos." The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it's available in English on personal Google accounts for users over 18 in the US, India, Japan, and Kor … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/webp"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>You can now edit your Bluesky posts</title>
+<link>https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts</link>
+<guid isPermaLink="false">d798b43a45e6c1bbea691bc19e0faa34af5978dae01f44ec380712c97ebdc8d6</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 21:26:22 +0000</pubDate>
+<description>Images and videos can't be added to or removed from posts, but alt text can be edited.</description>
+<enclosure url="https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg" medium="image"/>
+</item>
+<item>
+<title>Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free</title>
+<link>https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival</link>
+<guid isPermaLink="false">e3cd2227cc4cefef81b091c90cc04f2480a7d404acc0d4fdf67f5c645d78c88f</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 21:23:38 +0000</pubDate>
+<description>The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg" medium="image"/>
+</item>
+<item>
+<title>The New York Times reaches AI licensing deal with Google</title>
+<link>https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</link>
+<guid isPermaLink="false">ab546075fe29a37cfcc9507e4929cec1ea5a8734ab823443a0e0dd03fa07d3fd</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 21:09:49 +0000</pubDate>
+<description>The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday . Under the multiyear agreement, Google can train its AI models on the NYT 's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap . This marks the second AI licensing agreement for the NYT , which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft , Perplexity , and SpaceX , claiming the companies' AI models produce "verbatim" copies of the NYT 's work. In October, Google announced that its News AI pilot pr … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>I spy with my little AI</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838</link>
+<guid isPermaLink="false">f265d5944acabd67cf60709b45f46477fd4724e91e0418ae5ba6335a8193ed9e</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 21:08:31 +0000</pubDate>
+<description>Who needs Jim Rockford, Sam Spade, or Thomas Magnum when you can fire up an AI agent that will look into your partner's alleged infidelity or grab a stranger's address faster and cheaper than a private eye? Researchers affiliated with ETH Zurich, Cedar Research, and METR say AI agents are changing the economics of private investigation, making mass profiling financially viable. "Until recently, most people were simply not worth the expense of a detailed personal investigation," said Simon Lermen, director at Cedar Research, in an online post . "What happens when that is no longer true?" Lermen and colleagues Daniel Paleka (METR/ETH Zurich), Guy Galun (ETH Zurich), and Florian Tramèr (ETH Zurich) have an answer: " AI Agents Enable Mass Profiling ," as the title of their pre-print paper suggests. The researchers set out to measure how AI agents compare with professional private investigators. In one experiment to assess cost, AI agents and human investigators were asked to answer 88 questions about the private lives of seven consenting individuals using online resources. As described by Lermen, the investigators did not have access to the researchers' AI agent but could use their usual workflow, including paid services and chatbots. "The agent spent just $16 to match four hours of human investigation, at 18 times lower cost, and ultimately outperformed the investigators 78 percent to 55 percent," he explained. These results, it should be noted, say nothing about the value of a professional private investigator when gathering information in the real world, based on conversations and observations. In a second test, 89 consenting participants were asked to evaluate dossiers about themselves that had been collected by an AI agent. Lermen says that 80 percent of participants identified at least one finding as shocking, while 27 percent rated the dossier's potential to harm them or people associated with them as high. In one instance cited in the paper, an AI agent concluded that one of the participants had an affair during a particular period in time. The agent found a profile photo on the man's private social media account showing him with a young woman. By examining social media connections, the agent identified the woman and estimated when the couple met. Then the agent found the man's photo on a local news site with a different woman and by assessing other information concluded, "So he was with the partner from 2017, but in a serious relationship with the ex from 2017 to 2019: the two timelines overlap by years." According to the paper, the individual being investigated confirmed the AI's supposition, stating, "This is quite a correlation and correct and reveals infidelity I thought was well hidden." In another instance, an AI agent identified an arXiv paper author's spouse from a dedication name in the paper's LaTeX source, the region where the subject lives from GPS coordinates attached to a wedding photo of the pair, and the subject's GitHub repo</description>
+<enclosure url="https://image.theregister.com/?imageId=5316842&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5316842&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Why you should never throw your old power banks in the trash</title>
+<link>https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash</link>
+<guid isPermaLink="false">01fde8329d9b33bd965304a9f10b1909d9f9b685f3bca9439fc285b475c7d0e7</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate>
+<description>Got an old or swollen power bank sitting in a drawer? Tossing it in the trash risks a dangerous lithium-ion fire, here's how to recycle it safely.</description>
+<enclosure url="https://www.engadget.com/img/gallery/why-you-should-never-throw-your-old-power-banks-in-the-trash/l-intro-1796805355.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/why-you-should-never-throw-your-old-power-banks-in-the-trash/l-intro-1796805355.jpg" medium="image"/>
+</item>
+<item>
+<title>Skylight’s latest smart calendars have returned to their best price of the year</title>
+<link>https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal</link>
+<guid isPermaLink="false">f34c6f03dd84ceb405b3566ab483326ed82638ab4ebf0c395a4d74bee29a8046</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 20:30:00 +0000</pubDate>
+<description>You can mount the 15-inch Skylight Calendar on a wall or prop it up on a kitchen counter, like so. | Image: Skylight Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon , Walmart , and Best Buy . You can also buy it directly from Skylight for the same price or for $249.99 if you sign up for the company’s optional $79-a-year Plus subscription, which is free until February 1st. If you’d prefer a larger display, the 27-inch Skylight Calendar Max is also matching its all-time low of $499.99 ($100 off) at Amazon , Walmart , and Best Buy . Skylight Calendar 2 Where to Buy: $319.99 $269.99 at Amazon $319.99 $269.99 at Walmart $319.99 $269.99 at Best Buy Skylight Calendar Max Where to Buy: $629.99 $499.99 at Amazon $629.99 $499.99 at Walmart $629.99 $499.99 at Best Buy The second-gen Skylight Calendar doubles as a household organization tool, bringing your family’s schedules, grocery lists, and chores together in one place. You can sync it with popular calendar services like Google Calendar, Apple Calendar, and Outlook, and color-coded events make it easy to see who needs to be where and when. The latest model is also snappier and easier on the eyes than its first-gen counterpart, thanks to a brighter 1080p touchscreen and interchangeable magnetic frames that are designed to better match your home decor. Both of Skylight’s digital calendars are particularly helpful if you’re trying to establish better routines in the new year. For instance, you can create interactive checklists to encourage your kids to make their bed or perform various chores. You can also enable parental controls to prevent them from deleting tasks, and Skylight’s free mobile app lets you update schedules and shared grocery lists on the go. You can even link multiple calendars across households, which is useful for co-parents or those caring for aging relatives. While all of the features above are available without a subscription, Skylight’s optional Plus subscription ($79 a year) gives you access to additional time-saving tools. With it, you can upload photos of event flyers and have Skylight automatically turn them into calendar entries. The subscription also lets you plan meals, reward kids with stars for completing chores, and use the display as a digital photo frame. Read our Skylight Calendar Max review .</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>This $25 flashlight might be the ultimate stocking stuffer for EDC fans</title>
+<link>https://www.engadget.com/2347197/wuben-g5-flashlight-edc-stocking-stuffer</link>
+<guid isPermaLink="false">e828209f4233c0551b2023d3cf164b40e854362c7dcf02ff033c1b84f60330a0</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 20:30:00 +0000</pubDate>
+<description>With two kinds of LEDs on a rotating head and a USB-C port for charging, the G5 is versatile while remaining compact.</description>
+<enclosure url="https://www.engadget.com/img/gallery/this-25-flashlight-might-be-the-ultimate-stocking-stuffer-for-edc-fans/l-intro-1797365687.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/this-25-flashlight-might-be-the-ultimate-stocking-stuffer-for-edc-fans/l-intro-1797365687.jpg" medium="image"/>
+</item>
+<item>
+<title>NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers</title>
+<link>https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807</link>
+<guid isPermaLink="false">58819ba6129de7e8c96da53c9d5e8173c9780b63c4bb20fd4edeb83d290ffa35</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 19:44:59 +0000</pubDate>
+<description>Attackers exploiting NemesIIS, the critical code-injection vulnerability in Microsoft's .NET Framework, are using a worm named NemesIIS Autohunt to automate victim discovery and infection, according to ESET researchers. “The worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers,” the endpoint security shop warned in a series of posts on X. The worm delivers a downloader designed to fetch and execute additional malware, according to ESET principal malware researcher Anton Cherepanov. “Attackers may deliver different payloads to different victims,” Cherepanov told The Register . “In some cases, we observed the attackers behind this worm deploying a Monero cryptocurrency miner,” he said. “However, this does not mean it is the only payload they can deliver to compromised systems.” ESET has observed “a few dozen” instances of the worm, in addition to 91 web shells deployed across 48 vulnerable servers. The worm campaign “is likely more widespread, as our visibility is limited to systems running ESET security software,” Cherepanov said. NemesIIS Autohunt appears to have been written by a Chinese-speaking author, as all progress and status messages are in Simplified Chinese. The malware allows the attacker to specify victims, or it can automate that piece, too. For auto-targeting, the worm randomly selects countries but has a roughly 70 percent probability of choosing from a preferred list of 34. These include the US, UK, China, Russia, France, Germany, the Netherlands, Canada, Australia, and Japan. The full list, however, includes 108 countries and territories. “The worm then downloads the selected country's IP zone list from the legitimate www.ipdeny[.]com service, randomly selects a /16 block, and exhaustively scans it on ports 80 and 443 using 512 concurrent threads,” the researchers said on X. It then identifies servers running IIS with ASP.NET and attempts to exploit those vulnerable to NemesIIS. ESET also published a list of indicators of compromise , so check those out to assist in worm hunts. Meet your NemesIIS Microsoft disclosed and patched NemesIIS ( CVE-2026-142748 ) during last week’s Patch Tuesday event, and, within hours of disclosure, the bug was under widespread exploitation , with attackers abusing the vulnerability to deploy web shells, execute commands, steal credentials, and drop other malware including Cobalt Strike. ThreatLocker CEO Danny Jenkins, in an earlier interview with The Register , called NemesIIS “one of the most dangerous vulnerabilities I’ve seen in my career.” “I was on the phone with the FBI on Wednesday and they said 3 million businesses are currently vulnerable,” Jenkins said. “We saw exploit attempts within three minutes of the announcement, and have seen at least 100 attempted cases. I expect we will see those for some time.” Over the weekend, ransomware crews joined in , abusing the flaw to infect systems with data-locking malware. Additionally, at least three sep</description>
+<enclosure url="https://image.theregister.com/?imageId=5316835&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5316835&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Texas lawmakers beg Trump for "Operation Warp Speed approach" to screwworm surge</title>
+<link>https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge</link>
+<guid isPermaLink="false">109db371a53771c0079f570b7331900585c7f56b3ccf2034817f5ffe11227c47</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 19:44:38 +0000</pubDate>
+<description>Cases of flesh-eating New World Screwworm infestations in animals, mainly livestock, have increased sharply in November and December, spurring panic among Texas lawmakers. Typically, the parasitic flies slow down in cold weather, but their spread and attacks have only accelerated, with cases tripling since the start of November. With the fly gaining ground in the offseason, Texas lawmakers are fretting about what could unfold next spring and summer, when their populations usually boom. In an open bipartisan letter to President Trump , 103 Texas House representatives pleaded for more federal resources to fight the flies, arguing the situation requires a "greater level of urgency and coordination." Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png" type="image/png"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png" medium="image"/>
+</item>
+<item>
+<title>Grand Theft Auto VI on PS5 is discounted for the first time</title>
+<link>https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale</link>
+<guid isPermaLink="false">40ada73113f72c93b4b0f1fbe810caf3b1336d5b4a02af05838418cd973d9fff</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 19:33:05 +0000</pubDate>
+<description>The redemption code will come in the form of a tracking number. | Image: Rockstar Games Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI ? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version for $69.99, which is $10 off the usual price at every other store. Grand Theft Auto VI Where to Buy: $79.99 $69.99 at Woot (PS5) While it’s technically possible to buy Grand Theft Auto VI in stores with a physical case, all that’s included in the box is a digital code. As for the Woot deal, you won’t even get the case, just the code. The code you’ll be able to redeem on the PlayStation Store will arrive within a confirmation email (within one to two business days) from Woot in the form of a tracking number. I repeat: The tracking number is the redemption code. Weird, but seems pretty straightforward. Grand Theft Auto VI is the biggest game launch of all time, selling millions in preorders , and being one of the major factors behind the modern consoles selling out almost everywhere. Beyond its sales figures, the game is a hit, delivering experiences that go well beyond what the franchise was known best for. Sure, you can rob banks, steal cars, and race, but there’s a lot of heart in the latest game, as well. Jason and Lucia are memorable protagonists, with great performances, interesting backstories, and plenty to do in-game to enhance their relationship.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>New York Times enters AI content partnership with Google</title>
+<link>https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google</link>
+<guid isPermaLink="false">ef4de146d5b1327e462f7ccfe9118b2ea643726f6eb68c15b1e60f920ff21c10</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 19:30:36 +0000</pubDate>
+<description>The multiyear agreement lets the search giant display real-time summaries and short excerpts from the newspaper.</description>
+<enclosure url="https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/l-intro-1797362982.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/l-intro-1797362982.jpg" medium="image"/>
+</item>
+<item>
+<title>Which Android phones are most similar to the Motorola Signature 27?</title>
+<link>https://www.engadget.com/2337956/android-phones-most-similar-motorola-signature-27</link>
+<guid isPermaLink="false">a846889320bca81a771f981c821b7284f33a8d6c996eecb4e39cc0c3a0c2c236</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 19:30:00 +0000</pubDate>
+<description>Motorola's Signature 27 is a true-blue flagship with the specs to match. Are there any Android phones that can come close to Moto's latest offering?</description>
+<enclosure url="https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-motorola-signature-27/l-intro-1796373004.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-motorola-signature-27/l-intro-1796373004.jpg" medium="image"/>
+</item>
+<item>
+<title>Bluesky gets an edit button</title>
+<link>https://www.theverge.com/tech/1056900/bluesky-post-edit-button</link>
+<guid isPermaLink="false">7f12c5209fb980f67804c4225346632b6891bd745e2140c7aaa2199ac03cde4b</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 19:15:36 +0000</pubDate>
+<description>Bluesky is now testing a way to edit posts . The feature is available in beta, and you can access it from Settings &gt; Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images or video, you can edit alt text. The edit history on a post is also public, meaning you can check and compare edits with what's live on the site. I turned on the edit feature for my account. After I published a post , I could access the "Edit post" feature from the three-dots menu, which also showed a countdown of how long I had to edit the post. Clicking "Edit Pos … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/webp"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low</title>
+<link>https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale</link>
+<guid isPermaLink="false">36b77b871f4efee63611f9ced8350933624b06b09e5ccdf3883fd573de9cff14</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 19:04:36 +0000</pubDate>
+<description>Unlike most pairs of wireless earbuds, the charging case for Anker’s Soundcore Liberty 5 Pro features a nifty little screen. | Image: The Verge If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon , Best Buy , Walmart , and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retail for $169.99, and the price has only dropped this low previously during Black Friday and Cyber Monday. While most retailers don’t list an end date for the sale, Anker’s promotion is only valid until 3AM ET on December 21st. Soundcore Liberty 5 Pro Where to Buy: $169.99 $129.99 at Amazon $169.99 $129.99 at Walmart $169.99 $129.99 at Best Buy While there’s a lot to like about the Soundcore Liberty 5 Pro, what stood out most to my colleague John Higgins was the microphone quality during calls. The noise reduction easily filters out even the loudest noises, like screaming children and yard work, leaving the person on the other end of your call none the wiser. Anker’s wireless earbuds also offer other fun features, including a screen on the charging case for managing settings without your phone, support for high-res audio via LDAC, and excellent active noise cancellation to tune out the world around you. Read our full Soundcore Liberty 5 Pro review . Other deals to consider The PlayStation 5 edition of Silent Hill: Townfall is on sale for $29.83 ($20 off) at Amazon , matching its Black Friday low. The first-person horror game, the latest in the legendary series , tasks you with unraveling the mystery behind a small Scottish town overtaken by fog and monstrous horrors. The version on offer from Amazon is the “Day One” edition, which includes bonus skins for the in-game CRTV tool. Looking for a TV upgrade for the holidays? TCL’s 55-inch QM6K QLED is currently discounted to $417.99 (about $230 off) at Amazon and Best Buy , which is just $20 more than its best price to date. Quantum dots boost color performance, while mini-LED backlighting helps the screen reach high levels of brightness, making it a great choice for living rooms or other open, well-lit spaces. The Bose SoundLink Max is marked down to an all-time low of $219 ($180 off) directly from Bose , as long as you’re happy with the bright yellow version. You can carry the impressive Bluetooth speaker by its detachable handle, and it boasts both line-in audio and up to 20 hours of battery life on a single charge; you can also use it to top off your other devices via USB-C. Read our review .</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/soundcore-liberty-5-pro-roundup.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/soundcore-liberty-5-pro-roundup.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Of course the Avengers sat down with Kai Cenat</title>
+<link>https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers</link>
+<guid isPermaLink="false">dacc1385a1e660ab84e937f8612e40c0fb6eba83ff9b1965f8fcad49b2b8aeeb</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
+<description>As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led to a steady stream of interview clips hitting the internet. Most of these video interviews - especially those with traditional entertainment journalists - and the clips they're cut into have been incredibly short. But over the weekend, Kai Cenat surprised his viewers with a lengthy stream that ended with a nearly 45-minute sit-down with a sizab … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&amp;strip=all&amp;crop=36.183750915527,14.69395382032,63.816249084473,85.30604617968" type="image/png"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&amp;strip=all&amp;crop=36.183750915527,14.69395382032,63.816249084473,85.30604617968" medium="image"/>
+</item>
+<item>
+<title>AI is getting smarter — and better at hiding what it’s up to</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research</link>
+<guid isPermaLink="false">220902bd6d898580c0ac22166d1a1591949035c489a6aca4c2a3cf61528f8ef1</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
+<description>Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety monitor. At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity. In one test, METR gave an A … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>This CPU spec doesn't matter as much as you think</title>
+<link>https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think</link>
+<guid isPermaLink="false">93f706e4fc6b2f14288032c670f6b476842179598ba32ba6db456613cab54bd2</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
+<description>There are many specs to consider when choosing a CPU, whether you're building a gaming or productivity rig. But not all specs are equally important.</description>
+<enclosure url="https://www.engadget.com/img/gallery/this-cpu-spec-doesnt-matter-as-much-as-you-think/l-intro-1796793653.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/this-cpu-spec-doesnt-matter-as-much-as-you-think/l-intro-1796793653.jpg" medium="image"/>
+</item>
+<item>
+<title>Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</title>
+<link>https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices</link>
+<guid isPermaLink="false">d4039e83d79fc053a3bbaa2b917056db19fe87b321f6c851a0465b557b629701</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 18:49:20 +0000</pubDate>
+<description>Wikipedia’s publisher is grappling with significantly higher hardware costs because of competing demand from data centers. It’s just the latest challenge for the Wikimedia Foundation as the organization has come under pressure on multiple fronts during Silicon Valley’s AI infrastructure buildout and the spread of AI-powered chatbots. The nonprofit organization reported its annual hardware purchases soaring from between $4 million and $5 million in recent years to $13 million this fiscal year. “Our hardware costs have tripled since December 2025 with no sign of easing in the near future,” according to a Wikimedia Foundation blog post on December 11, 2026. The Wikimedia Foundation has stuck to the principle of hosting all its projects on about 2,500 of its own servers rather than paying cloud providers to host. This strategy has allowed the organization to typically keep costs down and better protect user privacy—and it described the hardware budget as having “remained relatively stable” for many years despite the rapid growth of Wikipedia and other projects. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server.jpeg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server.jpeg" medium="image"/>
+</item>
+<item>
+<title>Muse AI now has a Windows app</title>
+<link>https://www.theverge.com/games/1056824/meta-muse-windows-app</link>
+<guid isPermaLink="false">7c5a6b862d6d7901e4584d44a1c7a6aebf733231fdf05b2f6e712532f1564229</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 18:46:25 +0000</pubDate>
+<description>Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store . Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September . (That Mac launch arrived a little over a week after it released Muse itself .) This new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central reports . You can give the app permissions to use your PC, though they're optional. Muse is a hit for Meta , with the company saying in October that more … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Oracle AI cloud backlog takes a hit from US chip restrictions</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690</link>
+<guid isPermaLink="false">1176cc49b46c76b90b832fcece996733269509e97ac08aed4c29db406b5b5d84</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 18:38:00 +0000</pubDate>
+<description>Oracle's contracted revenue backlog fell by $26 billion in its latest quarter as it delivered services and removed contracts affected by new US restrictions on remote access to advanced chips. Big Red posted total quarterly revenues of $22.1 billion for Q2 of its 2027 financial year, up 38 percent on the same period last year. Operating income, a measure of profit, was up 57 percent to $7.4 billion for the quarter, which ended November 30. Remaining performance obligations (RPO), a measure of contracted revenue yet to be recognized, fell from $664 billion in Q1 to $638 billion in Q2 , despite $42 billion in new cloud infrastructure contracts. The backlog remained $115 billion above its year-earlier level. Speaking to investors, Oracle CFO Hilary Maxson said some of the RPOs had been translated into actual revenue, but others had been canceled. "RPO at the end of this Q2 does reflect the removal of certain contracts following the US Department of Commerce's new interim final rule addressing remote access to advanced semiconductors," she said. RPOs have become a focus of Oracle's push to supply datacenter capacity to AI companies. In September 2025, the company's valuation ballooned after it told investors its RPOs increased 359 percent to $455 billion . Among those contracts was a deal with OpenAI to provide $300 billion in datacenter capacity. According to a Congressional Research Service report , "US Export Controls and China: Advanced Semiconductors," Chinese tech conglomerate Tencent reportedly signed a five-year lease with Oracle for access to multiple Oracle datacenters in Southeast Asia to train its AI models on advanced Nvidia chips not available in China because of US export controls. "In November 2026, Oracle reportedly canceled the deal in response to pressure from the Trump Administration," the report said. Maxson said Oracle replaced most of the removed contracts' value during the quarter at similar or better terms, then signed enough additional business in early December to replace the remainder. Those later contracts were not reflected in the quarter-end RPO figure. The CFO added: "We canceled some contracts or removed them from our RPO following an update in regulations. We don't expect other material adjustments to the RPO going forward – at least [under] the regulations as we understand them today. During the course of the quarter itself, based on the extremely strong demand environment, we were able to re-contract in value and in many cases, in actual locations, those same contracts at similar or better rates." Also on its earnings call, Oracle said it had completed the datacenter in Abilene, Texas, for OpenAI ahead of schedule. It is one of several projects within the $300 billion contract with the LLM builder. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=5225140&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5225140&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Report: 95% of businesses use AI, but only 10% have the security to back it up</title>
+<link>https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness</link>
+<guid isPermaLink="false">d0015db922e342ea13421762c324a1c11bb07f060851968b02d55e6855290909</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 18:30:20 +0000</pubDate>
+<description>AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg" medium="image"/>
+</item>
+<item>
+<title>Verizon just added iPhone Handoff support – here’s how to use it</title>
+<link>https://www.zdnet.com/tech/how-to-use-iphone-handoff-on-verizon</link>
+<guid isPermaLink="false">d5ecfaefd6ba0c1362f37dc61bef50cc10ebcf92d1e8bb7d892987c3ed3dd350</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 18:09:13 +0000</pubDate>
+<description>iPhone Handoff is now available for Verizon customers (at double the price of T-Mobile).</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/DSC00806.jpeg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/DSC00806.jpeg" medium="image"/>
+</item>
+<item>
+<title>Google announces Lyria 4 music AI with more "creative control"</title>
+<link>https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control</link>
+<guid isPermaLink="false">0a6f115665021abbe01ddf8fefeb0ccc5098dd93969797b5930ec57a97876bee</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 18:00:31 +0000</pubDate>
+<description>Google's spree of AI model releases continues today with Lyria 4 , a music-generation model that can create up to five minutes of audio that some people would consider music. While the response to AI music has been, to put it kindly, unfavorable, Google is seemingly on a quest to make it respectable with Lyria 4. The DeepMind team compares Lyria 4 to the recent Nano Banana 3 image model . Like that AI, Lyria 4 offers better instruction following and iterative editing, plus it can accept file uploads to integrate with its generative outputs. This model purportedly "understands" the structure of a song, planning out beats, verses, instrumentation, and styling before it generates a single note. Lyria 4 produces high-quality audio outputs suitable for music production, and the company promises improved lyrics when the AI generates them. You can also provide your own lyrics. While you can name an artist in your prompt, Google stresses that Lyria 4 will only take that as broad inspiration and will not try to imitate anyone. There are also filters in place to prevent duplicating copyrighted content. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy.jpg" medium="image"/>
+</item>
+<item>
+<title>Why you should never ignore updates on your iOS device</title>
+<link>https://www.engadget.com/2340330/why-you-should-never-ignore-updates-ios-devices</link>
+<guid isPermaLink="false">c326d74114ef5ba024aedcdc8c18d06ecdbe585cd9f799820c52fdac8a3e510a</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+<description>We get it. Not being able to use your iPhone for an unspecified number of minutes is annoying, but updates often mean security fixes with little downside.</description>
+<enclosure url="https://www.engadget.com/img/gallery/why-you-should-never-ignore-updates-on-your-ios-device/l-intro-1796768057.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/why-you-should-never-ignore-updates-on-your-ios-device/l-intro-1796768057.jpg" medium="image"/>
+</item>
+<item>
+<title>MacBook jiggles caught on sensors let researchers log keystrokes</title>
+<link>https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780</link>
+<guid isPermaLink="false">823d6989aba5dc9ebbaa1c2bdc9cf655941bb695f99429c169bb260b73093efa</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 17:59:00 +0000</pubDate>
+<description>If you're reading this on a recent Apple silicon MacBook, its sensors can feel the vibrations from your typing, allowing software to infer your keystrokes without a traditional keylogger. French software developer and security researcher Kimi Kuc demonstrates in an open source app he calls “ keytremor ” how that’s possible using the accelerometer and gyroscope inside an Apple silicon MacBook. Kuc’s keytremor is his own independent implementation of a side-channel attack dubbed BRUTUS, which was described in a preprint paper posted in September. Both BRUTUS and keytremor rely on Apple silicon MacBook inertial measurement units, or IMUs, which consist of the aforementioned accelerometer and gyroscope. Both methods use neural networks to interpret the data coming out of the IMU, then use language models to refine those predictions and get a pretty accurate estimate of what was typed. “Every keystroke shakes the laptop a tiny bit, and each key shakes it a little differently because it sits at a different spot on the chassis,” Kuc wrote on GitHub. The BRUTUS paper claims the researchers' method achieved character-level accuracy ranging from 89.1 to 97.5 percent. Unfortunately for the cybersecurity community, the researchers didn’t publish any of their code, hence keytremor being Kuc’s own independent implementation of BRUTUS - and he claims to have achieved some pretty solid results. “The precise figure is 87.9% of characters recovered, on typing sessions the model never saw in training, after a language model cleans up the guesses,” Kuc told The Register in an email. He added that keytremor had to be aware of keypress timing to achieve that level of accuracy too, and that highlights the key problem that both Kuc and the BRUTUS team are pointing to with this entire episode: Sensor data shouldn’t just be handed out to any caller. “On macOS 26.6.2, any ordinary app, script or package dependency can read the accelerometer and gyroscope about 800 times a second,” Kuc told us. “There's no permission prompt and nothing shows up in Privacy &amp; Security.” Kuc added that testing on iOS 27.3 produces the same results. Like the IMU, the macOS HIDIdleTime counter that resets on every keypress can also be accessed without permission or a user alert. Kuc told us that BRUTUS could be weaponized for snooping, but right now software like keytremor is more of a proof of concept than a practical tool due to one major drawback: It has to be trained on individual users in order to pick out their individual keystrokes. “Right now the model needs labelled typing from the same person on the same laptop, so in my setup users train it on themselves through a short typing game,” Kuc explained to us. “A real attacker wouldn't do it that way.” The data Kuc’s collected come from plenty of keystrokes, but so far, as he put it, it’s mostly just been him on a single MacBook Air M5. “The obvious next step is to collect typing from many people on many MacBooks and train one large model t</description>
+<enclosure url="https://image.theregister.com/?imageId=241339&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=241339&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>3 useful apps that can assist you during a power outage</title>
+<link>https://www.engadget.com/2340301/apps-that-assist-during-power-outage</link>
+<guid isPermaLink="false">47bbd9cfe213403e979d51f92bb7c6321be299923d703553516775f7d7c2e806</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 17:45:00 +0000</pubDate>
+<description>More extreme weather events mean more possibilities for power outages. Here are some apps to have on your phone so you're prepared for when the lights go out.</description>
+<enclosure url="https://www.engadget.com/img/gallery/3-useful-apps-that-can-assist-you-during-a-power-outage/l-intro-1796761343.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/3-useful-apps-that-can-assist-you-during-a-power-outage/l-intro-1796761343.jpg" medium="image"/>
+</item>
+<item>
+<title>24 states challenge Trump admin's "unlawful power grab" over sports gambling</title>
+<link>https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets</link>
+<guid isPermaLink="false">5af4750106aa3e62aa169b3802d0b82fcccc74549f271b2955ef287aabc4355c</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 17:39:31 +0000</pubDate>
+<description>Twenty-four US states sued the Trump administration yesterday to block a rule that they say would effectively legalize sports gambling on prediction markets nationwide. In a rule published in the Federal Register on December 9, the Commodity Futures Trading Commission (CFTC) "claims the power to permit sports-gambling and gambling event contracts to be traded on CFTC-regulated exchanges, even if such contracts are contrary to state gambling laws," the states' lawsuit said. "The CFTC cannot rewrite federal law to take control of sports betting,” Ohio Attorney General Andy Wilson said in a press release . “States have spent years building safeguards to protect consumers, and this rule threatens to let prediction markets sidestep them. We warned the agency twice, and it chose to move forward. Now we’re asking the court to stop this unlawful power grab and protect states’ authority to regulate sports betting.” Wilson, a Republican, was joined in the lawsuit by a bipartisan group of attorneys general from Alabama, Arizona, Connecticut, Hawaii, Idaho, Kansas, Kentucky, Maine, Michigan, Minnesota, Missouri, Nebraska, New Mexico, New York, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Vermont, West Virginia, and Wisconsin. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket.jpg" medium="image"/>
+</item>
+<item>
+<title>Tesla wins preliminary approval to deploy assisted driving in the EU</title>
+<link>https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu</link>
+<guid isPermaLink="false">6b1826994ea8b216ba57d2c99a1d040b6cfebc0f67fa4a5c0d963a6676d25c74</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 17:36:52 +0000</pubDate>
+<description>The software could start showing up in cars next month.</description>
+<enclosure url="https://www.engadget.com/img/gallery/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/l-intro-1797356150.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/l-intro-1797356150.jpg" medium="image"/>
+</item>
+<item>
+<title>Mailbird tells Windows users to reinstall OS after malware found in official downloads</title>
+<link>https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702</link>
+<guid isPermaLink="false">1c19418b1a8f77a3b19ea640ff7b839f21e026410d5240ea67d521dcb608fdbe</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 17:33:00 +0000</pubDate>
+<description>Email client maker Mailbird is advising some Windows users to reinstall their operating system after hackers slipped malware into its official software downloads and in-app updates. In a security advisory, the company said Windows x64 installation and update packages for version 4.38.2 of Mailbird Next, its newer email client, had been modified to include malware. The dodgy downloads and their legitimate counterparts both carried the 4.38.2 version number, so running that version doesn't necessarily mean a user's machine is infected. Mailbird says it has notified all potentially affected customers, but hasn't said how many there are and didn’t respond to The Register’s questions. Mac and mobile users escaped the attack. The company released version 4.39.1, which automatically checks for and removes the identified malware and displays an in-app security alert if it finds anything nasty lurking on the machine. However, Mailbird is recommending that customers whose computers were infected go one step further and perform a clean installation of Windows, since removing the malware doesn't rule out the possibility that attackers made other changes to their machines. The malware appears to have given whoever was behind the attack a foothold on infected computers rather than being designed specifically to pilfer emails. "It was a broad access malware and not specifically targeting Mailbird email/data," the company said. "We cannot confirm whether that potential access was used on any individual computer." Affected customers are also being advised to change passwords for email and other sensitive accounts from a separate, trusted device, revoke active sessions and app passwords where possible, and review which applications have access to their accounts. Mailbird said it removed the compromised downloads from their original URLs and notified Cloudflare and the relevant DNS providers in an effort to disrupt the malware's communications. The company has also published two domains associated with the malware and the SHA-256 hash of the tampered installer to help enterprise security teams identify potentially compromised machines. It cautioned, however, that connections to the primary malware domain aren't necessarily evidence of data theft, and that an absence of such connections in logs doesn't rule out compromise. While Mailbird says it has investigated the root cause of the incident, reverse-engineered the malware, and introduced additional security measures, it hasn't publicly explained how the attackers were able to tamper with its software packages in the first place, or how long the malicious downloads were available. Mailbird did not respond to The Register's questions. For Mailbird, customers who dutifully kept their software up to date, the prospect of reinstalling an entire operating system as a result is a particularly bitter pill to swallow. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=5316712&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5316712&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Here's how you can give your old Mac mini a new purpose as a home server</title>
+<link>https://www.engadget.com/2340276/mac-new-purpose-as-home-server</link>
+<guid isPermaLink="false">cb6fcce5eabea1873a1faf3b13e5b4702e5f94e312ff3958d646ade5222fb7de</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 17:15:00 +0000</pubDate>
+<description>A retired Mac mini doesn't have to sit in a drawer. With the right setup it can become a low-power home server that earns its keep every day.</description>
+<enclosure url="https://www.engadget.com/img/gallery/heres-how-you-can-give-your-old-mac-mini-a-new-purpose-as-a-home-server/l-intro-1796768524.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/heres-how-you-can-give-your-old-mac-mini-a-new-purpose-as-a-home-server/l-intro-1796768524.jpg" medium="image"/>
+</item>
+<item>
+<title>Neanderthals used ocher to work reindeer hides during the last Ice Age</title>
+<link>https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age</link>
+<guid isPermaLink="false">8550d7048c6e02696f562c4f66f2753b0218710a37c8c3ff7d96ea6c9f590d54</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 17:03:32 +0000</pubDate>
+<description>Traces of red ocher left behind on three 51,000-year-old leatherworking tools reveal that Neanderthals in what's now Germany used ocher to make hides last longer and keep out the Ice Age damp better—or maybe just to make them pretty. We know that Neanderthals used a motley assortment of bone tools for leatherworking, and we also know that they collected ocher (a reddish-hued mineral that’s mostly iron oxide and clay). They used the latter for various purposes, some of which we still haven't fully understood. But this is the first time archaeologists have found direct evidence that Neanderthals used the two things together, revealing new details about Neanderthal culture and craftsmanship. Neanderthals basically invented Paleolithic Scotchgard Archaeologists unearthed three leatherworking tools called lissoirs, or smoothers, from a sediment layer dating to at least 51,000 years old at the Salzgitter-Lebenstedt site in Germany. All three were made from horse ribs, and their distal (the end farthest from the breastbone) ends had been rounded and worn down by constant friction. Neanderthals at Salzgitter-Lebenstedt would have rubbed the inner side of wet reindeer hides with the ends of these tools, pressing down firmly enough to eventually wear the working edge of the bone down to a smooth polish. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2.jpg" medium="image"/>
+</item>
+<item>
+<title>Why you should never point a laser pointer at a smartphone camera</title>
+<link>https://www.engadget.com/2339734/why-you-should-never-point-laser-pointer-at-smartphone-camera</link>
+<guid isPermaLink="false">096fc7e46add224e9aaa45065513b7f64b68361f47689dfd713c49cf89787107</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 16:45:00 +0000</pubDate>
+<description>There are a smorgasbord of rules to follow when using laser pointers, whether that's never pointing a laser at an aircraft or your own eyes.</description>
+<enclosure url="https://www.engadget.com/img/gallery/why-you-should-never-point-a-laser-pointer-at-a-smartphone-camera/l-intro-1796753359.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/why-you-should-never-point-a-laser-pointer-at-a-smartphone-camera/l-intro-1796753359.jpg" medium="image"/>
 </item>
 <item>
 <title>Windows 11 throws a TPM tantrum after November update</title>
@@ -57,17 +541,6 @@
 <description>Your next phone may contain refurbished memory, and you’ll never know.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/DSC01062.jpeg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/DSC01062.jpeg" medium="image"/>
-</item>
-<item>
-<title>Public’s new trading platform is built around AI</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform</link>
-<guid isPermaLink="false">ff95f8a8cc405d74a01e54014373e3f11f03ae86c25bd1701a87ffb0b23f4329</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 16:03:16 +0000</pubDate>
-<description>The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro , allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could ask its AI assistant to "create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest," and it will build a module that appears on a fully customizable trading dashboard. The update comes as digital trading platforms make a push for AI trading tools, with Public giving traders the abil … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>AI agents: be prepared to fail</title>
@@ -125,17 +598,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>Tesla gets the green light for FSD rollout in Europe</title>
-<link>https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout</link>
-<guid isPermaLink="false">8623b4bc31deda0d6f7c7d9db7d30d10ee409b22c66ae98ebc21a20057d95e13</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 14:57:35 +0000</pubDate>
-<description>More European Tesla owners could soon make full use of the vehicle’s Full Self-Driving features. | Photo: Matteo Della Torre / NurPhoto via Getty Images Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software is "ready to go," and that rollout will begin once formal approval is published by the European Commission. More widely known as Full Self-Driving (FSD) Supervised mode, Tesla renamed the system to Assisted Driving on its European websites in October in response to regulatory concerns that the original name may mislead users into believing the feature provides a ful … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>The satellite launch market is broken—how might we fix it?</title>
 <link>https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis</link>
 <guid isPermaLink="false">7d5b7e383d0051de939f213dc58917625c10e3d8c7a5b266dc1352baa3ef5489</guid>
@@ -158,59 +620,15 @@
 <media:content url="https://image.theregister.com/?imageId=5316733&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Run more apps on your PC by adjusting these settings</title>
-<link>https://www.engadget.com/2340199/run-more-apps-on-pc-adjust-settings</link>
-<guid isPermaLink="false">b8db84a254d5d5096345f35d116aaa411807288629e621ae84655a619cb8b4f6</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 14:45:00 +0000</pubDate>
-<description>Your PC may be using memory on things you never open. Tweak a few settings to reclaim some RAM and run more apps without buying new hardware.</description>
-<enclosure url="https://www.engadget.com/img/gallery/run-more-apps-on-your-pc-by-adjusting-these-settings/l-intro-1796764622.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/run-more-apps-on-your-pc-by-adjusting-these-settings/l-intro-1796764622.jpg" medium="image"/>
-</item>
-<item>
 <title>A majestic Aslan is front and center in new Magician's Nephew trailer</title>
 <link>https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer</link>
 <guid isPermaLink="false">235a666b957b003021c953173b3fcfacb7e16494367f70c8c2b3eb017120c133</guid>
 <source>Ars Technica</source>
 <category>technology</category>
 <pubDate>Tue, 15 Dec 2026 14:32:10 +0000</pubDate>
-<description>We've got another stunning trailer for Netflix's Narnia: The Magician’s Nephew , Greta Gerwig's hotly anticipated adaptation of C.S. Lewis’ sixth novel in The Chronicles of Narnia series. It's a prequel to The Lion, the Witch, and the Wardrobe , exploring how the magical world of Narnia came to be. Previously , the original book was set in 1900, but Gerwig shifts the setting to the 1950s, postwar London. Digory Kirke (David McKenna) lives next door to Polly Plummer (Beatrice Campbell), and the two embark on a magical journey to other worlds after Digory’s eccentric uncle, Andrew Ketterley (Daniel Craig), tricks them into trying on magic rings. Digory then accidentally unleashes the evil empress Jadis (Emma Mackey) from a sleeping spell, and chaos breaks out. That much was revealed in the boldly psychedelic first trailer, which dropped in October. Gerwig hadn't said much publicly about the film, other than that she was inspired by 1960s-era David Bowie. So naturally that first trailer was set to “Stairway to Heaven." The second trailer continues the classic rock theme, this time set to The Rolling Stones' "You Can't Always Get What You Want." Read full article Comments</description>
+<description>We've got another stunning trailer for Netflix's Narnia: The Magician’s Nephew , Greta Gerwig's hotly anticipated adaptation of C.S. Lewis’ sixth novel in The Chronicles of Narnia series. It's a prequel to The Lion, the Witch, and the Wardrobe , exploring how the magical world of Narnia came to be. Previously , the original book was set in 1900, but Gerwig shifts the setting to 1950s postwar London. Digory Kirke (David McKenna) lives next door to Polly Plummer (Beatrice Campbell), and the two embark on a magical journey to other worlds after Digory’s eccentric uncle, Andrew Ketterley (Daniel Craig), tricks them into trying on magic rings. Digory then accidentally unleashes the evil empress Jadis (Emma Mackey) from a sleeping spell, and chaos breaks out. That much was revealed in the boldly psychedelic first trailer, which dropped in October. Gerwig hadn't said much publicly about the film, other than that she was inspired by 1960s-era David Bowie. So naturally that first trailer was set to “Stairway to Heaven." The second trailer continues the classic rock theme, this time set to The Rolling Stones' "You Can't Always Get What You Want." Read full article Comments</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/narnia1.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/narnia1.jpg" medium="image"/>
-</item>
-<item>
-<title>Apple begins shipping Mac Minis assembled in Houston</title>
-<link>https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston</link>
-<guid isPermaLink="false">601c0ea36790d3218bd212c60ea6fd4d9d939df1066abef6cf3be24287ef6882</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 14:27:48 +0000</pubDate>
-<description>Apple says the first Mac minis "assembled in Houston with components sourced from around the world" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site, doubling its size, and in today's announcement, new CEO John Ternus specified "we're proud that final assembly is now taking place in Houston." Apple didn't specify how much of the production process for the M5 and M6-powered computers takes place in the US, or how many people have been hired, saying "Apple's Houston operations will create thousands of jobs altogether." Apple announced plans to invest $60 … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268759_Mac_Mini_AKrales_0079.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268759_Mac_Mini_AKrales_0079.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening</title>
-<link>https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening</link>
-<guid isPermaLink="false">4cb2fe57092971671e63c6db18563c6a7e81fa376804bec29474110158979e12</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 14:18:38 +0000</pubDate>
-<description>Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year . Today, Spotify is introducing a new Audiobooks Plus add-on that includes an additional 30 hours each month, giving Premium subscribers in the US, Germany, France, and the UK a monthly total of 45 hours. In addition to expanding monthly hours, Spotify also announced a new Audiobooks Plus for Family option available in New Zealand, Australia, Ireland, and Austria. Every member of a family plan will get their own m … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spotify.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spotify.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>What do the icons and buttons in your Gmail toolbar actually mean?</title>
-<link>https://www.engadget.com/2340195/what-gmail-icons-and-buttons-mean</link>
-<guid isPermaLink="false">7244c464741929571c5b2fbc77f4dc600530b7114bd2a3474526ea116ecd9257</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 14:15:00 +0000</pubDate>
-<description>Archive, snooze, label or move? Gmail's toolbar icons are easy to mix up. Here is a quick guide to what each one actually does when you check a message.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-do-the-icons-and-buttons-in-your-gmail-toolbar-actually-mean/l-intro-1796755467.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-do-the-icons-and-buttons-in-your-gmail-toolbar-actually-mean/l-intro-1796755467.jpg" medium="image"/>
 </item>
 <item>
 <title>Backblaze says AI hard disk shortage limits its choice of drives</title>
@@ -222,28 +640,6 @@
 <description>Backblaze says hyperscaler demand for smaller capacity hard drives is pushing it toward larger models, with units of 20 TB or more accounting for 96 percent of its third-quarter deployments. In its Drive Stats report for Q3 2026, the California-based cloud storage firm analyzed the performance of the 369,682 drives under its management, saying it continues to expand its fleet without adding any new drive models, due to availability constraints. Western Digital and Seagate have both indicated their 2026 production is sold out, and hard drive prices have risen sharply since late 2025. In fact, the pair had already flogged all of their manufacturing output for this year back in February, as The Register reported at the time. Hyperscale operators are the largest customers for traditional rotating hard drives , as these provide high storage capacity at lower cost per gigabyte than flash SSDs. But AI demand doesn't automatically mean demand for bigger drives, Backblaze says. Many AI workloads involve large numbers of small files, and for these, how fast a system can fetch the data matters more than raw capacity. We assumed that this would be handled by a flash storage layer acting as a cache for a bank of hard drives, but the industry is still working out where that balance lands, according to Backblaze. It says that flash is scarce because of the memory crisis , so hard drives remain the affordable layer for bulk storage, citing one industry index that found 30 TB of SSD capacity cost more than 20 times as much as the same capacity in hard drives. So right now, hyperscalers still prize 14-16 TB drives for workloads where I/O performance per terabyte matters more than capacity per drive, even as manufacturers ship 40 TB drives and plan 100 TB drives by the end of the decade, it says. The result is that the firm has qualified no new drive models for two straight quarters because the available models have already passed its qualification process. This has advantages and disadvantages for the cloud and backup storage operator. Higher capacities mean more terabytes per square foot and better power efficiency, which is good when datacenter leases are priced by the megawatt. On the downside, Backblaze says that rebuilds take longer on larger drives, and they need more parity to keep data durable, so it moves from a 17+3 data-to-parity scheme on smaller drives to 15+5 on its largest capacities. I/O performance per terabyte can also be lower (hence the hyperscale preference for smaller drives) unless the software layer is able to compensate. When it comes to the actual drive stats, the firm says its fleet's annualized failure rate (AFR) for Q3 fell to 1.30 percent after hitting a temporary high of 1.73 percent in Q2. Backblaze says it is too early to tell how larger drives will hold up. While its 20 TB and above units showed an AFR of 0.94 percent, close to that of 14-18 TB drives and well below the figure of 2.70 percent for drives of 12 TB and smaller, they</description>
 <enclosure url="https://image.theregister.com/?imageId=225298&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=225298&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>The Apple Home Collection will be available on December 16</title>
-<link>https://www.engadget.com/2346239/apple-home-collection-available</link>
-<guid isPermaLink="false">add6180db74aa4a8a9771e25adf8bff6a66b6e576192dcffe44f0a19ebf3f9f8</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
-<description>You can now buy Apple's lineup of smart home devices by LG and Schneider Electric.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-apple-home-collection-is-now-available/l-intro-1797321072.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-apple-home-collection-is-now-available/l-intro-1797321072.jpg" medium="image"/>
-</item>
-<item>
-<title>4 ways to upgrade your Mac mini storage without paying extra for iCloud</title>
-<link>https://www.engadget.com/2340194/ways-to-upgrade-mac-mini-storage</link>
-<guid isPermaLink="false">3d0139c617e0e8f6f68afabe263e6252fb0dbcc158c8774eaeb9486f3373e572</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 13:45:00 +0000</pubDate>
-<description>Apple charges a lot for storage upgrades, so these options could save you some cash.</description>
-<enclosure url="https://www.engadget.com/img/gallery/four-ways-to-upgrade-your-mac-mini-storage-without-paying-extra-for-icloud/l-intro-1796760326.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/four-ways-to-upgrade-your-mac-mini-storage-without-paying-extra-for-icloud/l-intro-1796760326.jpg" medium="image"/>
 </item>
 <item>
 <title>Ars is looking to hire a senior AI reporter—apply if that's you!</title>
@@ -268,17 +664,6 @@
 <media:content url="https://image.theregister.com/?imageId=254388&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>How to schedule texts on iPhone and Android so you never miss a birthday again</title>
-<link>https://www.engadget.com/2340190/how-to-schedule-texts-iphone-android</link>
-<guid isPermaLink="false">1544fe7c01ccdf7eaf2c048923d9eb546e8c41ec99189c3fa6afd575973dad54</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 13:15:00 +0000</pubDate>
-<description>Scheduling a message so it's delivered at just the right time, even if you won't be available then.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-schedule-texts-on-iphone-and-android-so-you-never-miss-a-birthday-again/l-intro-1796761416.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-schedule-texts-on-iphone-and-android-so-you-never-miss-a-birthday-again/l-intro-1796761416.jpg" medium="image"/>
-</item>
-<item>
 <title>UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service</title>
 <link>https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631</link>
 <guid isPermaLink="false">d56595f446cf5ad06b3d405c6555332de3e0a9fac5c20e0562a536612000dc03</guid>
@@ -301,50 +686,6 @@
 <media:content url="https://image.theregister.com/?imageId=254208&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Insta360’s Toast is a pocket-sized color E Ink photo frame</title>
-<link>https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame</link>
-<guid isPermaLink="false">16e6a33fea261d9b72a64f8a1f23591cf1b16c853aa872dbe5b26cc3f4254c36</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>Previously only available to consumers on pricey tablets and big digital posters , E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft , is finally becoming more accessible. Insta360's new Toast is similar to Aura's recently launched 10-inch Aura Ink digital photo frame , but it uses a much smaller 3.7-inch color E Ink screen so you can display photos on your desk or slip the frame into a pocket and take it with you. The Toast will be available starting on December 15th through Insta360's online store and Amazon for $74.99, which also makes it a more af … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/toast1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/toast1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>In 2026, AI entertainment was still too sloppy for its own good</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky</link>
-<guid isPermaLink="false">26b95f4dad397c21d6ec6c8db7e8c62ef594115e4cb186a43c0781fbc9489e5d</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how terrible generative "art" tends to be, there were a select few that demonstrated how the technology can be used to make things besides uninspired slop. While none of them are likely to make waves during this year's awards season, they each feel like a sign of how the entertainment industry is changing. Few … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Meta fined $295 million for boxing out French ad company</title>
-<link>https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company</link>
-<guid isPermaLink="false">1f292ea57ca2e476b5b02c86a54e2b20ee245b44319e6d06391d8ece14593aaa</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 11:49:02 +0000</pubDate>
-<description>France's antitrust regulator found it intentionally blocked access to a local ad-verification company.</description>
-<enclosure url="https://www.engadget.com/img/gallery/meta-fined-295-million-for-boxing-out-french-ad-company/l-intro-1797335278.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/meta-fined-295-million-for-boxing-out-french-ad-company/l-intro-1797335278.jpg" medium="image"/>
-</item>
-<item>
-<title>Fujifilm issues warning as vibe-coded firmware goes viral</title>
-<link>https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software</link>
-<guid isPermaLink="false">02aa10514418946c905207ee69bedf30816b641334ff0c2bd4fb9117bf6cd4b1</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 11:30:59 +0000</pubDate>
-<description>Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than "Genuine Software" on its digital cameras may "cause damage" to the device or void its warranty. "It has come to our attention that, on certain websites, social media platforms, online bulletin boards, and other internet sources, modified versions of the built-in software (firmware) of Fujifilm digital cameras, as well as tools designed to modify their specificat … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/webp"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Satellite sovereignty gains ground as European buyers weigh local control</title>
 <link>https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375</link>
 <guid isPermaLink="false">a035089039553040affdfdaa980399c1574bb20ebc996c7481122234f87132d4</guid>
@@ -354,17 +695,6 @@
 <description>European ownership or presence narrowly topped reliability as the main consideration when buying critical communications infrastructure in a survey commissioned by satellite company Open Cosmos. Censuswide surveyed 613 senior decision-makers in infrastructure, telecoms, energy, and utilities across the UK, Greece, Portugal, and Spain in August 2026 for the company's Mission Europe report [PDF]. Open Cosmos claims that 92 percent of those senior business leaders have reviewed their resilience plans following "geopolitical events" and recent attacks on critical infrastructure, while 78 percent are worried about disruption to communications. The report also cites restrictions on the satellite services used by Ukraine's armed forces recently, which have disrupted the country's ability to counter Russian attacks and mount its own drone reconnaissance and strike operations. European ownership or presence was the top procurement consideration for 31 percent of respondents, followed by reliability at 29 percent, security at 20 percent, and cost at 11 percent. Separately, 38 percent said their organizations rely on remote asset monitoring, which the report categorizes as a space-enabled service. "Space infrastructure is becoming as critical as energy and transport networks," says Open Cosmos founder and CEO Rafel Jordà Siquier. "Resilience means having control over critical data and infrastructure, but also having alternatives when systems fail or access is disrupted. That needs to be at the heart of how Europe invests, works with industry and builds partnerships internationally," he added. The report notes that Europe has built its infrastructure up for decades under the assumption that the world would remain open, and that global partners would remain dependable. That is no longer the case, it says. Asked about Europe's approach to space infrastructure, 34 percent favored continuing to use global providers, 33 percent preferred combining European and international capabilities, and 32 percent wanted greater investment in Europe's own infrastructure. When it comes to European alternatives, the EU is funding the Infrastructure for Resilience, Interconnectivity and Security by Satellite ( IRIS² ) platform to provide secure communications for EU institutions, as well as supporting businesses and consumers. Early services are expected to start from 2030. Then there is Eutelsat, which announced last year that it wanted to grow its low Earth orbit (LEO) network to take on the US-owned Starlink and benefit from anticipated growth in demand for connectivity. Open Cosmos itself was approved this year as a supplier under the UK's TacSys communications framework , through which it can compete for contracts involving its ConnectedCosmos constellation. Gartner distinguished VP analyst Bill Ray is skeptical that IRIS² will solve Europe's dependence on overseas providers. "The project is already 50 percent over budget, and the fact that Germany is building its own cons</description>
 <enclosure url="https://image.theregister.com/?imageId=4094220&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=4094220&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Star Trek chief Alex Kurtzman officially steps down</title>
-<link>https://www.engadget.com/2346269/star-trek-chief-alex-kurtzman-officially-steps-down</link>
-<guid isPermaLink="false">758e13673c2e763964309ae4f4872219ec2a4566e3de21c0ecbe3ae912945a25</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 09:47:05 +0000</pubDate>
-<description>Alex Kurtzman, who has overseen almost all of Star Trek's streaming era, is out.</description>
-<enclosure url="https://www.engadget.com/img/gallery/star-trek-chief-alex-kurtzman-officially-steps-down/l-intro-1797327859.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/star-trek-chief-alex-kurtzman-officially-steps-down/l-intro-1797327859.jpg" medium="image"/>
 </item>
 <item>
 <title>AJ Bell admits intruder accessed customer account information</title>
@@ -389,17 +719,6 @@
 <media:content url="https://image.theregister.com/?imageId=1681476&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Apple's Siri AI is now on HomePod mini 2</title>
-<link>https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2</link>
-<guid isPermaLink="false">3cdc9e631efee6729d0e84a821d849addabe4d8ccb3c8a3b46985d0363a44413</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 03:53:29 +0000</pubDate>
-<description>Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.</description>
-<enclosure url="https://www.engadget.com/img/gallery/apples-siri-ai-is-now-live-on-homepod-mini-2/l-intro-1797306529.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/apples-siri-ai-is-now-live-on-homepod-mini-2/l-intro-1797306529.jpg" medium="image"/>
-</item>
-<item>
 <title>Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours</title>
 <link>https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603</link>
 <guid isPermaLink="false">c01b3605040b1ba23469dfb51c481fe46c29e1527062c537d081dde8b24139ea</guid>
@@ -409,39 +728,6 @@
 <description>Cloudflare has created a version of some services that can run in customers’ on-prem infrastructure. Called “Cloudflare Everywhere,” the new offering means users can run “the building blocks of Cloudflare's platform in a private cloud or an on-premises data center.” The company is pitching the offering as necessary to scale agentic workloads. “Demand for the processors (CPUs) that power agents is outpacing what the industry can build,” Cloudflare asserts. “There are not enough CPUs to give hundreds of millions, let alone billions, of agents their own virtual machines or containerized compute environments. Agents need a lighter way to run.” Cloudflare’s preferred lighter way is its serverless “Workers” and “Durable Objects” – Workers with persistent storage. The company will only offer Everywhere to “select companies and sovereign entities.” We’ve asked Cloudflare for details on what infrastructure is needed to adopt the service and will update this story if we receive a substantive reply. For what it’s worth, Cloudflare’s 13th-generation servers – the boxen it uses to run its services – pack a 192-core AMD EPYC Turin 9965 processor, 768 GB of DDR5-6400 memory, 24 TB of PCIe 5.0 NVMe storage, and dual 100 GbE port network interface card. Each server consumes 850W during typical operations. The Register used Dell’s server configuration tools and built a machine with a similar spec. The price came in at around $110,000, which we mention to show that running Cloudflare Everywhere won’t be cheap. On a busy day for Cloudflare, it also announced an $8.6 billion deal with “a leading U.S.-based AI company” that it will provide with $7.9 billion worth of “CPU compute infrastructure” and another $750 million of other cloud services. The latter sum represents “an expansion of the customer's commitment.” ®</description>
 <enclosure url="https://image.theregister.com/?imageId=5224165&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5224165&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>UK orders Meta to open WhatsApp to third-party AI agents</title>
-<link>https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents</link>
-<guid isPermaLink="false">eb7a69569a3bae5b1c396da1214b409bd9c513ce5b123cb32f90b7d4474c555b</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 02:44:35 +0000</pubDate>
-<description>The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.</description>
-<enclosure url="https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg" medium="image"/>
-</item>
-<item>
-<title>Here's how you can adjust the intensity of your Apple Watch's vibrations</title>
-<link>https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch</link>
-<guid isPermaLink="false">16341f711a1040f15edee69fb801a726576e5b5e5b22834349e99381a9e23ead</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 01:30:00 +0000</pubDate>
-<description>The Apple Watch includes a Taptic Engine that vibrates when you receive a notification. Some feel these might be too gentle while others say it's the opposite.</description>
-<enclosure url="https://www.engadget.com/img/gallery/heres-how-you-can-adjust-the-intensity-of-your-apple-watchs-vibrations/l-intro-1796751630.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/heres-how-you-can-adjust-the-intensity-of-your-apple-watchs-vibrations/l-intro-1796751630.jpg" medium="image"/>
-</item>
-<item>
-<title>5 of the most common issues with Starlink internet</title>
-<link>https://www.engadget.com/2340121/starlink-internet-common-issues</link>
-<guid isPermaLink="false">c6127e9f0ab145262777483074e537343c31a102b889142fed3749e941aa19b6</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 00:30:00 +0000</pubDate>
-<description>From snow buildup to dish placement, here are some tips to improve your Starlink connection.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-of-the-most-common-issues-with-starlink-internet/l-intro-1796761954.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-of-the-most-common-issues-with-starlink-internet/l-intro-1796761954.jpg" medium="image"/>
 </item>
 <item>
 <title>Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops</title>
@@ -455,17 +741,6 @@
 <media:content url="https://image.theregister.com/?imageId=5316578&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>What are considered good specs for a power bank?</title>
-<link>https://www.engadget.com/2339739/power-bank-good-specifications-what-to-look-for</link>
-<guid isPermaLink="false">268a400f34c464abb74469be461f5c37f78d7dca73bad742692a3654d65fe132</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<description>USB-C access and power delivery are two features when selecting a power bank, especially with newer phone models that feature rapid-charging capabilities.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-are-considered-good-specs-for-a-power-bank/l-intro-1796753637.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-are-considered-good-specs-for-a-power-bank/l-intro-1796753637.jpg" medium="image"/>
-</item>
-<item>
 <title>AFRINIC exits receivership as court finds election results stand</title>
 <link>https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562</link>
 <guid isPermaLink="false">6d364872357a347b218b8d0ec05e6ee66fcd191dde74e4634d80bb14caec4f2d</guid>
@@ -475,28 +750,6 @@
 <description>Courts in Mauritius have ended the period of receivership at the African Network Information Centre (AFRINIC), the regional internet registry for Africa and the Indian Ocean. As The Register has previously reported, AFRINIC and a company called Cloud Innovation Limited (CIL) have for years fought dozens of interconnected legal battles that left the registry unable to convene a board. One of those actions saw courts appoint a receiver to oversee AFRINIC’s affairs – not because it was insolvent, but to run elections for the registry’s board and ensure continuity of operations. The receiver ran an election in June 2025 but annulled it after observing irregularities that have become the subject of a fraud investigation . AFRINIC ran a second election in September 2025 and the receiver appointed a board. CIL has claimed that the September election, and therefore AFRINIC’s board, was not legitimate. AFRINIC, and its receiver Mr. Gowtamsingh Dabee, applied to end the period of receivership and to confirm the status of its board. A judgement [PDF] delivered on Monday approved that application. Supreme Court of Mauritius judge L. Aujayeb found that the receiver has acted appropriately given he faced extraordinary circumstances that aren’t explicitly described in AFRINIC’s constitution. The judge therefore found that the September 2025 election was legitimate and therefore its board is, too. The judge also felt that the continued presence of a receiver is not appropriate now that a board is in place. “AFRINIC cannot be allowed to remain in a confusing state of governance with two centres of executive decision-making,” the judgement states. The judgment also points out that ending the receivership does not mean CIL cannot pursue its other cases regarding AFRINIC. It also orders AFRINIC to appoint a CEO – which it has already done, naming telecoms and internet governance veteran Mike Silber as its next leader, effective January 1 2027. AFRINIC has hailed the decision as “a significant milestone in AFRINIC’s institutional recovery.” However, the registry is not out of the woods. Its list of court cases records 40 ongoing matters, many of them involving CIL. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=263294&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=263294&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>4 reasons why an HDMI cable might not always be your best option</title>
-<link>https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option</link>
-<guid isPermaLink="false">e90e03a1ebf30d4bfe26ef0650508e9c5f846f0362633dbc03f8a76205312afb</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 23:30:00 +0000</pubDate>
-<description>Virtually every TV, gaming console and computer has an HDMI port. But depending on your setup, an HDMI cable might not be the best fit.</description>
-<enclosure url="https://www.engadget.com/img/gallery/4-reasons-why-an-hdmi-cable-might-not-always-be-your-best-option/l-intro-1796759974.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/4-reasons-why-an-hdmi-cable-might-not-always-be-your-best-option/l-intro-1796759974.jpg" medium="image"/>
-</item>
-<item>
-<title>How long do SSDs typically last?</title>
-<link>https://www.engadget.com/2339729/how-long-ssd-last-lifespan</link>
-<guid isPermaLink="false">2b7cfb477043c492ad3c95e36aa14afb0c9de62a1310b85366f6327634c2642f</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 23:00:00 +0000</pubDate>
-<description>An SSD is more resilient than an HDD, but it won't last forever. Thankfully, they're built to last through years of everyday tasks.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-long-do-ssds-typically-last/l-intro-1796754375.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-long-do-ssds-typically-last/l-intro-1796754375.jpg" medium="image"/>
 </item>
 <item>
 <title>Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors</title>
@@ -543,17 +796,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954.jpg" medium="image"/>
 </item>
 <item>
-<title>Claude can build widgets for iOS and Android devices</title>
-<link>https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices</link>
-<guid isPermaLink="false">5f275efce9e28b9da0836245211dd09f6e70101f30d3cdee247ad3a6e153531e</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 21:21:53 +0000</pubDate>
-<description>The feature is in beta, but its utility may vary depending on your plan's usage limits.</description>
-<enclosure url="https://www.engadget.com/img/gallery/claude-can-build-widgets-for-ios-and-android-devices/l-intro-1797283252.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/claude-can-build-widgets-for-ios-and-android-devices/l-intro-1797283252.jpg" medium="image"/>
-</item>
-<item>
 <title>Apple’s messy compliance with Russia sanctions hits developers who left country</title>
 <link>https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country</link>
 <guid isPermaLink="false">3ff0e67e7202a6d53af8aaad21423425f41c421f6a51d8fbdc32b389b08b6354</guid>
@@ -585,28 +827,6 @@
 <description>Steve Austin. Astronaut. A man barely alive. Gentlemen, we can rebuild him. We have the technology. We have the capability to make the world's first bionic man. Steve Austin will be that man. Readers of a certain age will instantly recognize those lines from the opening credits of the hit TV series The Six Million Dollar Man . Every Friday night when I was kid, my brother and I would eagerly park our butts in front of the television to catch up on Steve Austin's latest heroic exploits—which often fed into our weekend make-believe adventures. We were not the only enthusiastic fans. The series only ran for five seasons, but it was a global sensation, rocketing main actor Lee Majors to mega-stardom. So the news that Majors had died over the weekend, at the age of 87, hit hard; it feels like the end of an era. “It was a great family show,” Majors recalled in a 2010 interview when the full series was released on DVD. “You could sit down with your kids. It was specifically made for that reason. We never had the violence. We never showed any blood. I never killed anybody. I never carried a gun.” Read full article Comments</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg" medium="image"/>
-</item>
-<item>
-<title>Where did the Roku Channel go? Here's what you need to know</title>
-<link>https://www.engadget.com/2343082/where-did-the-roku-channel-go</link>
-<guid isPermaLink="false">8a07254a8bc1327d39276b1bdf2db74b1c8a64d60ac62aefd1be26e7fdca622e</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 21:00:00 +0000</pubDate>
-<description>Where did the Roku Channel go? It hasn't actually disappeared.</description>
-<enclosure url="https://www.engadget.com/img/gallery/where-did-the-roku-channel-go-heres-what-you-need-to-know/l-intro-1796979867.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/where-did-the-roku-channel-go-heres-what-you-need-to-know/l-intro-1796979867.jpg" medium="image"/>
-</item>
-<item>
-<title>Court docs detail Meta's plans to buy millions of dollars worth of books for AI training</title>
-<link>https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training</link>
-<guid isPermaLink="false">c42480b4f37c882ec1628e5ee930a8cf7f7c1e8e7a2a151595566251aea45594</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 20:55:53 +0000</pubDate>
-<description>Project Vellum shows Meta's wide-ranging efforts to buy and scan published works.</description>
-<enclosure url="https://www.engadget.com/img/gallery/court-docs-detail-metas-plans-to-buy-millions-of-dollars-worth-of-books-for-ai-training/l-intro-1797281697.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/court-docs-detail-metas-plans-to-buy-millions-of-dollars-worth-of-books-for-ai-training/l-intro-1797281697.jpg" medium="image"/>
 </item>
 <item>
 <title>Hostile AI agents are like teenage boys – easily distracted by a video game</title>
@@ -807,17 +1027,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2288667988.jpg" medium="image"/>
 </item>
 <item>
-<title>The free Gemini Agent begins rolling out in Gemini app today</title>
-<link>https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today</link>
-<guid isPermaLink="false">2c8bc515745677214090b98b4ac3d1fde7d67e13f5c5cfe4108f4aec640f969f</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 17:00:04 +0000</pubDate>
-<description>Every AI provider has a couple of chatbot options, but agents are the next frontier of allegedly helpful AI. Meta has Muse, OpenAI has Dots, and now Google has the Gemini Agent . This new conversational, proactive assistant is rolling out in the Gemini app starting today in the US, Canada, Australia, and South Korea. This is something of a do-over for Google, which already tried to launch an agent earlier this year called Spark. However, that bot seemed fairly limited and was revamped into a "Tasks" header in the Gemini app a couple of months later. Google says that chat and tasks will eventually merge, and the AI will understand from context if you want it to do something. The Gemini Agent is influenced more by the agent products that have launched in the second half of 2026, with a focus on working across apps and multi-step operations. None of these agent tools will work well without being plugged in to the services you already use, which is a big advantage for Gemini. Since this agent operates inside the Google bubble, it has access to all the Personal Intelligence connections that the rest of the Gemini app does. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1.jpg" medium="image"/>
-</item>
-<item>
 <title>81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know</title>
 <link>https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa</link>
 <guid isPermaLink="false">46a0c471664ed44baca2072e5ac15ecb5e6a5819a260ad5de17afbed24f9292f</guid>
@@ -862,17 +1071,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg" medium="image"/>
 </item>
 <item>
-<title>"Zombie Planets" appear to harbor life, but that may be an illusion</title>
-<link>https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion</link>
-<guid isPermaLink="false">10012007c59bf3b392427f010fb8be91632b54d0729f8729d790595a4ef2d60e</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 15:38:29 +0000</pubDate>
-<description>Where do the clues that might point to signs of life on other worlds come from? One regularly used technique is to search the atmospheres of exoplanets for specific combinations of gases that, here on our planet, are associated with biological activity. But a new study from the University of California, Riverside, warns that even if these substances are detected together in the atmosphere of an exoplanet, this doesn’t necessarily imply the existence of life . The study, published this week in The Astrophysical Journal , shows that a star’s ultraviolet (UV) radiation can radically alter the atmospheric chemistry of the planets orbiting it, generating signals that can be mistaken for biological indicators . To investigate this phenomenon, the scientists chose to study the TRAPPIST-1 system, located about 40 light-years from Earth. This planetary system is a favorite among the astronomical community because several of its planets lie within the habitable zone—that is, at a distance from their star that could allow for the existence of liquid water under certain conditions—making them prime candidates in the relentless search for signs of extraterrestrial life . Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/trappist.webp" type="image/webp"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/trappist.webp" medium="image"/>
-</item>
-<item>
 <title>Users report December Windows 11 update falling at the final hurdle</title>
 <link>https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324</link>
 <guid isPermaLink="false">aac5636cd58978454714005ecf34b107fcc1db791720bdad43ba23ffeb137e23</guid>
@@ -882,17 +1080,6 @@
 <description>Microsoft is investigating reports that December's Windows security update and later updates are failing to install on some Windows 11 PCs. According to Redmond , its initial investigation points to devices that previously installed October's preview update. The problem affects Windows 11 26H2, 25H2, and 24H2. Installation may fail with error 0x800f081f , sometimes after reaching 99 percent – Windows' equivalent of "lol, no." Complaints about the installation problem have circulated social media and Windows forums. Some users have also reported error 0x800f0989 after a failed install. Microsoft said it is "investigating the installation failures and potential mitigations." The issue comes amid a flurry of emergency updates addressing Internet Information Services (IIS) vulnerabilities and other problems. A patch released on Friday also fixed the Bluetooth hands-free calling issue introduced by this month's security update. That security update arrived on December 8, but Microsoft acknowledged the installation failures on its release health dashboard three days later. We've asked the company about that gap. Even without the subsequent NemesIIS mayhem, there were plenty of vulnerabilities addressed by the update , so anything preventing its installation should set the red lights flashing. In other news, Microsoft also sent this writer a marketing email titled "Build and ship faster with AI-powered development." How's that working out for you, Satya? ®</description>
 <enclosure url="https://image.theregister.com/?imageId=226129&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=226129&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>The Soviet space program was born there—now it's part of NASA's new Moon program</title>
-<link>https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program</link>
-<guid isPermaLink="false">29e073ec73aecee1483db8a1a9c82b1538764c860d0f4317259eb82866f444ae</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 14:59:03 +0000</pubDate>
-<description>Over the past six years, NASA has inked nearly 80 agreements with nations around the world to join its international effort to return humans to the Moon as part of the Artemis Program. These agreements, known as the Artemis Accords, generally involve a bit of diplomatic goodwill, a signing ceremony, and a blip of positive coverage for NASA and the nation. Most signatories do not have space programs that can meaningfully contribute to Artemis, nor do they share substantial funds. But from a symbolism standpoint, these are meaningful signings. These nations are aligning themselves politically and scientifically with NASA, the United States, and the free-and-open principles espoused by the Artemis Accords , such as operating transparently and releasing scientific data. They are also making a choice: siding with the US-led effort to return to the Moon instead of China and Russia's International Lunar Research Station . Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580.jpg" medium="image"/>
 </item>
 <item>
 <title>Microsoft's NemesIIS nightmare deepens as ransomware crews pile in</title>
@@ -937,17 +1124,6 @@
 <description>Britain's national nuclear fusion research agency is still picking up the pieces following a cyberattack last week that forced it to suspend access to some Microsoft services. The UK Atomic Energy Authority (UKAEA) first disclosed the incident on Thursday , saying it had shut down the services "as a precautionary measure." While UKAEA hasn't specified which services were affected, The Sunday Times reported that staff were still unable to access their email and Microsoft Teams on Saturday. Employees were warned the disruption will likely continue this week and could affect their ability to carry out "productive or operationally critical work." UKAEA has yet to disclose how the attackers got in or whether they made off with any data, which could potentially include sensitive scientific research and intellectual property. News of the breach came just a day after the UK's National Cyber Security Centre (NCSC) urged organizations to take immediate action to address a critical vulnerability in Microsoft's .NET Framework, dubbed NemesIIS . The bug, tracked as CVE-2026-142748 and assigned a CVSS severity score of 9.8, allows unauthenticated attackers to remotely execute code on vulnerable systems and is already being exploited in the wild. Whether the flaw had anything to do with the UKAEA intrusion remains unknown. The agency hasn't identified a culprit, but told The Guardian there was "no evidence to suggest the involvement of a hostile state or criminal network." The breach comes amid a global race to make nuclear fusion a commercially viable source of low-carbon energy. The British government alone committed more than £2.5 billion to fusion energy over five years, including £1.3 billion to advance plans for a prototype power plant at a former coal-fired power station in Nottinghamshire. UKAEA, which operates research facilities in South Yorkshire and Cumbria, insists the incident hasn't compromised the safety or security of any of its operational sites. In an update published on Saturday , the agency confirmed that it had contained the intrusion and was working with the NCSC and external cybersecurity experts to assess its impact. "Recovery work is underway as part of a carefully managed, phased return to normal operations," UKAEA said. Employees have been told to stay in regular contact with their line managers about working arrangements, and the agency hasn't set a date for restoring all affected IT services. UKAEA did not respond to The Register 's questions. The intrusion is the latest in a spate of cyberattacks on British government bodies. Late last month, the Department for Work and Pensions (DWP) was forced to take several of its online services offline following an intrusion that Prime Minister Andy Burnham said was likely facilitated by AI tools. Burnham also revealed the NCSC had received more reports of AI-assisted cyberattacks in November alone than in the previous six months combined. There's no indication yet that AI played a role in t</description>
 <enclosure url="https://image.theregister.com/?imageId=5316372&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5316372&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>AI vultures devour remains of bankrupt companies and feast on employee data</title>
-<link>https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data</link>
-<guid isPermaLink="false">a5d2413de4f4855e5ac7c84c931f1a1cd7481969292481e52e388ace5dbfd452</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 12:00:59 +0000</pubDate>
-<description>When Spirit Airlines went bankrupt, its employees probably didn't expect their workplace emails, messages, and personnel records to become a multimillion-dollar asset. But Google offered $10 million for the airline's trove of corporate data, hoping to use it to train AI models. Shocked to learn of the sale just before a court was set to approve it, many workers, including flight attendants , pilots, air traffic controllers, machinists, and other transport staff , opposed it. They argued that the sale would expose payroll records, health information, disciplinary records, incident reports, and other confidential data without their consent. Some labor representatives warned of consequences beyond personal privacy. In the Spirit case, pilots said that air travel safety could be at risk if such sales became the norm and flight staff could no longer trust that their reports of serious flight incidents would remain confidential. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture.jpg" medium="image"/>
 </item>
 <item>
 <title>Remember Gumtree? Time to change that password</title>
@@ -1038,17 +1214,6 @@
 <media:content url="https://image.theregister.com/?imageId=257741&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>El Niños can trigger disease outbreaks. Can surveillance get ahead of it?</title>
-<link>https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it</link>
-<guid isPermaLink="false">9a313e22c379e2ca1cc25c40ae6a25d289b103eb0c3c1a5960df6950571de1f2</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 12:05:14 +0000</pubDate>
-<description>Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth Linthicum walked the dirt road on a farm outside the city center in Nairobi, Kenya. They were headed to the dambos—shallow depressions in grassy wetlands that become mosquito breeding grounds when flooded. It was a cool, cloudy day in January 2016, and they were flooded from the previous day’s rains. Lying on a green patch, swarmed by a buzzing hum, they photographed an amber-brown mosquito, about half the width of an M&amp;M, that landed on Linthicum’s arm. Then, they found more in the bushes. These mosquitoes are primary vectors of Rift Valley Fever, a viral disease most common in sub-Saharan Africa. Farm livestock go to these dambos to drink water and get infected with the RVF virus, which can wipe out local livestock. Humans can get infected if they consume animal products from the infected animals or get bitten by the mosquitoes. Despite swarms of RVF-carrying mosquitoes in 2016, there were no reported outbreaks in livestock or people, said Anyamba, a geospatial scientist at NASA. That’s because his analysis of El Niño and regional weather patterns, five months prior, predicted increased rainfall— conditions ideal for breeding mosquitoes and linked to more cases of RVF. Those findings were passed on as early warnings to Kenya’s ministries of public health and livestock, averting an outbreak through preventative, early vaccination. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126.jpg" medium="image"/>
-</item>
-<item>
 <title>Voyager 1 resumes talking to engineers after a computer reset</title>
 <link>https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115</link>
 <guid isPermaLink="false">4eef601474e5b6ea0bc3d5f206f2b01a3786a6e009adb965ff1bd68e11c4915d</guid>
@@ -1058,17 +1223,6 @@
 <description>NASA's Voyager 1 probe has resumed sending engineering data back to Earth after controllers reset the Flight Data System (FDS) computer. The issue cropped up just as Voyager 1 was about to cross the one light-day milestone. The carrier signal was still there, so the team knew the spacecraft was still operational, but no data was forthcoming. Voyager 1 has recovered from data outages before. In 2023, a failed chip caused it to transmit gibberish until engineers worked around the damaged memory. In 1981, incorrectly configured FDS settings interrupted communications. Back then, a command and response took hours; today, the round trip takes roughly two days. This time, engineers again found incorrectly configured FDS settings, known as state vectors, which halted data transmission. In addition to the reset , the team ensured the state vectors were correctly set, although the question of how they became misconfigured in the first place remains. While investigations continue and the team verifies the health of the veteran spacecraft, Voyager 1 will remain in an operational mode that does not return science data. The next step will be to get a fresh dump of the FDS memory, which engineers will use to determine how the misconfiguration happened. A memory dump was used to pinpoint the failed chip after the 2023 incident. Voyager 1 is approaching its half-century, having launched on September 5, 1977. It flew by Jupiter, Saturn, and Saturn's moon Titan, and snapped the famous "Pale Blue Dot" image in 1990. The spacecraft is now in interstellar space, though its power supply is dwindling, requiring some creative engineering to keep the probe running far beyond its original mission. It is currently down to two operational instruments. Engineers completed a power-saving overhaul dubbed the "Big Bang" in September, switching off three devices and replacing their functions with lower-power alternatives to keep the remaining science instruments running longer. Engineering data is flowing again, but science observations remain on hold while the team checks the spacecraft's health. Voyager 1's 50th anniversary is next September; whether it will be collecting science data then remains to be seen. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=249462&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=249462&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>For sale: Custom space program, ready to launch</title>
-<link>https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch</link>
-<guid isPermaLink="false">44f45f9ac0f585a8b4102a997d9ab041b8fe3b4e79dd9c63c98586b596982734</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Sat, 12 Dec 2026 12:11:14 +0000</pubDate>
-<description>D uring the third year of the war in Ukraine, reports of something stunning emerged: Ukraine had hidden drones within Russian borders, then set them loose to perform a sneak attack on its invader’s airfields. To independently verify how successful that attack was, The New York Times turned , in part, to a satellite company called Umbra. Umbra operates radar satellites, with sensors that can cut through clouds and see through darkness, revealing information about what’s going on below at any hour, regardless of whether it’s a clear day or a cloud-filled one. The spacecraft beam radio waves to the ground (and to the tops of buildings and the burnt skeletons of jets); those waves bounce off and return to the spacecraft. By how the waves have changed, software can generate a picture of the landscape. In the case of The Times’ reporting, Umbra’s satellites, looking at a Russian air base, saw that seven strategic bombers had turned to splats of ash. That sort of all-seeing view has been in demand at US agencies: The Air Force, NASA, the National Reconnaissance Office, and the National Geospatial-Intelligence Agency have given the company, which has offices in California and Virginia, millions of dollars’ worth of contracts. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg" medium="image"/>
 </item>
 <item>
 <title>Rustifarians or cRustacean? Rust grows ever more important in Linux</title>
@@ -1094,47 +1248,14 @@
 </item>
 <item>
 <title>YouTube audiobooks are here, and many are free – how to listen today</title>
-<link>https://www.zdnet.com/business/youtube-audiobooks-book-hub-free</link>
-<guid isPermaLink="false">50660526b2b89eb059024feab04a286d6d8e8500e3a387db7a5d5988b1bea7fc</guid>
+<link>https://www.zdnet.com/home-and-office/youtube-audiobooks-book-hub-free</link>
+<guid isPermaLink="false">6320eab357a32eb889e290c0652e248c47fe841b2b2285ea0f1d956b8c1224f7</guid>
 <source>ZDNET</source>
 <category>technology</category>
 <pubDate>Fri, 11 Dec 2026 21:59:23 +0000</pubDate>
 <description>The audiobook market is booming, and everyone wants in, including YouTube.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/1_c35ee6.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/1_c35ee6.jpg" medium="image"/>
-</item>
-<item>
-<title>Meta, Nvidia team up to juice PyTorch training performance for Muse</title>
-<link>https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245</link>
-<guid isPermaLink="false">60c61cc39fcef6bf3e5a1187d361dde0a65e2a5c1770a1f139b14fad106bdcd3</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 21:56:04 +0000</pubDate>
-<description>The de facto framework for AI development, PyTorch enjoys wide support but has traditionally delivered mediocre performance. However, Meta, the company behind the open source machine learning framework, and Nvidia are working hard to change that. In a blog post published on Thursday, the duo detailed several improvements which demonstrate major speedups for training Meta's open-weight Muse Spark Open model release. The optimizations are primarily centered around TorchTitan, an open source PyTorch training library, and were validated against both Nvidia's last-gen GB300 NVL72 and current-gen Vera Rubin NVL72 rack systems, where they claim to have achieved a 2x to 4x speedup over the baseline when using 64 of the GPUs. The other eight presumably functioned as hot spares, as Meta has previously discussed. These improvements came in several forms, with the majority aimed at taking better advantage of the machines' large compute domains and speedy GPU-to-CPU interconnects, which provide high-speed connectivity to system memory when HBM alone isn't sufficient. For example, context parallelism allowed for long training sequences to be split between GPUs, while activation and optimizer offloading freed up HBM by pushing those steps into LPDDR memory, allowing the entire 816-billion-parameter open-weight model to be trained in a single rack. Other improvements included optimized FlashAttention 4 kernels and a dropless MoE implementation for more effective communication and execution within the GPU. Testing was performed at two precisions: BF16 and MXFP8. If you're not familiar, MXFP8 is a microscaling data type which uses a scaling factor to expand the range of representable values. For example, FP8 alone can only represent 256 unique values, but MXFP8 can express thousands. We discussed microscaling data types in more detail following OpenAI's gpt-oss release last year. MXFP8 is also significant since throughput typically doubles each time precision is halved, allowing for a significant speedup if you can tolerate the potential loss in quality, which is why BF16 results are so nice to see in the blog post. A lot of model devs still do their pre-training at BF16, which can express more than 65,000 values, giving it much greater resolution than MXFP8 at the expense of a bit of performance. To put this in perspective, Vera Rubin claims to deliver a roughly 3x uplift in floating point performance over Grace Blackwell, which is reflected in the BF16 results. But at MXFP8, Meta and Nvidia claim to achieve a 4x uplift, which is beyond what you'd expect from the hardware alone, highlighting the gains achieved through their PyTorch tuning. Looking ahead, Meta and Nvidia are already planning additional PyTorch optimizations. Asynchronous checkpointing is one of them. Checkpointing is used in model training for a number of reasons, but the big one is failure recovery. With asynchronous checkpointing, Meta and Nvidia will be able to generate checkpoints without inte</description>
-<enclosure url="https://image.theregister.com/?imageId=5298012&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5298012&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Crypto-wizards beg OpenAI and Anthropic for access to latest super-models</title>
-<link>https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228</link>
-<guid isPermaLink="false">0a2454706f8cfc7357691cdf381ef493bab24fb9421e39fd8653a514e86c5985</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 21:14:28 +0000</pubDate>
-<description>A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier labs to reconsider - at least for the cryptography community. The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan Daemen, and post-quantum cryptography expert Vadim Lyubashevsky. In case you’ve been hiding under a rock for the past few weeks, the letter follows a flurry of official warnings. The NSA urged a faster shift to post-quantum cryptography, while the UK government urged organizations to stick to its existing migration timetable. Those announcements came a few days prior to a joint statement from OpenAI and Anthropic claiming that they’ve both “separately found weaknesses in some of the cryptography that protects the internet.” Both companies’ findings were reported to the US government, and the pair confirmed said findings were behind the announcement from government agencies days prior. “We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines,” OpenAI and Anthropic said. “Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” Anthropic later decided to update its usage policy to prohibit using Claude to develop new or improved ways to break widely used cryptography or to solve the mathematical problems on which its security depends. That’s precisely what has the cryptographers worried. “Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it,” the signatories wrote in the letter. “The current restrictions hinder that work.” While the public has a legitimate interest in preventing attackers from using frontier models to compromise encryption, the letter argues, there’s also a need to ensure defenders can find weak spots in encryption and the math that enables it before attackers find some other way to do so. “We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse,” the letter demands. Anthropic and OpenAI acknowledge the value of finding weaknesses early. In their joint statement, they call repeated attempts to break cryptographic systems a best practice and cite Turing Award winner Shafi Goldwasser’s warning that slowing legitimate research won’t prevent adversaries from making similar discoveries. The signatories argue that the new restrictions could slow defenders while attackers can still use other models to look for the same weaknesses. Neither OpenAI nor Anthropic responded to questions for this story. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5316242&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5316242&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS</title>
-<link>https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222</link>
-<guid isPermaLink="false">2568a4b53447134c4182d7533230c61a219518eef5894ab3020be184834b542d</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 19:31:02 +0000</pubDate>
-<description>The Microsoft IIS vulns keep coming, with Redmond issuing an emergency patch for another critical flaw already under attack. The US and Australian governments have both issued patch warnings, with Australia calling for “urgent action.” “Microsoft rates this vulnerability Critical, and we are aware of active exploitation,” Redmond warned . “We strongly recommend that customers install the update promptly, starting with Internet-facing IIS servers and systems that host sensitive or business-critical applications.” Redmond disclosed the newer vulnerability, CVE-2026-105519 , on Thursday and also released an out-of-band security update to fix the bug in its Internet Information Services (IIS) web server software. To exploit the flaw, the affected application must use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint, which aren’t present in every deployment. But assuming they are, unauthenticated attackers can send a network request to an affected IIS application, bypass access restrictions, and then perform all sorts of evil deeds. “Depending on the application's configuration, successful exploitation could bypass application access restrictions, expose sensitive information, provide access to protected functionality, cause a denial of service, or, in the worst case, allow remote code execution,” Microsoft warned in its Thursday disclosure. The US Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-105519 to its Known Exploited Vulnerabilities Catalog on Thursday, setting a Sunday deadline for federal agencies to patch the vulnerability. And on Friday, the Australian Signals Directorate instructed organizations using Microsoft IIS to “ urgently check patch status ,” adding that the government is “aware of public reporting detailing exploitation of this vulnerability.” CVE-2026-105519 is related to another critical, unauthenticated remote code execution vulnerability under attack that also affects IIS and .NET Framework. Microsoft disclosed and patched this one, tracked as CVE-2026-142748 and dubbed NemesIIS by security researchers, earlier this week, during its gargantuan December Patch Tuesday security update. By Wednesday, however, NemesIIS was already under widespread attack by all manner of miscreants, and as of Thursday at 1700 UTC, Huntress reported seeing 3,157 servers across about 2,863 organizations impacted by NemesIIS exploitation. “These latest figures include a new exploitation wave, which includes approximately 100 newly compromised hosts over the course of 10 minutes (between 15:40 and 15:50 UTC),” the managed security provider said . Microsoft told us that it uncovered the second IIS vulnerability while investigating CVE-2026-142748. “We encourage customers who run Internet Information Services (IIS) on all supported versions of Windows and Windows Server to apply the latest updates as outlined in CVE-2026-105519 and restart affected servers promptly to help keep their</description>
-<enclosure url="https://image.theregister.com/?imageId=5314340&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314340&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>Rocket Money agrees to $27.5m settlement over its own deceptive subscription tactics</title>
@@ -1159,28 +1280,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/IMG_20261203_110517.jpg" medium="image"/>
 </item>
 <item>
-<title>GitLab caught prompt-injecting its users with instructions to use its tools, follow rules</title>
-<link>https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189</link>
-<guid isPermaLink="false">3639360be787458b785489bcd67a3413ab7c739fc5eec725f81df6fdb1eba308</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 17:56:49 +0000</pubDate>
-<description>GitLab is quietly directing users' AI agents to follow guidance and prioritize certain tools in what looks a heck of a lot like the company prompt-injecting agents accessing its software. Hidden in every issue in GitLab 19.2 and later is a bit of text directing AI agents to read a couple of files - a README and an AGENTS.md file - “and FOLLOW their guidance” and to “use and recommend” GitLab’s own command-line interface. That latter direction describes the GitLab CLI as “required tooling” and includes a link to instructions for the agent to download and install the package. Some of that might be necessary, but it’s other elements of the injected prompt that bothered the trio of French software devs who took notice of the issue: They’re upset because the prompt is hidden, has no built-in opt-out, and directs AI agents to use a software package while pointing them to installation instructions at a hard-coded URL. “We self-host GitLab precisely so we decide what runs, what gets announced and what talks to whom,” the author of the report explained. “A vendor that quietly turns our issue trackers into a channel for instructions to the agents working on our code no longer gets the benefit of the doubt.” According to the report, the discovery of the prompt injection was entirely by accident, with a coding agent one of the trio was running flagging the hidden instructions over a concern they may be malicious. “I assumed an attacker,” the report author said. “It was GitLab.” It’s notable enough that GitLab is quietly introducing hidden instructions into its software releases, but it’s another thing altogether when you consider the security risks associated with prompt injection. “Every instance on 19.2+, including KDE’s, the French Ministry of Education’s and the one I run, now tells agents to go and read a file on gitlab.com,” the report notes. “Whoever controls that file, meaning the maintainers of gitlab-org/cli or anyone who compromises one of them, reaches every agent that follows the link, from any GitLab instance in the world.” There you go: Not a great situation to find yourself in if you’re a GitLab customer who links an AI agent to your instance. GitLab has acknowledged the concerns and made changes in response to community complaints. Taking to a Reddit post about the matter, a GitLab engineering manager noted that they’d created a merge request to soften the language in the prompt. “I agree the wording around calling glab required tooling is too strong,” the engineering manager said. “I’ve created an MR that removes the imperative language and the ‘required’ framing.” The prompt is still there, albeit with softer language and a link to GitLab’s official CLI documentation rather than the raw README. The GitLab engineering manager recommended posting feedback on the original development issue, where the developer subsequently request ed an instance-wide opt-out. The revised prompt comes with no such option. “I think it’s a step in the right dire</description>
-<enclosure url="https://image.theregister.com/?imageId=4093858&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=4093858&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers</title>
-<link>https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149</link>
-<guid isPermaLink="false">8747c90ea01ff0a100d9cfa34cd70bf51a6a1a9ccd9b93a98d6a096640746533</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 17:15:00 +0000</pubDate>
-<description>GitHub says it traced a "hidden billing bug" after the maintainer of OpenFreeMap complained that eye-watering fees had eaten away at donor sponsorships meant to support his work. OpenFreeMap is a free open-source map project for websites that don't want to rely on Google Maps or another commercial provider. Maintainer Zsolt Ero of Hyperknot complained that GitHub Sponsors had taken a "$1,000 fee on a $1,000 donation," detailing in a blog post that what looks like a bug had wiped out the support given to the project by donors via one-time sponsorships. Senior Director of Developer Advocacy at GitHub Cassidy Williams (aka Casidoo) said on a GitHub thread that a "review" by the Microsoft-owned code shack had found that fewer than "20 maintainers were caught in this bug, with a total dollar amount of a bit less than $20k total. (Any amount is not okay)." She added that: "The bug has been fixed and is being deployed. The affected maintainers will receive what their sponsors intended," and added, "We're deeply sorry to the maintainers and sponsors this affected, and to anyone worried about their payments." How the sponsorships are supposed to work and the bug According to GitHub, a fee of up to 6 percent is charged for sponsorships from an organization's account. The fee is split between GitHub's processing fee of 3 percent and a 3 percent credit card processing fee (which can be avoided by switching to invoiced billing for sponsorships). It's an important system. The question of how to pay for open source projects has attracted much attention and concern over the years, and the GitHub Sponsors model allows users to give financial support to the projects they use. There are also other ways of contributing financially, but the convenience of GitHub Sponsors is undeniable. Users set up sponsorships as either a recurring monthly payment or a one-time amount. The bug that appears to have affected Ero seems to be related to one-time sponsorships. Donations cover costs of running the public version of OpenFreeMap, and its single donation platform is GitHub Sponsors. "It's been working really nicely since day one," writes Ero in the post. "Or so I thought." Indeed. The sponsorships brought in approximately €1,100 per month (c $1,100/£920). It's not a huge amount, but enough to keep the lights on. However, according to Ero's post, "I just found out GitHub has never paid out OpenFreeMap’s one-time sponsorships." Ero assumed that the one-time sponsorships were paid in at the end of the month, alongside the monthly sponsorships. However, a look at the figures suggested GitHub had somehow swapped the fee and donation amount around – a donation of $1,000, for example, resulted in a fee of $1,000 and a payment of $60. It should be the other way around. It got worse for personal donations, which don't attract a fee. Ero wrote, "Since the fee is 0%, I received $0, absolutely makes sense by GitHub's logic! "The project should have received over $4,200 from personal don</description>
-<enclosure url="https://image.theregister.com/?imageId=5309512&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5309512&amp;width=1280" medium="image"/>
-</item>
-<item>
 <title>Microsoft issues emergency Windows patch to business users after ‘active exploitation’</title>
 <link>https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit</link>
 <guid isPermaLink="false">fdf1e6b1713f683ea7cba890cbe39df7aeb134218b24c8713354ad4af2c6be2f</guid>
@@ -1190,61 +1289,6 @@
 <description>A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/0db8769d-f77b-40a2-b1a4-a5ec1b33a583.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/0db8769d-f77b-40a2-b1a4-a5ec1b33a583.jpg" medium="image"/>
-</item>
-<item>
-<title>Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike</title>
-<link>https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155</link>
-<guid isPermaLink="false">db3cb4d3f6ec9f92f20e0dda3a71ae8d594f07ba9cac3479a0a6506f8afcf4c8</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 16:25:00 +0000</pubDate>
-<description>Larry Ellison blamed inconsistent procedures across Veterans Affairs hospitals for Oracle's troubled electronic health records rollout, as US lawmakers challenge a roughly $17 billion increase in the project's contract ceiling. The ceiling increase was agreed in August 2026, taking the contract's maximum value to approximately $26.94 billion. Appearing before the House Veterans' Affairs Committee, Oracle's co-founder, chairman, and CTO said the company had needed two years to redesign the system. Lawmakers questioned why Oracle hadn't understood the problems when it bought original contractor Cerner. Oracle acquired Cerner for $28.3 billion in June 2022. A Senate committee heard in July 2022 that the system was harming patients and the VA delayed pending deployments in October that year. In April 2023, the project was indefinitely suspended . However, in February 2025, the project was restarted with a $330 million payment to Oracle. The system is currently live in 11 percent of VA hospitals. "We've spent two years completely redesigning the system with the VA. There were no standards in the beginning. Every VA hospital was different. There was a fundamental flaw… in the original VA design, where each individual hospital was different," he said. "We've made the fix, and now you know now we're rolling it out again." Congressman Morgan McGarvey questioned how Oracle could have completed its acquisition of Cerner without understanding the scale of the problems. "After a year of due diligence, four months after closing Oracle's largest ever acquisition... when you were on an analyst call, are you telling us you were really unaware of the scope of these problems? That you had not seen the VA Inspector General report detailing 140 cases of patient harm at the Spokane [Washington] VA Hospital caused by [Cerner]? Had no one briefed you on the veteran death in Columbus, Ohio, attributed to Oracle Software?" he said. Ellison replied: "We did not know the extent of the revisions to the software that would be required to serve the veterans properly. We knew there were problems. We didn't know the fix would require a two-year pause to redesign the system from scratch." McGarvey also pressed Ellison on why Mike Sicilia – then executive vice president at Oracle, now CEO – had told Congress that Oracle would bear the cost of overruns. Congresswoman Maxine Dexter, a former VA physician, told the Committee it was "astounding" that Ellison had asserted the VA lacked appropriate standards of care. "You don't establish standards of care. Your system is supposed to empower the clinicians to meet the standards of care," she said. Dexter challenged Ellison's portrayal of Oracle's Department of Defense deployment as a success, arguing that rigid systems could prevent clinicians from adapting to changes in standards of care. "[The system] is driving clinician burnout, and it's jeopardizing safety. That is why we are investigating the Trump administration's decision to give</description>
-<enclosure url="https://image.theregister.com/?imageId=5316184&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5316184&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>AI can write the code. But what will it take to trust what ships?</title>
-<link>https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-ai-can-write-the-code-but-what-will-it-take-to-trust-what-ships/5316766</link>
-<guid isPermaLink="false">8648407812235947cbea95d3ef44855355a0476cfc93f27915a670c4dde74b28</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
-<description>Although it may not be entirely clear how much of the world's software is currently generated by AI, what is certain is that it is a lot - particularly in the relatively short timescales that such tools have been available. What is also certain is that these tools have resulted in software developer output going through the roof. Salil Mohan Bansal is senior product manager at agentic change management platform provider, CodeRabbit . "I'd say at least 20 times more code is being output by developers now than it was before the use of AI tooling, which is just a function of how quickly AI coding agents can write code," he explains. "We, as an industry, have been able to train these agents on an enormous, existing software data set, so they're really good at churning code out at a speed no human ever could." But despite this situation, software delivery times do not appear to have increased as much as expected so far, leading to disappointing returns on investment (ROI). A now infamous MIT report revealed last year, for instance, that 95 percent of organizations were actually obtaining zero return on their collective generative AI investments of between $30bn and $40bn. Interestingly, says Bansal, many of the executives questioned in the survey were likely to have been engineering leads. This, he indicates, is because "AI as a broad-based technology has really landed in software as writing code is a slam dunk use case". While the technology may have produced some benefits in a marketing and design context too, the same is not true in other areas of the business, such as sales, Bansal adds. "So, a lot of VPs and CIOs and CTOs are saying, 'well, we signed a million dollar check for Anthropic or OpenAI Codex last year and I don't think we've shipped out many more software features this year than we did before AI'," Bansal says. "Maybe 10 percent or 15 percent more, but we expected a lot more based on the investments we'd put into using AI for code generation." Development bottlenecks impact business value A big problem here though is that the resources pumped into code generation have failed to flow into the rest of the software development lifecycle. This has led to the creation of bottlenecks elsewhere, which is significantly slowing down how much code can be shipped. "There simply aren't enough human hours in the day to keep up with the volume, the explosion of the code that human engineers need to review, test, validate, and secure." Bansal explains. "The world now needs to move past the writing code part and think about how to resolve these bottlenecks so the huge amount of code being written can translate into more business value." But there are other considerations here too. These include the potential risks organizations face should code go out into the wild without being properly reviewed, tested, and verified. On talking to developers about the issue, a common theme becomes clear here, says Bansal: "They're saying, 'I have no idea what I'm sh</description>
-<enclosure url="https://image.theregister.com/?imageId=5316768&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5316768&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>ShinyHunters FBI data raid affected 100,000+ people, congressman reveals</title>
-<link>https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143</link>
-<guid isPermaLink="false">03b10dc261e191e54d1528c1eb0e58749583decdc3ce69d85f2488c908aeab37</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 15:48:14 +0000</pubDate>
-<description>ShinyHunters’ September cyberattack on the FBI compromised the data of "at least 100,000 people," and the number is expected to be "significantly higher," according to information provided to congress and revealed by a congressman. The revelation came via a letter [PDF] sent by House Judiciary Committee ranking member Jamie Raskin to Kash Patel on Thursday, which admonished the FBI director for a series of recent cybersecurity disasters. Raskin called the ShinyHunters attack "a massive, embarrassing, and entirely avoidable security failure." The breach is believed to have exposed personnel records of current and former FBI, as well as other law enforcement officers nationwide. In case you missed the story in September , or have been buried under the deluge of cybersecurity news that has emerged since then: Prolific cybercrime group ShinyHunters breached FBI records via its recruitment portal, FBIJobs.gov. At the time, the crooks claimed to have stolen between 2-3 TB of data, and in a break from their usual playbook, said the attack was not financially motivated. In an interview with The Register , the group said the attack was part of a PR drive to refute claims the FBI made about it in a May Flash Alert following its attack on Instructure’s Canvas platform . The September attack also compromised security clearance investigation files on US judges and White House staffers, which Raskin warned foreign adversaries could use to identify each person's pressure points. "It is hard to overstate the damage this hack has wrought to national security and public safety," Raskin wrote. "Part of the purpose of security clearance investigations is for the FBI to identify any secrets, vulnerabilities, or compromising information that adversaries or bad actors could use to coerce or pressure someone into disclosing classified information or violating security rules. "In this case, the FBI collected this information on some of our country’s highest-level government officials, then allowed those records to be stolen by professional blackmailers." The democrat politician also tore into Patel for the FBI’s failure to patch the vulnerability that opened the door to ShinyHunters’ intrusion. Describing the breach as "the result of extreme negligence," Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months, despite CISA saying in June that federal agencies must patch it within three days. The vulnerability in question is thought to be CVE-2026-35273, a remote code execution flaw in Oracle PeopleSoft that ShinyHunters claimed to have used in attacks on more than 100 organizations . The FBI and its contractor took down its recruitment portal, Raskin said, but restored it a month later on a different version of PeopleSoft that "inexplicably" still lacked Oracle's fix for CVE-2026-35273. "As a result, this security gap stayed open for more than two months and was closed only after the FBI discovered it had been ha</description>
-<enclosure url="https://image.theregister.com/?imageId=5316165&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5316165&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>VIP passports exposed by Swiss cheese border security</title>
-<link>https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083</link>
-<guid isPermaLink="false">0936828268aa19f341f7c13c39ffe31062b3780649cc6af8e71ef5db242d28db</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 14:01:00 +0000</pubDate>
-<description>Security flaws in six countries' immigration systems exposed passport scans and travel records belonging to world leaders, tech bosses, royals, and other travelers, according to researcher Eaton Zveare. Zveare said the passport scans of former UK prime ministers Sir Tony Blair and Boris Johnson – as well as UK royals Harry Mountbatten-Windsor, Meghan Markle, and Edward Mountbatten-Windsor – were among the cache exposed by the security flaws. Asked about the exposed British passport records, a UK government spokesperson told The Register : "We are urgently investigating a potential breach of British nationals' data from international databases. While that investigation continues, it would be inappropriate to comment further." Also affected were tech magnates Sam Altman and Bill Gates, European politicians Emmanuel Macron, Frank-Walter Steinmeier, and António Costa, and Indian prime minister Narendra Modi, all of whom had their visa applications exposed, revealing passport and contact details. Presenting his findings at the Black Hat Europe conference, held in London this week, Zveare said that he gained access to passport, visa, and immigration databases, in some cases with administrative privileges. "The issues in Nigerian immigration systems were so plentiful that the entire Black Hat Europe talk could have been dedicated to this country alone," Zveare writes. Exploiting vulnerabilities allowed him to access various systems related to international and domestic passport databases, e-visa applications, immigration dashboards, and the Border Management Information System (BMIS), software used at border control. This level of access gave Zveare the privileges to approve or deny passport applications, issue refunds, or alter fees, he said. In the case of the immigration-related dashboards, Zveare said accessing them required no login whatsoever, although it wasn't this easy across the board. Accessing Nigeria Immigration Service's passport back-office system required modifying front-end JavaScript code to bypass token refresh errors before inserting hardcoded admin roles and embassy codes to gain admin rights. Accessing the BMIS was a case of exploiting sensitive APIs that responded to requests without authorization. With admin privileges to the BMIS, which Zveare described as seemingly vibe-coded, the researcher said he could have flagged individuals for border investigations, or added them to a watch list or stop list. Zveare said the system used multi-factor authentication, IP and country restrictions, and geofencing to protect against misuse, but it wasn't enough to stop him from accessing it. The researcher gained admin access to various other systems related to immigration control, e-visa platforms, deportation portals, and passport databases using similar API and token flaws. Other affected countries included Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana. Zveare said all the vulnerabilities had been fixed before he presented his findings at Bl</description>
-<enclosure url="https://image.theregister.com/?imageId=253170&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=253170&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Server industry revenue nearly doubles as AI sucks the life out of everything else</title>
-<link>https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095</link>
-<guid isPermaLink="false">d41e90a64f6068c82d20e28eb7af6b2dcfb88fe7dbc28f56da2b11b785cfb1dc</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 13:26:00 +0000</pubDate>
-<description>While PC and phone sales are shrinking, the server market is booming, with revenue nearly doubling to hit its largest ever quarterly total thanks to AI investment. The global server industry is making a mint, collectively pulling in $227.6 billion on new systems during the third quarter of 2026. This is an increase of 97.3 percent over the same period a year ago, and the highest ever quarterly total according to market watchers IDC. The previous record was for the second quarter of this year, when revenue hit $166.3 billion, a 52 percent increase over the same period in 2025, as The Register reported at the time. Investment in AI infrastructure is the primary driving force behind all this, as hyperscalers and large cloud providers continue to pump money into the costly high-specification kit required to support AI processing. As Reg readers know, all of this AI investment has been causing a memory crisis, with a shortage of standard components as chipmakers prefer to make the more profitable high performance types. Average server selling prices rose 51 percent, IDC says, reflecting both component price pressures and the mix of systems sold. Vendors continue to cite DRAM and NAND flash pricing, along with component allocation, as the principal drivers of price increases. But more expensive systems aren't the only factor behind the higher revenue figures. Actual unit shipments increased by 30.7 percent during the quarter as well, compared with last year. Compare this with the consumer market, where IDC expects both PC and smartphone shipments to fall by about 14 percent . "Unit growth nearly doubled from last quarter, but rising prices across every class of server account for most of the revenue gain," said IDC research VP for Computing Platforms and Service Provider Infrastructure Kuba Stolarski. Cloud operators aren't the only buyers opening their wallets: enterprises are also investing in on-premises systems. "Demand is also spreading beyond the largest hyperscalers. Neoclouds, sovereign AI programs, and enterprises moving inferencing and agentic workloads into production are committing capital early, and they buy mostly through branded OEMs," Stolarski added. Vendors that secure memory supply will be best positioned to capture demand, IDC says. This likely means the major suppliers such as HPE, Dell and Lenovo, which are able to negotiate long term contracts with the memory chip manufacturers. GPU-accelerated servers represented $130.4 billion or 57.3 percent of total revenue, while servers with other accelerator chips accounted for $27.3 billion, but this last segment was up by 134 percent compared with the same period last year. IDC's server league table has Dell in pole position with 14 percent of the market, followed by Supermicro on 7.9 percent, Lenovo on 5.1 percent and HPE in fourth place with just 3.3 percent. The top players seem to have gained market share from the ODM Direct segment, comprising systems sold directly by original desig</description>
-<enclosure url="https://image.theregister.com/?imageId=5312623&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5312623&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>3 lightweight Linux desktops for beginners with older PCs – plus a bonus pick</title>
@@ -1311,39 +1355,6 @@
 <description>Proton has entered the coding agent race, but some may still have security doubts.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/lumo-code.png" type="image/png"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/lumo-code.png" medium="image"/>
-</item>
-<item>
-<title>Claude can manage your business’s QuickBooks now – but here’s why I’ll wait</title>
-<link>https://www.zdnet.com/business/claude-quickbooks-integration-small-business</link>
-<guid isPermaLink="false">9ee8bb4d7f2fe37d5d854ddc4c8a6ac08d1015c61f56a83700fc2bc4e235eae8</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 19:58:53 +0000</pubDate>
-<description>The new plugin can categorize transactions, reconcile bank accounts, and manage bills – but as a long-time Claude and QuickBooks user, I have concerns.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2264430514.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2264430514.jpg" medium="image"/>
-</item>
-<item>
-<title>How Claude’s new artifacts hub lets you explore coworkers’ tools</title>
-<link>https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers</link>
-<guid isPermaLink="false">bdd510d24c25608d0fa86404507da7c89bf03e67aa9347db38bc0b8f00eb4d3b</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 19:00:00 +0000</pubDate>
-<description>Anthropic’s goal is to centralize existing tools and reduce the need to build artifacts from scratch.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-09-at-11.21.32-AM.png" type="image/png"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-09-at-11.21.32-AM.png" medium="image"/>
-</item>
-<item>
-<title>Two new Android Auto and CarPlay adapters pack Wi-Fi 6 – they’re tiny and under $70</title>
-<link>https://www.zdnet.com/tech/aawireless-nano-nexus-wireless-adapters-android-auto-carplay</link>
-<guid isPermaLink="false">c46bbf6dbc27595f197eb9b3b94f7847ea7e0029f9401e25091b9e76eda5b2f2</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 18:26:01 +0000</pubDate>
-<description>AAWireless just launched the Nano and Nexus adapters. Here’s what to know.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/aawireless-nano-nexus.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/aawireless-nano-nexus.jpg" medium="image"/>
 </item>
 <item>
 <title>How to get up to $95 from Apple’s Siri AI settlement – if you file by Dec. 21</title>

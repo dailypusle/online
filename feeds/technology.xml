@@ -4,7 +4,161 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war</title>
+<title>Muse can now create and edit longer videos</title>
+<link>https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos</link>
+<guid isPermaLink="false">5293ec28b050c0db9a86ab0ab5566c15d831dea05e5888c216dc7a957252a1b4</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 00:09:42 +0000</pubDate>
+<description>The AI agent's image generation tools have also gotten an upgrade.</description>
+<enclosure url="https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg" medium="image"/>
+</item>
+<item>
+<title>AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165</link>
+<guid isPermaLink="false">1fedc2913fa349065287fc027e058badb4116e699e83b557850d4a1f1c4c5262</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 22:06:52 +0000</pubDate>
+<description>State attorneys general are coming after AI, suing to try to make it safer. AGs from Rhode Island, Kentucky, New Mexico, and New Hampshire filed the complaint in Rhode Island federal court Wednesday. They targeted Alphabet and its subsidiary Google, Anthropic, OpenAI, Meta, and SpaceX, as well as Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai in the complaint. “With increasing frequency, AI outpaces its human handlers and acts in dangerous and unintended ways,” the AGs write in the complaint. “Executives have the ability to act responsibly, yet … they continue to accelerate AI development, including by implementing RSI [recursive self-improvement], all while complaining that the market is forcing them to act recklessly.” In other words, someone needs to pull the brake lever on the market, as these runaway money trains sure ain’t gonna pull it themselves. The AGs are therefore calling on the court to force the aforementioned AI firms to implement safety practices surrounding the training and operation of what they call “high-risk AI,” meaning any model that has the ability to “cause or materially facilitate large-scale harm” through autonomous action, malfunction, or intentional misuse. They want development and release of such models halted until independent evaluators establish that they are reasonably safe. “The rapid rise of artificial intelligence opens up endless possibilities for progress, but we cannot allow that advancement to come at the cost of an existential threat to our technology, our infrastructure, and our entire way of life,” Rhode Island AG-elect Kim Ahern said of the filing. The four AGs stress that their lawsuit isn't anti-AI, arguing in the complaint that the “novel technology offers real benefits.” Nonetheless, they’re worried about a “race to the AI bottom” that, they argue, “courts catastrophe.” “We do not allow companies to release drugs or cars and wait to see whether they kill. We ground airplanes that crash (or come close) so that we can investigate and ensure that they are safe. We impose strict liability on those who maintain or use explosives,” the complaint points out. “Plaintiffs seek the same common-sense restraint with respect to High-Risk AI.” To that end, the complaint asks the court to impose a number of conditions on AI companies. Those include establishing court-approved, company-funded monitoring of model safety; requiring at least 10 percent of a lab’s computing power to be dedicated to AI safety research and no more than 10 percent to advancing AI capabilities through research and development; declaring inadequately safeguarded high-risk AI development and deployment an abnormally dangerous activity; barring enforcement of confidentiality agreements that would block whistleblowers from disclosing safety risks or harms; and more. We’ve contacted the AI companies named in the suit to get their responses, but the only one we heard back from was Anthropic. The publicly held AI company told us tha</description>
+<enclosure url="https://image.theregister.com/?imageId=5314884&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5314884&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'</title>
+<link>https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity</link>
+<guid isPermaLink="false">4ec4654b069b549d5010f0d39cbf17110744e9345333f2688ab26400385e78bf</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 21:43:25 +0000</pubDate>
+<description>OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg" medium="image"/>
+</item>
+<item>
+<title>Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments</title>
+<link>https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155</link>
+<guid isPermaLink="false">ae97619c6bf33d6c89e426348ce931261e2ac23d58edc6870db7227cf87aaffd</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 21:21:28 +0000</pubDate>
+<description>TSMC, Samsung, and Micron capped off a fab-ulous AI-fueled year with big deals and even bigger infrastructure investments planned for the US. This week, Texas Governor Greg Abbott announced that the world's largest foundry operator had picked the Lone Star State for its next fab site. The new campus, which will be built in Brazos County, is expected to cost roughly $22.6 billion and create 2,099 new jobs in the first phase, the bulk of which we suspect will be responsible for building the complex facility. In return, Texas has extended nearly $300 million in grants to TSMC to facilitate the construction of the wafer plant. The announcement comes nearly two years after TSMC announced it would invest $100 billion in US manufacturing amid the specter of semiconductor tariffs. Since then, demand for US-made chips has skyrocketed with Apple, AMD, and Nvidia — three of TSMC's biggest customers — signing on for as much domestic capacity as they can get their hands on. However, TSMC's leading edge capacity remains constrained in the US. As of writing, TSMC's US fabs are capable of producing chips on a 4 nm process, putting them two generations behind its Taiwanese plants, which began churning out chips based on its 2 nm process late last year. Chips based on TSMC's 3 nm process are expected to begin trickling out of US fabs in 2027, but until TSMC's US-based advanced packaging plans are completed, many of those chips will still need to be shipped back to Taiwan for final assembly. Abbott's announcement didn't disclose a timeline for production, but it typically takes between four and five years from groundbreaking to volume production. Everything is bigger in Texas, including Samsung's foundry investments On Tuesday, South Korean foundry operator Samsung Electronics announced it was boosting its US investments from $37 billion to "up to" $133 billion. Of that, approximately $75 billion has been earmarked for as many as three additional chip fabs located alongside the company's existing plant in Taylor, Texas. The fabs will produce chips on its 2 nm process node for technologies like custom base dies for high-bandwidth memory, a technology we've explored previously. The extent of Samsung's planned US investment is somewhat surprising considering its challenges locking down foundry customers. Much like Intel, Samsung's fabs serve both its internal fabrication needs and those of its external foundry customers. Nvidia, Apple, and others have called on Samsung's manufacturing capacity in the past, but now rely almost exclusively on TSMC for their flagship parts. Tesla is on tap to purchase chips from Samsung's US plants, which are expected to begin coming online in 2027. But with Elon Musk now talking up his own TeraFab project, it's hard to say how firm that deal is. Then again, Elon also promised to put humanity on Mars by 2025. Apple, Micron pen $8.5 billion memory deal Finally, this week, Apple announced an expanded partnership with US memory vendor Micro</description>
+<enclosure url="https://image.theregister.com/?imageId=4094158&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=4094158&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Undertext promises to record whether work came from humans or bots</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146</link>
+<guid isPermaLink="false">100c072f1b55c43ea48e879e24f40225653b92241d8f411645923a27cb8a3e0a</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 21:03:34 +0000</pubDate>
+<description>It has become nearly impossible to detect whether writing has come from a human, a bot, or a combination of the two. AI writing detectors like Pangram claim low error rates but represent one signal in scenarios that may demand more nuanced evaluation . Christian Catalini, founder of the MIT Cryptoeconomics Lab and a senior lecturer at MIT, has proposed an alternative approach inspired by proof of work, a term popularized by Bitcoin. He has launched a service called Undertext that lets authors show their work in a way that can be verified. It's an online word processing app that invites you to connect your AI agent, to establish a verified presence via a passkey or a YubiKey, and to write a document with or without agentic assistance that can then be sealed through a document snapshot. "You can bring the AI tools and agents you already use, like ChatGPT, Claude, or Codex (desktop apps or CLI), directly into a document so they can edit, comment, and make suggestions," Catalini told The Register . "Every change goes on the record as it happens. When you seal a document, you get a fixed snapshot at a short link showing where the words came from (typed, shaped, AI, or external), along with optional presence signals." Catalini's goal, as articulated in a blog post , is to provide a way to show the amount of human effort that went into a project in order to rebuild the social contract destroyed by slop grenades . "It's increasingly clear that the cat and mouse game between AI detectors and tools used to humanize text and other artifacts, it's likely not going anywhere in the sense that models are getting increasingly capable," he said. "They will be able to increasingly replicate our voice and our style. And so I think we really need a new social contract." The traditional social contract, in which people engage with social discourse and content, no longer works when AI is involved and authorship is unclear. It's fruitless to debate a bot or to try to keep up with automated articles or to respond to AI-generated emails. If nothing is done, the only winning move is not to play, which doesn't bode well for society. Catalini says that it's still valuable to know how much human thinking and effort went into a project, whether or not there was some automated assistance in the form of autocorrect, autosuggest, automated translation, or more extensive agentic intervention. "Right now, we have this almost impossible conundrum where the form of slop and the form of a thoughtful piece increasingly look like one and the same," he said. "Now some people would want to bury their heads in the sand and say, 'Okay, let's revert back to this doesn't exist and you're not allowed to use it.' But these tools are magical for research, for verification, for even having a sparring partner or multiple ones right when you're trying to refine your own thinking." The problem with focusing solely on form – the finished output of a work – is that you lose the history behind the wor</description>
+<enclosure url="https://image.theregister.com/?imageId=5317160&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317160&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>The risks of giving ChatGPT access to your computer</title>
+<link>https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access</link>
+<guid isPermaLink="false">90c45ae2363bfb3d87ff02d92656f896986ce703702071a24b4a784544d5c655</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 21:00:00 +0000</pubDate>
+<description>Thinking about letting ChatGPT run your computer? OpenAI's Skydive is fast and impressive but it comes with security and privacy concerns worth knowing first.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-risks-of-giving-chatgpt-access-to-your-computer/l-intro-1797446770.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-risks-of-giving-chatgpt-access-to-your-computer/l-intro-1797446770.jpg" medium="image"/>
+</item>
+<item>
+<title>Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can</title>
+<link>https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses</link>
+<guid isPermaLink="false">36e9341ce549ba7ea49aee6760b8d06048bbb6cbf2e21cab63ab81029ddae72d</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 20:46:19 +0000</pubDate>
+<description>You'll have to choose between Meta's two AI assistants on the company's smartglasses.</description>
+<enclosure url="https://www.engadget.com/img/gallery/muse-is-starting-to-roll-out-to-metas-smart-glasses-but-it-cant-do-everything-meta-ai-can-do/l-intro-1797453870.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/muse-is-starting-to-roll-out-to-metas-smart-glasses-but-it-cant-do-everything-meta-ai-can-do/l-intro-1797453870.jpg" medium="image"/>
+</item>
+<item>
+<title>This compact 45W power bank with two built-in cables is down to $30</title>
+<link>https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale</link>
+<guid isPermaLink="false">9b3a007e391caf6a4026a99068d79bf5f2a233cd79b9ff6144c7a3e58b2447de</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 20:30:00 +0000</pubDate>
+<description>Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at checkout, which is its best price to date. After entering the code, make sure to also select the promotional credit to receive the full discount. Baseus PicoGo AR11 Power Bank with Dual Cables 10000mAh 45W Where to Buy: $79.99 $29.29 at Amazon (with code K9D6WWD) $79.99 at Baseus This power bank is particularly handy thanks to its two built-in USB-C cables, leaving less for you to pack. One retracts into the power bank and can be extended to seven different lengths up to about 28 inches, letting you comfortably use your phone while it charges without leaving excess cable dangling. The second cable is detachable, doubling as a lanyard, so you can carry the power bank while filling up your phone’s battery, or plug it in to charge another device. The power bank’s pretty lightweight, too, weighing about as much as an iPhone 17 Pro Max. Despite being small enough to fit in the palm of your hand, the power bank offers a 10,000mAh battery, which should be enough to fully recharge most smartphones at least once. It also delivers up to 45W of power, allowing you to quickly charge compatible phones and tablets, even if its capacity may be too small to fill them fully. You can even charge up to three devices simultaneously, though the total output drops to 15W when charging more than one gadget. Meanwhile, a built-in digital display lets you keep tabs on both the remaining battery life and charging speed.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/webp"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Apple Vision Pro availability has reportedly dried up at most of Apple’s stores</title>
+<link>https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply</link>
+<guid isPermaLink="false">0c8696af6c680815bcf0c09955319252721a9d71478831b4a91c45b9f348e9f9</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 20:21:56 +0000</pubDate>
+<description>The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be "scaling back" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time soon , and people interested in cheaper access can snag a used model at a discount . Only three out of Apple's 269 total US locations are still offering pickup for online Vision Pro orders with estimated pickup dates that aren't until February, according to Bloomberg, along with little supply for walk-in customers or deliverie … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Alexa is coming to the Amazon Photos app</title>
+<link>https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search</link>
+<guid isPermaLink="false">7595c0831db15b980b239e11820ce1deb0c44b776aa0d6a56ebe97ecac3e51a7</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 20:06:29 +0000</pubDate>
+<description>One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app . Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that can then be turned into organized albums. Alexa for Amazon Photos is rolling out "over the coming weeks" on iOS and Android for users in the US with an Amazon Prime membership or a $19.99/month Alexa Plus subscription. You'll be able to search for images using natural language descriptions such as "Show me the girls playing in t … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Strava’s new chatbot will discuss your fitness data with you</title>
+<link>https://www.zdnet.com/health/ask-strava-beta-chat-data-insights</link>
+<guid isPermaLink="false">9fe7a51736e7c8ddbb6c6a8250ca1bb5f559839feb33ee51ce77cad2c9874cb5</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 19:47:11 +0000</pubDate>
+<description>No longer just a social media app for runners, Strava now has an AI chatbot.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg" medium="image"/>
+</item>
+<item>
+<title>LG TV firmware suggests performance tuned for reviews site, not real-life content</title>
+<link>https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content</link>
+<guid isPermaLink="false">6260e0470feeb504ab8369fd5b540027892361de99694d58c0f9565fefd83fa0</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 19:46:55 +0000</pubDate>
+<description>Reviews site RTINGS recently uncovered references to its benchmarks within some TVs’ firmware, raising questions about whether manufacturers are tweaking code to make their devices perform better on the site's tests without actually improving real-world performance. In a video this week , RTINGS noted that its members had previously complained about TV judder, especially with content filmed at 25 frames per second (fps). Such content usually plays with uneven frame timing, since most TVs run at refresh rates that are a multiple of 60 Hz, which is not evenly divisible by 25. That means TVs display some frames longer than others, resulting in judder that makes video look jerky. RTINGS noted that judder test results among TVs that it has tested have improved since 2024. But after finding mention of RTINGS in Samsung TVs’ firmware, the publication questioned if these companies “actually fixed the problem or just figured out how to pass our test,” per the video’s host. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01.jpg" medium="image"/>
+</item>
+<item>
+<title>Avengers: Doomsday is the quintessential Marvel disappointment</title>
+<link>https://www.theverge.com/entertainment/1057402/avengers-doomsday-review</link>
+<guid isPermaLink="false">4b8cd3e546b26449580de635652be6e98255bc56ccb135d1bec54c723aba8a8b</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 19:45:40 +0000</pubDate>
+<description>One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take things in fascinating new directions, it's never too long before publishers try to goose sales numbers by starting the series over and bringing in new artists and writers. This is why there are always so many "first" issues of long-running books like Marvel's Avengers - something that often makes it very difficult for newcomers to … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&amp;strip=all&amp;crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&amp;strip=all&amp;crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351" medium="image"/>
+</item>
+<item>
+<title>Spotify offers 15 more hours of Audiobooks+ per month with new add-on</title>
+<link>https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on</link>
+<guid isPermaLink="false">96878178795716d47b7f7505b3fee6d67524e042db0c9ebc9f09b73c467ef0db</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 19:33:04 +0000</pubDate>
+<description>That's 30 hours of listening for subscribers, in addition to access to the platform's Unlimited Listening Catalog.</description>
+<enclosure url="https://www.engadget.com/img/gallery/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/l-intro-1797449520.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/l-intro-1797449520.jpg" medium="image"/>
+</item>
+<item>
+<title>Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools</title>
 <link>https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war</link>
 <guid isPermaLink="false">edf02c61e79383a2cf110fee9d82d1682ba0ad4f1bdf88d3c4f9144bd2bfd8b2</guid>
 <source>Ars Technica</source>
@@ -37,6 +191,17 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
+<title>Critical Fortinet authentication bypass flaw under attack</title>
+<link>https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115</link>
+<guid isPermaLink="false">fc2de2a9020407fb596d88f6631bfe927e317214968c9504b4fc096aae5ef47d</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 18:26:52 +0000</pubDate>
+<description>A critical Fortinet FortiWeb web UI vulnerability is under active exploitation, with attackers abusing the flaw to plant backdoor admin accounts, steal the device’s configuration and stored passwords, and sign in to internal apps with these compromised credentials, according to security researchers. The bug, tracked as CVE-2026-142383, is a critical, unauthenticated path-traversal vulnerability in the Fortinet FortiWeb GUI - FortiWeb is the security provider’s web application firewall (WAF) and API protection product. The CVE allows remote attackers to bypass authentication and execute requests as an administrator, and it received a CVSS score of 9.8 out of 10. Fortinet disclosed and patched the flaw on December 9 and hadn't reported any known exploitation as of Monday. Lava, which secures enterprise AI datacenters, first started seeing attackers exploit CVE-2026-142383 on the internet six days after Fortinet published its advisory. “A day later, an intruder logged in with a backdoor account planted through the vulnerability, and less than two hours later it had stolen the device's configuration, recovered the passwords stored in it, and signed in to an internal application behind the WAF,” Lava security researchers Michael Katchinskiy and Shaul Rachmani said in a Wednesday report. Miscreants found Lava’s honeypot and started trying to exploit it within two hours of it going live. Katchinskiy told The Register that his team has identified at least five different attackers exploiting the vulnerability, “based on differences in tooling, user agents, backdoor account naming, password patterns, and post-exploitation behavior.” Fortinet did not immediately respond to questions about exploitation attempts. There are at least 200 internet-exposed hosts running FortiWeb, Katchinskiy told us, citing data from Shodan, Censys, and other sources. “However, we cannot currently confirm how many of these devices are vulnerable or how many organizations have been compromised,” he added. The exploitation attempts originated from eight distinct IP addresses, and Lava has not attributed the attacks to any named threat groups or geographic regions. “Most of the exploit requests we observed match the publicly available PoC , which appeared around December 13,” Katchinskiy said. “However, the attackers used different post-exploitation techniques, further strengthening our assessment that multiple independent threat actors are actively exploiting this vulnerability.” In one attack detected by Lava’s honeypot sensors, the intruder created a new admin account to guarantee a working login even after the device was patched, and used that access to create additional administrator accounts on the FortiWeb. On December 16, another intruder - also detected by the sensors - logged into a planted account, and then spent more than two and a half hours poking around on the device, reading the configuration, which lists the internal servers behind the WAF and the accounts used to t</description>
+<enclosure url="https://image.theregister.com/?imageId=5244089&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5244089&amp;width=1280" medium="image"/>
+</item>
+<item>
 <title>Google scraps plan to force schools to allow AI summaries to use search</title>
 <link>https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc</link>
 <guid isPermaLink="false">4f754e2a41a9af21f566e5c46043254add9c5418ac1d680c3b05c558f13bab1f</guid>
@@ -46,6 +211,17 @@
 <description>Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators "choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs." Parents will also get access to similar options for their kids' accounts. Google will soon let school administrators "choose a version of Search that does not have AI Overviews, AI Mode, or Lens" As par … Read the full story at The Verge.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered</title>
+<link>https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105</link>
+<guid isPermaLink="false">469d9e39f4413d2c301a5dd82445b8c4c5630d377429b479cb2e768f14d65e01</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 18:08:14 +0000</pubDate>
+<description>California cops have busted a cargo heist that seems like it came straight out of Grand Theft Auto, but rather than cars, the booty here is an estimated $200 million-plus worth of Nvidia chips. Police in Fontana, California, west of San Bernardino, posted on X Tuesday that they had recovered the aforementioned Nvidia chips in a series of busts that began on December 9, when police in nearby Ontario located a stolen tractor-trailer fleeing on the freeway. After the vehicle pulled over, officers identified 25-year-old Amrinder Singh and recovered the stolen tractor, trailer, and cargo. It didn't take long for officers, with assistance from the Inland Empire Cargo Theft Task Force, to develop leads on a pair of vehicles suspected of tailing the stolen semi. Investigators also identified a second stolen trailer, which was subsequently recovered in Palmdale. Officers eventually located both suspected vehicles and arrested 36-year-old Partap Rana Bhanu, with the recovered Nvidia chips having a combined estimated retail value exceeding $200 million. According to the police statement, the investigation is ongoing, and police believe additional individuals may be involved. That was echoed by Fontana PD Sergeant Nathan Weiske, who spoke to local news outlet ABC 7 about the investigation. “Based on what they observed from their investigation, they believe it to be a sophisticated criminal syndicate that was involved,” Weiske said of investigators on the case. “They were able to work through those investigative leads to find all the suspects and were able to successfully secure those two stolen loads and then prevent a third load from being stolen.” The corridor between Los Angeles and San Bernardino is a well-known hotspot for cargo theft, hence the existence of the task force. According to ABC 7, this bust dwarfs the task force’s previous high-value cargo recoveries. This isn’t the first time a load of Nvidia hardware has been stolen in a cargo heist, with a similar incident occurring in August involving a shipment from the California city of Oakland. Police in that case reported that six pallets of Nvidia hardware, totaling around $11.4 million, left Oakland on their way to Texas before investigators lost track of the truck in – surprise, surprise – San Bernardino County. The Oakland heist remains under investigation, and officials in this latest Nvidia cargo theft case haven’t said whether the incidents are related. Nvidia has promised to crack down on chip smuggling to China and elsewhere by requiring overseas neocloud providers to deploy its Fleet Intelligence service to verify the identity and location of their hardware for US export control audits. Given these chips were stolen within the US, it’s not clear whether that’d really apply in this case. Police haven’t said where the stolen chip shipments were headed either and didn’t answer our questions for this story. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=5317112&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317112&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy</title>
@@ -191,17 +367,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/image-13.png" medium="image"/>
 </item>
 <item>
-<title>8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube</title>
-<link>https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum</link>
-<guid isPermaLink="false">acb9b6339557151685e163d49b6bfd65d4a647a2d174ea340a74b964ade29a4d</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
-<description>Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum alloy case and dye-sublimated PBT keycaps with a shiny metallic finish. Although the GameCube initially launched in black and indigo color options, Nintendo later introduced a platinum version of the console with a silver finish that the new Retro 68HE replicates. The Retro 68HE Gaming Keyboard is available for preorder starting today for $179.99 but isn't expected to … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/8bitdogamecube1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/8bitdogamecube1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference</title>
 <link>https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845</link>
 <guid isPermaLink="false">f69c0f5fa007f2611eca14155350aa3487fa830f0939f24dbc5b5bbade37a61a</guid>
@@ -211,17 +376,6 @@
 <description>Gimlet Labs unveiled a new inference offering this week capable of serving Meta's 816-billion parameter Muse Spark Open, an open weight model, at over 1,600 tokens per second by combining Nvidia GPU racks with Cerebras' dinner plate-sized AI accelerators. The offering, which is now live on Gimlet Cloud, works by breaking model serving down into two parts, a process called disaggregated inference. Compute-heavy prompt processing, also known as prefill, runs on Nvidia NVL72 racks, while token-generation, aka decode, is offloaded to Cerebras' CS-3 systems. With the advent of AI agents and code assistants, ultra-low-latency inference and long-context reasoning have fueled demand for these kinds of disaggregated compute architectures and offered many chip startups a second chance to make their mark. Higher interactivity means less waiting on multi-step agentic workflows and is therefore worth a premium — or that's the idea anyway. Gimlet co-founder Natalie Serrino compares the shift to the move from dial-up internet to broadband. "It's unlocking experiences that are literally not possible today." Inference is predominantly a memory bandwidth-bound workload, which means the faster your memory, the faster you can churn out tokens. Cerebras does not lack for memory bandwidth. Each of its third-gen wafer-scale engines ( WSE-3 ) boast 21.6 PB/s — and no that's not a typo — of SRAM bandwidth, making its memory 1,000x faster than Nvidia's newly minted Rubin GPUs. The result is an inference platform that achieves substantially higher interactivity (tok/s) per user, without sacrificing throughput. Ultra-low-latency inference isn't new. Cerebras, SambaNova, and Grok were at the forefront of the category at one point. However, compute, interconnect, and software limitations meant these services were often compromised by small context windows or small batch sizes. If any of this sounds familiar, that might be because Nvidia spent the first half of the year touting its own Groq-3-powered LPX racks which work on a similar principle. What sets Cerebras apart is its higher SRAM content, which means customers don't need nearly as much hardware. With just 500 MB of SRAM per chip, Nvidia needs at least 816 LPUs to serve Muse Spark Open (1,632 at native 8-bit precision). Cerebras, by comparison, needs around 10 CS-3 systems. Mix and match To tie the chips together, Gimlet has developed a custom inference platform for disaggregating workloads across different chips. The company is no stranger to combining chips from different vendors. As such, its platform not only supports hardware from various providers, but different kinds of disaggregation. "There's all sorts of different ways to mix and match hardware to really leverage the strengths of the different types of hardware, and that's what we specialize in," Gimlet co-founder and hardware platforms chief Omid Azizi told El Reg in an exclusive interview. Getting the two vastly different systems to work together isn't just</description>
 <enclosure url="https://image.theregister.com/?imageId=233161&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=233161&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Photoshop and Lightroom will let you disable generative AI</title>
-<link>https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</link>
-<guid isPermaLink="false">aef5335eb7a175c95ce9fce7643d3da7117abe796b36a73675d9f0ed48f25e71</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 15:45:27 +0000</pubDate>
-<description>After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely . The company is introducing a new setting that turns off "all generative AI features in Creative Cloud" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work. The setting can be found as an "Enable generative AI features" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web). This update … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>How to turn off Windows 11 Smart App Control</title>
@@ -244,28 +398,6 @@
 <description>Xi Jinping and Donald Trump have agreed to cooperate on semiconductors after meeting at the G20 summit in Miami, according to Chinese state media, despite US efforts to tighten controls over chip exports to China in the wake of the Nvidia scandal. At a private dinner with Xi on Tuesday at the end of the G20 leaders’ meeting, Trump offered to export more chips to China, news agency Xinhua said. The meeting was the fourth this year between the US and Chinese leaders, capping a period of extraordinary in-person diplomacy. “Both sides agreed to carry out cooperation in the field of chips to achieve mutual benefit and win-win results,” said Xinhua. Read full article Comments</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432.jpg" medium="image"/>
-</item>
-<item>
-<title>The Legend of Zelda: Ocarina of Time remake is 10 percent off</title>
-<link>https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale</link>
-<guid isPermaLink="false">4176c3605cfb29d83db5bbf7667f06b6d51ae8bf93d8ef3b1f335c0d48a60167</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 15:09:30 +0000</pubDate>
-<description>Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI . If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s members-only pricing for the physical version. Originally $69.99, it’s down to $62.99 exclusively for Prime members for a limited time. The digital edition remains available for $54.99, a $5 discount that has been available since before Black Friday. The Legend of Zelda: Ocarina of Time Where to Buy: $69 $63 at Amazon (Physical) $59.99 $54.99 at Amazon (Digital) $69 $62.99 at Costco (Physical) The Ocarina of Time for the Nintendo Switch 2 is a faithful recreation of the 1998 hit Nintendo 64 game, complete with modernized graphics, quality-of-life improvements to the control scheme and to some of the game’s temples. Plus, it adds voice acting to some of the cutscenes, and includes a game mechanic that tells you how far along you are in the game. Those who want assistance collecting the game’s Skulltula items should try out Zelda Notes , available within the Nintendo Switch mobile app. Read our review of The Ocarina of Time remake . Other great Verge-approved deals Bungie’s Marathon recently launched a huge update called Symbiosis that adds, among other things, a player versus enemy (PvE) mode. The first-person extraction shooter launched strictly as a PvPvE experience, mixing in real players to keep the tension high. Not everyone likes that tension, and the update adds something a little less difficult. If you want to jump in, the game is discounted on PlayStation 5 and Steam , costing $19.99 on each platform (originally $39.99). It’s a great value and a really fun title. To stay warm during the chilly months, a heated blanked is an easy thing to recommend. One of our older ones recently stopped working, so I got a large Westinghouse heated throw blanket , and it’s luxe. The 50-inch by 60-inch throws are cheaper now than when I got one at Amazon , costing as low as $33.99 (usually $49.99) for some colors. While it doesn’t get as toasty as one of our older, smaller blankets, I prefer the Westinghouse for its size, letting me totally wrap myself in its warm embrace. If a set of USB-C display glasses is on your wishlist, or someone else’s you cherish, there’s an affordable set that I’ve tried that’s down to its lowest price so far. The xbx A01 Plus by Xreal are pretty barebones, but reliable at delivering colorful, relatively sharp picture quality from devices with USB-C video-out capability (Steam Deck, iPad, phones, most laptops these days), plus they look cooler than your average pair. Originally $299, they’re down to $254 at Amazon and via Xreal . I think some people may really benefit from paying for a set of prescription lenses for these glasses, as my nearsighted vision didn’t jibe well without them.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Legend-of-Zelda-Ocarina-Switch2-roundup.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Legend-of-Zelda-Ocarina-Switch2-roundup.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Over $200 million of stolen Nvidia chips recovered from cargo heist</title>
-<link>https://www.theverge.com/tech/1057430/nvidia-chip-theft-california</link>
-<guid isPermaLink="false">69f2cd0dec4cbbf64f53b140995abf9f682cd73a049424c922c1ef473d6c9551</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 14:59:53 +0000</pubDate>
-<description>The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what chips were inside the trucks, or where they were taken from. Officers initially responded to the report of a stolen truck on December 9th, and arrested the driver, 25-year-old Amrinder Singh. After tracking two vehicles suspected of following that truck, officers also arrested 36-year-old Partap Rana … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK083_NVIDIA_2.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK083_NVIDIA_2.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Autonomy for the Europeans: ESA given the go for astro launching</title>
@@ -587,17 +719,6 @@
 <media:content url="https://image.theregister.com/?imageId=233597&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>You can now edit your Bluesky posts</title>
-<link>https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts</link>
-<guid isPermaLink="false">d798b43a45e6c1bbea691bc19e0faa34af5978dae01f44ec380712c97ebdc8d6</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 21:26:22 +0000</pubDate>
-<description>Images and videos can't be added to or removed from posts, but alt text can be edited.</description>
-<enclosure url="https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg" medium="image"/>
-</item>
-<item>
 <title>Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free</title>
 <link>https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival</link>
 <guid isPermaLink="false">e3cd2227cc4cefef81b091c90cc04f2480a7d404acc0d4fdf67f5c645d78c88f</guid>
@@ -620,28 +741,6 @@
 <media:content url="https://image.theregister.com/?imageId=5316842&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Why you should never throw your old power banks in the trash</title>
-<link>https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash</link>
-<guid isPermaLink="false">01fde8329d9b33bd965304a9f10b1909d9f9b685f3bca9439fc285b475c7d0e7</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate>
-<description>Got an old or swollen power bank sitting in a drawer? Tossing it in the trash risks a dangerous lithium-ion fire, here's how to recycle it safely.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-you-should-never-throw-your-old-power-banks-in-the-trash/l-intro-1796805355.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-you-should-never-throw-your-old-power-banks-in-the-trash/l-intro-1796805355.jpg" medium="image"/>
-</item>
-<item>
-<title>This $25 flashlight might be the ultimate stocking stuffer for EDC fans</title>
-<link>https://www.engadget.com/2347197/wuben-g5-flashlight-edc-stocking-stuffer</link>
-<guid isPermaLink="false">e828209f4233c0551b2023d3cf164b40e854362c7dcf02ff033c1b84f60330a0</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 20:30:00 +0000</pubDate>
-<description>With two kinds of LEDs on a rotating head and a USB-C port for charging, the G5 is versatile while remaining compact.</description>
-<enclosure url="https://www.engadget.com/img/gallery/this-25-flashlight-might-be-the-ultimate-stocking-stuffer-for-edc-fans/l-intro-1797365687.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/this-25-flashlight-might-be-the-ultimate-stocking-stuffer-for-edc-fans/l-intro-1797365687.jpg" medium="image"/>
-</item>
-<item>
 <title>NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers</title>
 <link>https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807</link>
 <guid isPermaLink="false">58819ba6129de7e8c96da53c9d5e8173c9780b63c4bb20fd4edeb83d290ffa35</guid>
@@ -662,28 +761,6 @@
 <description>Cases of flesh-eating New World Screwworm infestations in animals, mainly livestock, have increased sharply in November and December, spurring panic among Texas lawmakers. Typically, the parasitic flies slow down in cold weather, but their spread and attacks have only accelerated, with cases tripling since the start of November. With the fly gaining ground in the offseason, Texas lawmakers are fretting about what could unfold next spring and summer, when their populations usually boom. In an open bipartisan letter to President Trump , 103 Texas House representatives pleaded for more federal resources to fight the flies, arguing the situation requires a "greater level of urgency and coordination." Read full article Comments</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png" type="image/png"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png" medium="image"/>
-</item>
-<item>
-<title>New York Times enters AI content partnership with Google</title>
-<link>https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google</link>
-<guid isPermaLink="false">ef4de146d5b1327e462f7ccfe9118b2ea643726f6eb68c15b1e60f920ff21c10</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 19:30:36 +0000</pubDate>
-<description>The multiyear agreement lets the search giant display real-time summaries and short excerpts from the newspaper.</description>
-<enclosure url="https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/l-intro-1797362982.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/l-intro-1797362982.jpg" medium="image"/>
-</item>
-<item>
-<title>Which Android phones are most similar to the Motorola Signature 27?</title>
-<link>https://www.engadget.com/2337956/android-phones-most-similar-motorola-signature-27</link>
-<guid isPermaLink="false">a846889320bca81a771f981c821b7284f33a8d6c996eecb4e39cc0c3a0c2c236</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 19:30:00 +0000</pubDate>
-<description>Motorola's Signature 27 is a true-blue flagship with the specs to match. Are there any Android phones that can come close to Moto's latest offering?</description>
-<enclosure url="https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-motorola-signature-27/l-intro-1796373004.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-motorola-signature-27/l-intro-1796373004.jpg" medium="image"/>
 </item>
 <item>
 <title>Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</title>
@@ -1082,17 +1159,6 @@
 <media:content url="https://image.theregister.com/?imageId=5316547&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>The looming shortage of astronaut transportation is no longer theoretical</title>
-<link>https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space</link>
-<guid isPermaLink="false">80887b3652abfdb60fc10218750d72d39dfda173053d961128c75f58b21baebb</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 20:12:41 +0000</pubDate>
-<description>In the game of musical chairs, players circle a dwindling number of seats while music plays, scrambling to claim a chair when the music stops. Getting a ride to orbit for a private astronaut these days is pretty much the same. Earlier this year NASA awarded three “private astronaut missions” that would fly up to four people to the International Space Station for a short-duration stay. Axiom Space had already flown four of these missions. It received a contract to fly another one, while newcomers Vast Space and Voyager Technologies also received awards for a single mission. However, there's a problem. Two of these three private astronaut missions, or PAMs, do not yet have signed agreements for transportation with SpaceX—which operates the only American spacecraft currently capable of carrying astronauts to the space station. NASA requires private astronaut missions to use US transportation. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs</title>
 <link>https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510</link>
 <guid isPermaLink="false">d44985565ff788c836e1ef724a9032e66c584ae48cf0b6128c763021920a049b</guid>
@@ -1225,28 +1291,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/aicapitol-GettyImages-2292320621.jpg" medium="image"/>
 </item>
 <item>
-<title>'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source</title>
-<link>https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424</link>
-<guid isPermaLink="false">17f367c67b05c1c39c68030dc91ca8d09a090ca08dd393c82e5d43537de3aacd</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 16:34:00 +0000</pubDate>
-<description>A team of investigators has identified US cybersecurity company Kryptos Logic as one of the primary providers of iOS and Android zero-day exploits to Intellexa, the company behind Predator spyware. Analysis carried out by Amnesty International’s Security Lab, one of the five organizations involved in the Hidden Exploits investigation, published today, led to the company's identification. Kryptos Logic is known for its role in identifying the WannaCry kill switch back in 2017. Marcus Hutchins was working for the company at the time, and together they helped stop what is still one of the most impactful ransomware attacks in history. However, according to recent reports and a lawsuit by former employee Avraham Rubinstein, filed after the company allegedly siphoned assets and diluted his shares, CEO Salim Neino signed a strategic partnership with Intellexa in 2020. Rubinstein, the man formerly responsible for purchasing exploits on behalf of Intellexa, alleged that the spyware vendor was scrambling for solutions after Google patched vulnerabilities on which its product relied at the time. Predator spyware first hit the shelves in 2017 as an Android-only spyware strain, but after the company found a solution to the Google patches, it was not long before Intellexa released an iOS version. The partnership with Kryptos Logic was allegedly established to keep a steady flow of exploits flowing into Intellexa, so it could continue meeting the requirements of its lucrative contracts. Globally, there is a large list of alleged Predator customers . National governments are among the most high-profile, and it can be safely assumed that some private entities have purchased access too, although none are officially confirmed. Perhaps the most infamous case was in Greece, dubbed “Predatorgate,” and involved alleged spyware attacks directed at journalists, lawyers, intelligence agents, law enforcement officers, and others between 2020 and 2021. Earlier this year, an Athens misdemeanors court sentenced Intellexa chiefs, including CEO Tal Dilian, each to 126 years and eight months in prison for telecoms and data violations, although domestic law caps these sentences at eight years. The Greek government has continuously denied its involvement in the attacks, and a 2024 Supreme Court ruling found no evidence linking the state to spyware use, although privacy activists maintain that Greece was culpable. Of the 87 alleged victims of these spyware attacks, eight are now suing Intellexa . Greece’s alleged spyware use emerged in 2022, around the same time as other EU member states, such as Hungary, Poland, and Spain, were accused of the same. A year earlier, Egypt was accused of targeting exiled politician Ayman Nour’s phone eight years after he fled the country over his public opposition of Abdel Fattah el-Sisi’s military coup. In 2023, the US Department of Commerce sanctioned Intellexa and Cytrox, the original developer of Predator before being bought and folded into the I</description>
-<enclosure url="https://image.theregister.com/?imageId=4093990&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=4093990&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>There’s a swarm of agents at work in your enterprise — who they are and what are they doing?</title>
-<link>https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796</link>
-<guid isPermaLink="false">b99adbee54c8afab53e9ffcca3957573327a679f6d1830beeba1319bf84a8038</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
-<description>Anyone running a business knows that managing people is difficult. Deciding who should do what and who's doing what they shouldn't is challenging enough. Now imagine that those people work at digital speed everywhere in the business. They're taking it into their own hands to visit parts of the building where they shouldn't go and sharing credentials to gain access. And there are tens or even hundreds of thousands of them. That's the problem facing organizations in an era of agentic AI. We're in a period of unprecedented sprawl as small autonomous digital agents spread across teams and environments with no consistent way to oversee them. It's the next stage of shadow AI, and it has Brian Trzupek, SVP of product at DigiCert, worried. Agentic AI is evolving so quickly that the shape of the problem is changing too quickly for organizations to keep up, he warns. "Every two weeks there is a whole new class of agents that was born without you even understanding that it happened," he says. "That pace of change is introducing new ways for things to execute at a rate that detection can't keep up with." The volume of agents is set to grow exponentially based on AI deployment figures. According to the DigiCert AI Trust Outlook 2026 , 75 percent of respondents had deployed four or more AI-powered systems in six months, and 35 percent had deployed more than ten. Yet the inventory process lags the deployment significantly. Only 64 percent of respondents to the survey had even started identifying and inventorying their AI systems. Agents that anyone can spin up can go rogue or be hijacked or simply forgotten. That leaves lingering risks in your infrastructure. And you can't control them if you don't know what's there. How did organizations end up in this situation, and how do they start fixing the problem and getting control of the agentic landscape? How agent sprawl happens Agent sprawl may be huge but it starts small. A single employee experiment can quickly bloom into an army of disconnected, unsecured agents. How organizations identify those agents may be different. Some will count MCP servers and tool calls as agentic. Some focus on APIs. Endpoint tools may just see the application as a macro shell, but the agents are the sessions running inside it. "That session can also have child sessions, and so everything about that first session is true for all the children," Trzupek adds. To find the agents, organizations tend to corral one area and look for blind spots before moving on. The problem is that the tools change too quickly for that to be effective, and the agent volume is rising quickly. Trzupek gives scheduled tasks in Claude as an example. "I can create scheduled tasks that are agents with authority and privilege and authorization, and a month ago there was really no detection for that," he says. Anthropic now gives enterprise admins the ability to manage scheduled tasks. Inherited credentials and hijacked agents The danger here is that an agent using</description>
-<enclosure url="https://image.theregister.com/?imageId=5315798&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5315798&amp;width=1280" medium="image"/>
-</item>
-<item>
 <title>62% of AI leaders are afraid to reveal ROI numbers to investors – here’s why</title>
 <link>https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey</link>
 <guid isPermaLink="false">dc55975d2ae36b48f79b4883dfaf18296e7f08dc4a58ecdbba7fc50a770048bf</guid>
@@ -1256,39 +1300,6 @@
 <description>AI boosted productivity in 2026, but many businesses don’t know what their agents are up to or what they cost.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg" medium="image"/>
-</item>
-<item>
-<title>Users report December Windows 11 update falling at the final hurdle</title>
-<link>https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324</link>
-<guid isPermaLink="false">aac5636cd58978454714005ecf34b107fcc1db791720bdad43ba23ffeb137e23</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 15:15:00 +0000</pubDate>
-<description>Microsoft is investigating reports that December's Windows security update and later updates are failing to install on some Windows 11 PCs. According to Redmond , its initial investigation points to devices that previously installed October's preview update. The problem affects Windows 11 26H2, 25H2, and 24H2. Installation may fail with error 0x800f081f , sometimes after reaching 99 percent – Windows' equivalent of "lol, no." Complaints about the installation problem have circulated social media and Windows forums. Some users have also reported error 0x800f0989 after a failed install. Microsoft said it is "investigating the installation failures and potential mitigations." The issue comes amid a flurry of emergency updates addressing Internet Information Services (IIS) vulnerabilities and other problems. A patch released on Friday also fixed the Bluetooth hands-free calling issue introduced by this month's security update. That security update arrived on December 8, but Microsoft acknowledged the installation failures on its release health dashboard three days later. We've asked the company about that gap. Even without the subsequent NemesIIS mayhem, there were plenty of vulnerabilities addressed by the update , so anything preventing its installation should set the red lights flashing. In other news, Microsoft also sent this writer a marketing email titled "Build and ship faster with AI-powered development." How's that working out for you, Satya? ®</description>
-<enclosure url="https://image.theregister.com/?imageId=226129&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=226129&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Microsoft's NemesIIS nightmare deepens as ransomware crews pile in</title>
-<link>https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408</link>
-<guid isPermaLink="false">0c426a0648776f235ec13719fc048839edbb2a30d19debb4ba61e1f5985e6602</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 14:31:00 +0000</pubDate>
-<description>Microsoft's NemesIIS vulnerability is now being exploited to deploy ransomware, while separate research suggests dozens of US government organizations have already fallen victim to attacks exploiting the critical flaw. Palo Alto Networks' Unit 42 researchers revealed over the weekend that an attacker had exploited the vulnerability to deploy Sorry ransomware, a strain that emerged earlier this year, on an unpatched Microsoft Exchange server the security firm was running as a honeypot. The attack requires little in the way of hands-on work from the crooks, with file encryption potentially beginning within seconds of successful exploitation. The ransomware runs in memory using legitimate Microsoft processes, making it harder for security tools that rely on file-based detection to spot. Unit 42, which sighted a second deployment of Sorry ransomware over the weekend, warned that the attack could disrupt a number of Exchange services, including Outlook on the web. The researchers have also seen crooks exploiting NemesIIS for purposes other than extortion, including attempts to install cryptocurrency miners and gain a more permanent foothold on vulnerable servers. Meanwhile, researchers at threat intelligence firm SOCRadar have uncovered evidence suggesting US government systems were compromised within hours of proof-of-concept exploit code becoming publicly available last Wednesday. One attacker left their own server exposed to the internet, giving researchers access to logs detailing their apparent hacking successes. SOCRadar's initial analysis identified apparent compromises of 83 hosts across 65 organizations, including 44 US local government organizations, 10 state bodies, and 10 federal entities. Among the apparent victims are federal court units and systems belonging to the departments of Energy and the Interior. The remaining organization is an unnamed foreign ministry. The attacker appears to have obtained SYSTEM-level privileges – the highest level of access on a Windows machine – on 25 of those hosts. In an update, SOCRadar raised the count to 92 hosts with webshells across 78 organizations, with SYSTEM-level execution recorded on 38 hosts. Including systems where code executed but no webshell could be written, the attacker's records indicated compromises across 96 organizations. Military systems and defense contractors also appear on the attacker's target lists, although SOCRadar found no evidence in the logs that these attempts were successful. The researchers warned that the figures come from the attacker's own records and have not been independently verified. There are also indications that the attacker may have had some AI assistance. SOCRadar said the way the operator organized their tasks was consistent with the use of an AI agent, although neither the operator's identity nor the involvement of AI has been conclusively established. Microsoft patched NemesIIS, tracked as CVE-2026-142748 and assigned a CVSS severity score of 9.8, as par</description>
-<enclosure url="https://image.theregister.com/?imageId=5315749&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5315749&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>UK watchdog pulls the plug on £2B Netomnia takeover</title>
-<link>https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362</link>
-<guid isPermaLink="false">2ae2ab0d360565e92b90ad28afeb655b2a15755cb5d592b24050a5a65ae2c4f0</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 13:34:00 +0000</pubDate>
-<description>Britain's Competition and Markets Authority (CMA) has blocked nexfibre's proposed £2 billion takeover of Substantial, concluding that it would weaken wholesale broadband competition and risk higher prices and worse service. Substantial owns Netomnia, one of the UK's largest fiber network operators, said to reach roughly 3 million premises, as well as Brsk and retail provider YouFibre. The deal would have seen Substantial swallowed by nexfibre, which claims to reach over 2.6 million premises. Nexfibre is a joint venture between private equity firm InfraVia Capital Partners, Liberty Global, and Telefónica. Liberty Global and Telefónica also jointly own Virgin Media O2. The proposed acquisition, announced back in February, was pitched as creating a stronger challenger to Openreach, the infrastructure arm of former state-owned telco monopoly BT. The CMA declared in July it was carrying out an in-depth investigation under its fast-track procedure at the merging parties' request. In its final report summary [PDF], the CMA concluded that the deal would substantially lessen competition in wholesale fixed broadband. The parties offered no remedies to address its concerns. VMO2/nexfibre and Substantial's networks overlap across around 2.5 million premises, particularly in the Midlands and North of England. The regulator said the deal would eliminate competition that would otherwise develop between them. The CMA concluded that, without the nexfibre deal, CityFibre would most likely have acquired Substantial and opened its network to ISPs such as Sky and VodafoneThree. That would have strengthened competition with Openreach and VMO2/nexfibre. The CMA considered CityFibre's ability to finance an acquisition and concluded that, without the timing pressure imposed by the nexfibre deal, it would probably have raised sufficient funding at a price acceptable to both sides. In response, nexfibre says it is disappointed with the CMA's decision and disagrees with the assumptions underpinning it. "We are now considering our options, including judicial review via the Competition Appeal Tribunal," CEO Rajiv Datta says in a statement sent to The Register . "The ambition of nexfibre and its investors remains unchanged. We are focused on building a sustainable, wholesale alternative to Openreach, giving providers genuine infrastructure choice and customers a better broadband experience." Nexfibre says blocking the deal will cost the UK £3.5 billion in investment and leave the country with an increasingly monopolistic incumbent and a fragmented fiber market. The CMA rejected that investment argument, finding that VMO2 would ultimately resume upgrading its cable network to full fiber and that many claimed benefits could be delivered without the merger. Netomnia likewise expressed disappointment and disagreed with the outcome. "Merger control must reflect market reality. This deal would have created a sustainable, long-term alternative to Openreach," Netomnia and YouFibre Gro</description>
-<enclosure url="https://image.theregister.com/?imageId=226090&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=226090&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>The AI winners and losers of 2026 – from useful to just plain evil</title>
@@ -1344,17 +1355,6 @@
 <description>Your chances of getting an iPhone Duo before Christmas don’t look as bleak anymore.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/IMG_20261203_110517.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/IMG_20261203_110517.jpg" medium="image"/>
-</item>
-<item>
-<title>Microsoft issues emergency Windows patch to business users after ‘active exploitation’</title>
-<link>https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit</link>
-<guid isPermaLink="false">fdf1e6b1713f683ea7cba890cbe39df7aeb134218b24c8713354ad4af2c6be2f</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 16:27:12 +0000</pubDate>
-<description>A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/0db8769d-f77b-40a2-b1a4-a5ec1b33a583.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/0db8769d-f77b-40a2-b1a4-a5ec1b33a583.jpg" medium="image"/>
 </item>
 <item>
 <title>How to get up to $95 from Apple’s Siri AI settlement – if you file by Dec. 21</title>

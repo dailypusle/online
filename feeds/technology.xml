@@ -4,6 +4,50 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Redis recovering after attackers creamed creds, boosted backups</title>
+<link>https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186</link>
+<guid isPermaLink="false">ceddae29be074b6675be6dcc6ee0aa0a58884ab3e8d63ea682e9b0bb6fd54240</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 03:56:04 +0000</pubDate>
+<description>Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report , penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.” “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.” “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in job output and, in some repositories, wrote them to files,” Redis revealed. The attacker also “read files in storage we use to distribute Redis Software.” Redis found “no writes or deletions.” Along the way, Redis found the raiders “retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.” Security vendor Aikido summarized the attack as follows: “In the public repos, the workflows had access to every CI/CD secret available to them, including AWS and EC2 keys, GitHub App private keys, a crates.io publish token for the jsonpath_rs crate, and AI API keys.” Redis has now replaced the Open Source Redis signing key and created separate signing keys for APT. It’s also revoked the compromised GitHub tokens and has begun rotating the Redis APT repository signing key. “We are improving our security posture further by generating signatures in AWS Key Management Service (AWS KMS), which keeps the private signing keys out of GitHub Actions,” Lakhani wrote. The good-ish news is that Redis hasn’t spotted any tampering with its Redis packages or container images, but it’s still reviewing releases. Aikido advises users to “keep automatic upgrades of Redis software suspended and stay pinned to versions released before 14 December.” The incident has created extra work for users who install or update Redis from packages.redis.io. The company says they’ll need to remove the old key and configure the replacement before future installs or updates. The company hasn’t offered any info about the attackers and whether they are humans or agents, or how they made their initial intrusion. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=1624827&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=1624827&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>US Senate approves ban on cars made by Chinese automakers</title>
+<link>https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers</link>
+<guid isPermaLink="false">dd134258a9e9f140a6b6dd4cc3d2c348ed9f78542e2d2093dc95ccd61df4723d</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 03:41:54 +0000</pubDate>
+<description>The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.</description>
+<enclosure url="https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg" medium="image"/>
+</item>
+<item>
+<title>The Justice Department was targeted in an AI-powered cyberattack</title>
+<link>https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack</link>
+<guid isPermaLink="false">62873862dff143502773c9f50931acea0c4b682faa484921709b70ee742348ff</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 01:39:32 +0000</pubDate>
+<description>The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg" medium="image"/>
+</item>
+<item>
+<title>HPE displaces VMware at Japanese managed cloud provider iNet</title>
+<link>https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171</link>
+<guid isPermaLink="false">3e1ff293785bdddfd8ed07d0246b0542c6caa0777e942f5ea6445507f07c97f4</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 00:29:16 +0000</pubDate>
+<description>Japanese managed cloud provider iNet has replaced its VMware infrastructure with HPE’s Morpheus virtualization platform. iNet runs a service called “Next Generation EASY Cloud” that it launched in 2016 and based on VMware’s software-defined datacenter products. Late last year, the company announced a plan to replace that service with “EASY Cloud 3.0” that it said would run a commercial version of the open source KVM hypervisor. “By installing KVM-based virtualization software on hardware configured by iNet, we provide a stable cloud infrastructure service from both a system and cost perspective,” the company’s announcement stated. In a Japanese-language case study published this week, iNet is quoted as saying it “selected a VMware-independent technology stack to realize a sustainable cloud service infrastructure” and aims to “break away from the VMware technology stack.” In various corporate filings lodged in the last couple of years, iNet has advised that one reason for its margins being lower than usual was the rising cost of virtualization software. The Japanese company is not alone in feeling VMware price pressure. AT&amp;T claimed VMware quoted it a price that represented a 1,050 percent increase. The European Cloud Competition Observatory claims to have seen quotes that represent price hikes of 800 to 1,500 percent. Retail giant Tesco says its bills rose by 175 percent . Broadcom, VMware’s new owner, argues that it cut the list price of its main product, Cloud Foundation (VCF). But Broadcom now seldom sells products other than VCF, and because it is a full suite of products that enables the creation and operation of a private cloud, it is often more expensive than the smaller collection of products many VMware users already operate. Broadcom argues those customers will be better off adopting VCF as the suite quickly pays for itself with more efficient and secure operations. That argument appears not to have worked at iNet, which on Wednesday announced it’s using HPE’s Morpheus virtualization suite to power EASY Cloud 3.0. HPE’s announcement points out that iNet has 4,300 customers and datacenters that house over 2,000 racks full of kit. It is unclear if they’re all going to run Morpheus instead of VMware, but this is still a solid win for HPE. Under Broadcom’s ownership, VMware has focused on its largest clients and parted ways with channel partners and cloud operators who are not prepared to go all-in on VCF. iNet probably fits into the large client category but has clearly decided it’s no longer keen on running a VMware-powered cloud because the cutoff date for operation of its VMware-powered cloud is March 2027. That’s when VMware will end its relationship with most of its current cloud provider partners. HPE didn’t say which version of its Morpheus product iNet has adopted, but did reveal that EASY Cloud 3.0 offers built-in multitenancy, which is only available in Morpheus Enterprise. iNet joins the likes of football club Tottenham Hotspur</description>
+<enclosure url="https://image.theregister.com/?imageId=261466&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=261466&amp;width=1280" medium="image"/>
+</item>
+<item>
 <title>Muse can now create and edit longer videos</title>
 <link>https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos</link>
 <guid isPermaLink="false">5293ec28b050c0db9a86ab0ab5566c15d831dea05e5888c216dc7a957252a1b4</guid>
@@ -675,28 +719,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)</title>
-<link>https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off</link>
-<guid isPermaLink="false">7ff37b6dc89b78bc43f113f0927a5b69f7a0005e2a3f0dbd09d1035dcc3fe9b4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
-<description>Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg" medium="image"/>
-</item>
-<item>
-<title>Motorola plans foldable phone launch on January 6 at CES 2027</title>
-<link>https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027</link>
-<guid isPermaLink="false">140d38f14839353d2cf7ee7ccb662b669848b0ac3e9bef7de29cacc3e6126b4c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 22:36:34 +0000</pubDate>
-<description>It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.</description>
-<enclosure url="https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg" medium="image"/>
-</item>
-<item>
 <title>Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets</title>
 <link>https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858</link>
 <guid isPermaLink="false">af3bb6386f653afe606a1f0d67ffdc9f784bf6d68676a92add31fd315b929d83</guid>
@@ -1256,28 +1278,6 @@
 <description>Commodity memory prices could start falling in early 2027 as weak PC and smartphone demand leaves distribution channels piled with unsold devices, according to Kiwoom Securities . In a December 14 research note seen by The Register , the South Korean financial services firm forecasts NAND flash price declines in the first quarter, followed by DRAM in the second. "Due to a sharp surge in inventory within PC and smartphone distribution channels, the downgrading of specifications for new products, and sluggish demand from Chinese cloud service providers (CSPs), the transition toward price declines for commodity memory is expected to occur sooner than previously anticipated," the note by analyst and senior research fellow Park Yu-ak says, according to a Google Translate rendering. Taiwanese market intelligence firm TrendForce had already predicted that NAND flash prices might fall in early 2027, due to large cutbacks in enterprise SSD orders from those China-based CSPs, but hadn't forecast the same for DRAM. Kiwoom's outlook contrasts with IDC's forecast of constrained supplies and further price rises through 2027, albeit at a slower pace. But Kiwoom says that demand for PCs and smartphones has proven weaker than its already conservative estimates, leading the firm to conclude that contract prices for commodity memory are set to fall below earlier projections. IDC forecasts that PC shipments will fall 13.9 percent to 255 million units in 2026, while smartphone shipments will decline 14 percent to 1.09 billion. Both markets are expected to shrink further in 2027. Cheaper chips would not necessarily mean cheaper devices straight away. Kiwoom says inventories in many PC distribution channels exceed six months' worth, while smartphone inventories have reached about two months. Existing stock could delay any benefit reaching buyers. As a result of the prediction, Kiwoom has cut its share-price target for Samsung Electronics from ₩290,000 ($219) to ₩270,000 ($204). forecasting fourth-quarter earnings below market expectations as contract prices for some memory products weaken. High-bandwidth memory (HBM) used in AI systems is forecast to account for 63 percent of the company's total operating profit by 2028, up from 7 percent this year, according to Kiwoom. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=5316503&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5316503&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>NASA explains how to stop Mars Odyssey coming back from the dead</title>
-<link>https://www.theregister.com/science/2026/12/14/nasa-explains-how-to-stop-mars-odyssey-coming-back-from-the-dead/5316342</link>
-<guid isPermaLink="false">9722ba33e1aca0e7993bdeaffbe70e49f494427a0db64f8341052c4e71295746</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 17:29:00 +0000</pubDate>
-<description>NASA ended Mars Odyssey's mission last week after more than 25 years orbiting the Red Planet. A reaction wheel failure had forced engineers to rely on fuel-hungry thrusters, leaving the spacecraft with only days of propellant. But retiring an orbiter isn't simply a matter of switching it off. Odyssey program scientist Dr David Smith told The Register how the team made sure the spacecraft would stay off. The shutdown begins by disabling the spacecraft's automatic safeguards. "The first step in the sequence is disabling all fault protection mechanisms, which normally prevent critical systems, like the radio, from being switched off," Smith explained. "Once fault protection and the radio are off, we next open the propellant tank valves to vent all remaining pressure and fuel. Finally, we turn on some heaters to drain the batteries." It seems extreme, but there are good reasons to send the spacecraft past the point of no return. "The purpose of an end-of-mission command sequence is to 'passivate' a spacecraft," Smith explained. "That is, ensure all energy sources are dissipated so that, if the spacecraft is tumbling, it can't inadvertently recharge in sunlight, turn back on and try to phone home." "Future spacecraft may want to use the specific radio frequency Odyssey was using. For the safety of spacecraft currently at Mars as well as future ones, it's best to make sure Odyssey will be quiet." The team had long since developed the end-of-mission sequence and tweaked it in November after the reaction wheel malfunctioned. Odyssey's orbit was not raised before shutdown. Smith told us: "It has low drag, so Odyssey will stay in its current orbit for many decades. The engineering requirement was at least 50 years from launch. We will meet that and then some. The spacecraft's orbit will likely outlive its team and is well beyond the 50-year orbital stability requirement for planetary protection." The remaining NASA and ESA orbiters will handle Mars Relay Network duties in Odyssey's absence. Asked about longer-term plans, a NASA spokesperson pointed to Blue Origin's selection as Mars Telecommunications Network provider . The contract calls for delivery of a new telecommunications orbiter by December 31, 2028, with operations at Mars expected by 2030. "However, please note there is pending litigation," the spokesperson added. "As required by law, NASA has currently suspended performance of the Mars Telecommunications Network contract until the protest is resolved. NASA will comply with all legal requirements regarding suspension of performance." A source close to the matter told The Register that a similar fate awaited ESA's veteran orbiter. As with Odyssey, the spacecraft will likely be left in orbit (there isn’t enough propellant to do much else) and will require a software update to stop it turning itself back on in safe mode after the mission finally ends. Our source told us that the software was written and (as far as they were aware) needed to be uploa</description>
-<enclosure url="https://image.theregister.com/?imageId=5315882&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5315882&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'</title>
-<link>https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494</link>
-<guid isPermaLink="false">16b68001fc2b7bbcc74d04febb4581693d5084868109335e697108d1a7c1af22</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 17:10:38 +0000</pubDate>
-<description>International police seized millions of dollars in cryptocurrency and disrupted more than 300 servers and domains used by notorious ransomware gang Akira. The Russia-linked crew has targeted tens of thousands of businesses and critical infrastructure providers across Europe, North America, and Asia. The years-long effort, dubbed Operation Dystopia, culminated in a series of actions on December 9, including the arrest of one suspect in Romania who is believed to be a bulletproof hosting provider for Akira and other cybercrime groups. Law enforcement and judicial authorities also imaged more than 750 servers and sent more than 600 notifications to internet service providers about additional servers suspected of being used by Akira in violation of the providers’ terms of service. US authorities seized about $3 million in ransom payments, and beginning in November 2025, started to notify more than 1,650 victims worldwide, including more than 1,000 in America, that they were being targeted by Akira, allowing dozens of US victims to avoid the costs of encryption. The ransomware group, believed to be based in Russia, has carried out at least 1,830 confirmed attacks in the US , targeting school districts, hospitals, financial institutions, and critical infrastructure. As of December, the FBI estimates that American victims had paid roughly $400 million in ransom demands. “The Akira ransomware group profited from a widespread cyber extortion campaign that impacted victims around the world,” FBI Cyber Branch chief Brett Leatherman said in a statement on Monday. “Alongside our partners, the FBI disrupted key infrastructure used by Akira, seized over $3 million in cryptocurrency, and warned more than 1,000 potential victims, allowing dozens to avoid encryption.” Law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the UK, and the US participated in Operation Dystopia, along with support from private-sector security shops Bitdefender, Intel 471, Group-IB, and Qintel. Akira has been active since March 2023. It’s one of the many splinter groups that emerged after Conti disbanded in 2022, and has remained one of the most prolific ransomware gangs ever since. The group has amassed nearly $241 million in ransomware proceeds since September 2025 and has targeted more than 12,000 victim organizations worldwide since its inception, according to Europol. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5316500&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5316500&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know</title>

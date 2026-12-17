@@ -4,6 +4,215 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Scout Motors will manufacture an Audi vehicle in the US</title>
+<link>https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us</link>
+<guid isPermaLink="false">34e215484257392ca7b898f3e66ff7b6f99823ea1f65daf06c96949733ba071f</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 23:25:27 +0000</pubDate>
+<description>The vehicle will be the first US-made Audi (whenever it actually goes to production).</description>
+<enclosure url="https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg" medium="image"/>
+</item>
+<item>
+<title>Dreame drops out of CES 2027 amid signs of financial trouble</title>
+<link>https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble</link>
+<guid isPermaLink="false">12dee5560a34cf2c0e9e8872ae458949eb260b4e1c132433bcc28b01ea46750b</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 23:05:35 +0000</pubDate>
+<description>Dreame’s booth at the IFA tech trade show in Berlin, Germany. The company will not appear at the CES tech show in Las Vegas this year. | Photo by Jennifer Pattison Tuohy / The Verge At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations , confirmed it has pulled out of the show, despite publicizing its attendance as recently as last week. The Chinese company's absence has apparently triggered a scramble to reorganize the show floor at the Las Vegas Convention Center's Central Hall, where Dreame had planned to occupy a massive booth. "Based on our annual product and marketing plans, we have adjusted our participation plans for CES … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Netflix will stream the World Cup in 2030 and 2034</title>
+<link>https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034</link>
+<guid isPermaLink="false">ddd84a515280649b2e06aed690d80ecc9649ebad0a9dfc64341b05b953391184</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 23:04:20 +0000</pubDate>
+<description>Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on all subscription tiers. Netflix will host "full live coverage of the tournaments, including pre-match, halftime and post-game shows, along with original programming celebrating the players, teams, stories and cultures that make the FIFA World Cup a global phenomenon." Netflix will also offer free in-person watch parties to make the events "widely avail … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>NYC passes bill limiting Amazon's control over delivery drivers</title>
+<link>https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers</link>
+<guid isPermaLink="false">83b4cfd594c0e10710f9f9e37c3ef08519a75cba4dafd1e30a7af1b8a2b51f9d</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 22:15:00 +0000</pubDate>
+<description>The company says the new law will raise prices and force it to serve customers from outside the city.</description>
+<enclosure url="https://www.engadget.com/img/gallery/nyc-passes-bill-limiting-amazons-control-over-delivery-drivers/l-intro-1797450950.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/nyc-passes-bill-limiting-amazons-control-over-delivery-drivers/l-intro-1797450950.jpg" medium="image"/>
+</item>
+<item>
+<title>Spyware maker vibe coded a zero-click exploit in WeChat</title>
+<link>https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501</link>
+<guid isPermaLink="false">dd068ff8b016c781cc23dff851eaa3b6591f8207ef95a745713a3ac82b0aedb3</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 22:02:00 +0000</pubDate>
+<description>Spyware vendor Candiru used AI tools to exploit a zero-click attack in WeChat’s Android messaging app, according to Citizen Lab researchers, who say this appears to be “the first public signal” that spyware companies are using powerful commercial models to develop attack chains. Citizen Lab said it discovered a webpage called “Panel – WeChat Server” in late September with iCandiru infrastructure as part of its AdFection investigation . The panel, which appeared to be vibe-coded, looked like a WeChat attack that allowed any visitor to fire the exploit at any WeChat number, although the researchers note they did not test this functionality. CitizenLab calls the attack BadFriend. The panel also included logs that detailed the vulnerabilities used in the attack chain and indicated the exploit had been fired at Android WeChat users in China, Israel, Finland and Yemen – although it’s not clear if any of the phones were infected. “We tested the full exploit chain end-to-end against version 8.0.79 of the WeChat app from WeChat’s website, as well as version 8.0.77 from the Google Play store, and successfully achieved execution of an APK file we crafted,” the researchers said in a Thursday report. They disclosed the bugs to WeChat’s developer, Tencent, on October 1, and Tencent pushed a server-side mitigation to block the exploit chain before releasing a patch for several vulnerabilities soon after. A Tencent spokesperson told us that the company is aware of the Citizen Lab report, but declined to say if any users’ devices were infected via BadFriend. “The impact was limited, and a full fix has been implemented,” the spokesperson said. “Users do not need to take any action and can continue using WeChat as normal.” Six bugs, six steps to RCE In total, the exploit chain involves six bugs and requires six steps to execute. The first two bugs are on the WeChat server: a URL validation bug, and an XML attribute injection bug. The first step in the exploit chain requires the attacker to update their public avatar photo with a specially crafted URL that contained quote characters to trigger a later XML attribute injection on the WeChat servers. Next, the attacker sends a friend request to the victim. “This causes the WeChat servers to unsafely concatenate the attacker’s specially crafted text into the XML tag that carries the friend request (SERVER-BUG-2), and send the XML tag to the victim,” the researchers explain. This injects an attacker-controlled duplicate fromusername attribute. The next four bugs – and steps in the attack chain – are in the WeChat Android app and include a flaw in a third-party library. Specifically: a SQL injection in WeChat’s friend request flow, a SQL injection in the SQLCipher library, a path traversal issue in WeChat download code, and a logic bug with hash verification of WeChat downloads. In step 3, the WeChat servers push the friend request with the crafted fromusername to the victim’s WeChat app. This triggers the SQL injection t</description>
+<enclosure url="https://image.theregister.com/?imageId=249321&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=249321&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Googlebooks are getting a new Apps Lab for running Linux apps</title>
+<link>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</link>
+<guid isPermaLink="false">638de0d7619431d1189efe5d2279dea9d4fbb015545bbbd9a76ec5023235a211</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 22:00:03 +0000</pubDate>
+<description>Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab offers an alternative to that, with several much-needed features, including support for hardware GPU acceleration, Files app integration, clipboard integration for text and images, drag-and-drop between Android and Linux apps, webcam support up to 1080p, audio and microphone support, screen sharing, printing, and browser link han … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Congress found a guy they’re madder at than Jensen Huang</title>
+<link>https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing</link>
+<guid isPermaLink="false">67e19ec4d6aafe2d62bbe0a5beb13fe44b7e19ecefbbc80d8164acdf1d7c092c</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 21:56:23 +0000</pubDate>
+<description>Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy . But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the "kiddie table" in President Donald Trump's cabinet. Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang , who admitted to an affair with Alice Huang (no relation), a woman suspect … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>OpenAI reportedly delays smart speaker as it mulls potential business use</title>
+<link>https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use</link>
+<guid isPermaLink="false">fcf327afe5310e748f98a1d41493432c66f5c7b94a5d50bba22fe68cc3e79130</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 21:45:45 +0000</pubDate>
+<description>OpenAI has delayed the release of its smart speaker, according to a report from The Information today citing an anonymous “person with knowledge of the device.” For over a year , OpenAI has been rumored to be working on a smart speaker. The device is expected to be shaped like a doughnut and be about the size of a hockey puck while running on a battery and working similarly to ChatGPT's voice mode on mobile apps but with support for more advanced models for interactivity, Bloomberg previously reported . The speaker is also expected to use moving parts (the purpose of which is unknown). The speaker will likely cost more than $300, per Bloomberg. The Information reported in February that the gadget would arrive in February 2027, but today said the release has been pushed to “March or April at the earliest.” One of The Information’s sources said that the delay is connected to supply chain complexities. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557.jpg" medium="image"/>
+</item>
+<item>
+<title>OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements</title>
+<link>https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387</link>
+<guid isPermaLink="false">4aa3cb0b5591876e87033ce497433498d88b85c218926d6a3fac9b708bab0c3c</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 21:06:00 +0000</pubDate>
+<description>OpenAI's GPT-6.3 Astra can infer some four-digit iPhone passcodes from videos showing thumb movements but not the screen, according to a small test by benchmarking platform Intelligence. The team tested five videos and reported that the model identified the correct passcode within ten guesses in four cases. In three of the five videos, the correct passcode appeared within GPT-6.3 Astra's first four guesses. These were guesses generated by the model, not attempts entered on an iPhone, where repeated incorrect entries trigger escalating delays. Intelligence said Gemini 4 Neon identified the correct passcode within ten guesses in one of the five videos. Claude Opus 5.5 initially refused all five tasks and subsequently failed to identify any of the codes. John Fish, a member of Intelligence's technical staff, said the videos fed to the models were taken using a MacBook webcam, and that it would be feasible to record the same type of clip in public or on a video call "without being noticed." The Register asked OpenAI if it was aware of the use case, but it did not respond. Intelligence did not run the same test using more complex forms of smartphone passcodes, including alphanumeric strings or even the iOS default of six numerical digits. Apple increased the default numeric passcode length in 2015 with the introduction of iOS 9. Users setting a new passcode can still manually choose the weaker four-digit option. They would also have to manually select the more complex alphanumeric phrase, if they wanted to go down that route. There are also other mobile operating systems that offer passcode mechanisms with stronger resilience against AI capabilities such as these. GrapheneOS , for example, the privacy-first Android-based OS available only for Google Pixel devices, acknowledged the threat years ago, as did many others , and has offered PIN scrambling since 2020. Google has previously declined to implement such a feature in the main Android OS, although that was all the way back in 2015 . PIN scrambling randomizes the positions of the keypad's digits, making finger movements alone less useful for inferring a code. Scrambling can also make smudge attacks harder: these involve examining oily fingerprints left on a screen to infer the digits or pattern used to unlock it. For those who have been here a while, you may remember the University of Pennsylvania paper we featured on the matter in 2010, which claimed that Android passcode patterns were in all cases "perfectly retrievable" by analyzing smudges, although guessing them correctly before being put in a timeout was less reliable. If your phone is stolen, use Apple's Find My or Android's Remote Lock promptly. However, remotely locking a device does not necessarily protect it from someone who knows its passcode. Apple says Lost Mode can normally be turned off using the device passcode. Stolen Device Protection adds biometric requirements under specified conditions and must be enabled before the theft. And</description>
+<enclosure url="https://image.theregister.com/?imageId=5220288&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5220288&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Pirated book search index Anna's Archive sunk after 'enforcement action'</title>
+<link>https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504</link>
+<guid isPermaLink="false">be0257c5900033eaa958892be28f26b890f9cd858d3e1f20d1dc7946b5962383</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 21:04:24 +0000</pubDate>
+<description>Anna’s Archive, an infamous search engine for downloading copyrighted books without paying for them, has gone offline, possibly for good. But a replacement may rise to take its place. Instead of returning a search interface for books, scientific papers, and other documents, one of the latest Anna’s Archive URLs now returns a message indicating that, while the anonymous team of volunteers who operate the archive say they’re fine, the archive itself is likely done for. “Due to what appears to be an enforcement action, we are locked out of our servers,” the team said. They also noted that they’re locked out of most of their donations, so they can’t issue refunds. “This will likely be the end of Anna's Archive.” Anna’s Archive was spun up in 2022 after police busted Z-Library , another online “shadow library” that made copyrighted material available for free. As an aggregator for other shadow libraries, Anna’s Archive has become increasingly notorious in recent years for its role in lawsuits over the copyrighted digital content that frontier AI labs have downloaded to train their models. The archive has maintained a number of mirrors over the years as it’s been chased from jurisdiction to jurisdiction over copyright infringement. The team has maintained that their search domains don’t actually host copyrighted books, academic papers, or other media: Just metadata that points the way to them. That position hasn’t saved it from legal trouble. The hacktivists behind Anna’s Archive claimed in late 2025 to have scraped some 300 terabytes of music and metadata from Spotify, including around 86 million tracks,fter discovering a way to do it at scale. The heist of millions of songs from Spotify landed Anna’s Archive in the legal hot seat, with Spotify and the big three record companies suing it over copyright infringement, breach of contract, and violations of the Digital Millennium Copyright Act, winning a $322 million default judgment . It’s not clear whether the shutdown and the crew’s loss of access to its servers and most of its donations are tied to this court case, but in classic internet data vigilante style, the crew has vowed to figure out how to keep the archive it built from vanishing entirely. “Our data has for the most part been backed up by volunteers and a small number of companies,” the Anna’s Archive crew wrote. “We have a small amount of savings, which we will deploy towards long-term preservation.” The team also provided the public PGP key for the eponymous “Anna” behind the archive so future messages purporting to be official can be authenticated. The crew linked to the last full Git tree of the site’s source code and asked anyone rehosting its code or data not to use the Anna’s Archive name. “With our last bits of time and money, our volunteer team is dedicated to ensuring this effort won't go to waste,” the Anna’s Archive team said. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=231226&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=231226&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>I’ve tested many Switch 2 controllers, and these are the best</title>
+<link>https://www.theverge.com/tech/791574/best-switch-2-controllers</link>
+<guid isPermaLink="false">561f0ce88a436fecad404e11d3f87104c0d6764ef2dbb537f8d10db269869955</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
+<description>If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller , for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling rumble and a slick design. It’s not perfect, but it’s otherwise the total package in terms of features. But it’d be a disservice to you to call it a day there. There are several third-party models that are cheaper, yet don’t make many compromises in terms of features. I’ve spent time testing a handful of these gamepads, and there’s a small batch of models that I think will satisfy most people, with a range of styles, prices, and features. Almost every controller I’ve included in this guide is compatible with both the Switch 2 and the original Switch (all of them can remotely wake the Switch 2), as well as PC. Each offering also includes better, longer-lasting joystick technology than you’ll get with Nintendo’s flagship controller; the Switch 2 Pro Controller’s potentiometer-based joysticks are prone to degradation over time, after all, but our picks include either Hall effect or TMR joysticks. I’ve highlighted any controller-specific perks in the blurbs below. The best Switch 2 controller for most people EasySMX S10 Score: 8 Pros Cons TMR joysticks amiibo support Great rumble Clicky buttons are divisive Where to Buy: $59.99 $45.99 at Amazon (black) $59.99 at EasySMX $59.99 $42.99 at Amazon (white / blue) Supported platforms: Nintendo Switch 2, Nintendo Switch, PC, Steam Deck, mobile / Connectivity: Bluetooth, wired / Connector type: USB-C / Mappable rear buttons: Yes, two / App customization: No / Rumble: Yes, HD / NFC: Yes / Motion: Yes / Power: Built-in rechargeable 1,200mAh battery / Console wake-up: Yes / Native Switch 2 OS support: No The EasySMX S10 is nearly as capable and comfortable as the Switch 2 Pro Controller, but it’s $30 cheaper at $59.99 (sometimes even less). It’s full of surprises, too, including the best adaptation of Nintendo’s HD rumble that I’ve felt in a third-party controller. It’s among the several options that can remotely wake the Switch 2 from sleep mode via Bluetooth. Lastly, it includes amiibo support. However, the S10 isn’t a Switch 2 Pro copycat; it’s much grippier, both around the grips and on its stick caps. Button presses and trigger pulls feel different from most other controllers, too, with a softer press and shorter travel, which is likely to be the most divisive aspect of the S10. One of my favorite aspects of the S10’s design is its swappable eight-way (circular) D-pad, making diagonal attacks in Hollow Knight: Silksong considerably easier to execute than with a four-way D-pad. If I could change one thing about the S10, it’d be the system-level buttons (screenshot, GameChat, and home). They’re crammed awkwardly just below the D-pad and right stick. Sadly, EasySMX didn’t improve upon the button layou</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Here are Apple's 2026 top free iPhone apps in the US</title>
+<link>https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026</link>
+<guid isPermaLink="false">597bb7ac1549d0783197e6f9521667355b5cbd66c93f4821edce38a449c39f3a</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
+<description>Another year, another list from Apple covering the US' top free iPhone apps. This year, it's a mix of familiar names and some surprising new entries.</description>
+<enclosure url="https://www.engadget.com/img/gallery/here-are-apples-2026-top-free-iphone-apps-in-the-us/l-intro-1797488765.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/here-are-apples-2026-top-free-iphone-apps-in-the-us/l-intro-1797488765.jpg" medium="image"/>
+</item>
+<item>
+<title>Celebrate the holidays with this nanoscale Christmas tree</title>
+<link>https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree</link>
+<guid isPermaLink="false">eaf935eecdbff368cfc760dbff41cdd4044bab0004394b7df13c87e8c1220f72</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 20:51:14 +0000</pubDate>
+<description>Physicists got into the holiday spirit by creating a Christmas tree out of a single molecule composed of 39 carbon atoms. They have dubbed their structure "Christmascene," and even put together a festive holiday video set to "Carol of the Bells," simulating the molecule's quantum states and assigning colors to replicate holiday lights. It all started a year ago, when Joao Henriques and Joaquín Fernández-Rossier—both researchers at the International Iberian Nanotechnology Laboratory in Portugal—designed a Christmas card inspired by nanographenes (fragments of graphene just a few nanometers in size), drawing rings of carbon atoms in the shape of a Christmas tree. The next step was to fabricate the actual molecule. Collaborators at TU Dresden, the Max Planck Institute of Microstructure Physics, and Empa synthesized a molecular precursor and deposited it onto a metallic nano-surface, then heated the structure in an ultra-high vacuum. This triggered the needed chemical reactions to form new chemical bonds to produce the final Christmas tree-shaped molecule. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg" medium="image"/>
+</item>
+<item>
+<title>What we learned from Howard Lutnick's Senate testimony on NVIDIA</title>
+<link>https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia</link>
+<guid isPermaLink="false">e882a3b55f64a57efec06b22a4d1f9e43d9064e9903d212d36f52ae994b673de</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 20:49:56 +0000</pubDate>
+<description>During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/l-intro-1797540129.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/l-intro-1797540129.jpg" medium="image"/>
+</item>
+<item>
+<title>Imagine a social network without the surveillance</title>
+<link>https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494</link>
+<guid isPermaLink="false">c9c3809622b2af653d4ae1b9fccec5c87cec80e2415914edd74e4237bca339a1</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 20:32:23 +0000</pubDate>
+<description>Social networks often use your address book to connect you with contacts, but that data is too dangerous for companies to hold, argues Micha Anthenor Benoliel, co-founder and CEO of Nodle , a decentralized smartphone network. Benoliel suggests an alternative approach, Mutual Contact Discovery (MCD), an open source protocol for finding contacts on a network (Nodle in this case) and connecting with them, without revealing your personal contacts to the network. "When you install a messaging or social app, it asks for your contacts so it can show you who else is there," said Benoliel in a blog post on Thursday. "The usual method is simple. Your whole address book goes to the company’s servers, and the servers reply with the matches." Once a few million users have done this, he observes, the social network has a map to every users' connections, some of whom may not have joined the network. And that map becomes highly valuable to advertisers – and authorities. Benoliel observes that a common defense for such practices, storing the hashes of user address book phone numbers, doesn't mean much when there are only ten billion possible phone numbers and a laptop can enumerate their hashes in a matter of hours. And even more robust approaches, like Signal's use of Trusted Execution Environments , still require trusting that hardware vendors like Intel have left no holes. Then there's the problem of connecting on a network. Benoliel argues that two people should be connected only when there's evidence both know each other, which means each needs to have the other's phone number in their address book. And if you want privacy, the network operator should not know about connection attempts. The MCD protocol [PDF] is intended to solve those two problems – which of my contacts can I reach on this network and do we both want to connect? It builds upon mutual discovery work done by Catherine Meadows [PDF], by David Chaum , and by Jaap-Henk Hoepman [PDF], and on private contact discovery work done by Daniel Kales, Laura Hetz, Thomas Schneider, and Christian Weinert. Related work includes Apple's peer-to-peer file exchange protocol for AirDrop, and variations on the implementation of private set intersection . As implemented in the Nodle app, MCD makes six promises: your address book remains on your phone; no social graph is built on Nodle servers; connections require mutual interest; requests that connect carry no account, phone number, or wallet details; no data remains after two phones have introduced themselves; and address book lookups stay private even against some future quantum computer – difficult to verify at present. Some of these promised characteristics are not fully realized. Presently, Benoliel notes, anyone who has your phone number can check to see whether you're registered on the Nodle network. The current defense against such probing is rate limiting. And meeting points – a cryptographically-derived lookup address where matching contacts exchange in</description>
+<enclosure url="https://image.theregister.com/?imageId=5317498&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317498&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Faraday Future is selling its EV business to focus on 'Physical AI'</title>
+<link>https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai</link>
+<guid isPermaLink="false">3f1449d14538fe9947bb99f5cf5fc05d9567e7ad18c07c13318b79bfa19b63f6</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 20:17:58 +0000</pubDate>
+<description>The company chased EV hype for 12 years with few results.</description>
+<enclosure url="https://www.engadget.com/img/gallery/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/l-intro-1797538584.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/l-intro-1797538584.jpg" medium="image"/>
+</item>
+<item>
+<title>Hoto’s electric PixelDrive screwdriver is matching its lowest price to date</title>
+<link>https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale</link>
+<guid isPermaLink="false">10b5460ef58a222ebbd57a18b97a2b8f8b805463bdebd86622d1b66271c39a64</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 20:15:00 +0000</pubDate>
+<description>If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver , which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront , where it normally floats between $69.99 and $79.99. Hoto PixelDrive Cordless Screwdriver Where to Buy: $79.99 $59.99 at Amazon $79.99 $59.99 at Hoto (at checkout) The PixelDrive splits the difference between a handheld screwdriver and an electric drill, with two speeds, a 2,000mAh battery, and 30 bits that fit neatly inside the included carrying case. The electric screwdriver is also outfitted with a pixelated screen that shows battery life and torque (in six stops ranging from 0.5 to 6Nm), plus a 360-degree LED light for tight spots or dark corners. While it can’t replace a dedicated drill for larger or more involved home projects, it can save you some time and reduce wrist strain while performing light tasks. In addition to the PixelDrive, Hoto has a host of other great tools on sale right now. The Air Pump Pocket, which can inflate tires up to 150PSI and features a digital display, is on sale for $41.98 ($18 off) at Amazon , while its EasyCare Cordless Spin Scrubber, which is great for cleaning your tub or bike, is down to $62.99 at Amazon ($7 off). You can view all of the deals at the brand’s Amazon storefront , or use the code HOTO to save 15 percent when buying directly from Hoto . Other deals to consider The Nex Playground has been discounted a few times leading up to the holidays, and it’s currently $239 ($60 off) at Amazon , Best Buy , and Target . The unique, family-oriented console uses a built-in camera to track your movements, opening up a world of games where you jump, dance, and swing your way to victory. However, you will need a Play Pass subscription to access the full suite of games, which costs between $7 and $16 per month depending on how many months you sign up for. Read our review . PC gamers looking for a keyboard upgrade might want to check out Logitech’s G515 Lightspeed TKL Wireless , which is on sale for an all-time low of $74.99 ($85 off) at Amazon and Best Buy . With low-profile tactile switches, double-shot PBT keycaps, and a low-latency wireless connection, the G515 is a terrific option for gamers looking for a reasonably priced and well-equipped gaming keyboard. Now until 1AM ET tomorrow, December 18th, Iniu’s 20,000mAh power bank is on sale at Best Buy for $27.99 ($22 off). The portable charger’s built-in USB-C cable is great for quickly charging your gadgets or topping off the battery, and there are both USB-C and USB-A ports for all your devices. It supports 45W charging speeds, too, ensuring you’ll have extra time on your laptop to finish that work project or video.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Apple and Micron announce $8.5 billion deal for American-made memory</title>
+<link>https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory</link>
+<guid isPermaLink="false">776991636bab9f07b186e02693f241da0e0d01a0da55d14dc466e1940bba67f6</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 19:51:27 +0000</pubDate>
+<description>Micron and Apple have announced an expansion of their existing partnership to bring domestically produced LPDDR5X memory to Apple's cellular modems, with production expected to begin in 2028. The agreement will see Micron commit more than $1 billion to the expansion of an existing production facility in Manassas, Virginia. The partnership represents a reported $8.5 billion of "direct financial commitments," according to Micron. Neither company has offered a breakdown of that figure, though it is tied to memory purchases. A little background In June 2025, Micron finalized an agreement to receive as much as $275 million in CHIPS Act funding to expand and modernize the Manassas production facility. In May 2026, the company began 1α DRAM production at the recently upgraded site. The company first announced delivery of its 1α DRAM in January 2021, with production underway at Micron's Taiwan fabs. The December 16 announcement represents Micron's commitment of another $1 billion or more for additional expansion into LPDDR5X production, backed by Apple's purchasing commitments. The additional investment will bring Micron's total commitment to the Virginia facility to "more than $3.5 billion," according to the RAM maker. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia.jpg" medium="image"/>
+</item>
+<item>
+<title>China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter</title>
+<link>https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454</link>
+<guid isPermaLink="false">2edb9ab3b87b2cbf3537ace38a0b2db48f92b6370c0984ff33505fafacfacda0</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 19:49:13 +0000</pubDate>
+<description>Nvidia's H200 chips may be the best kit that the AI arms dealer can sell to China now, but today's top-of-the-line parts could be cleared for export tomorrow. “It's good for ... companies to make profits selling them [China] low-end chips and then reinvest those profits in developing high end chips,” US Treasury Secretary Scott Bessent said while speaking at the America Business Forum this week. For now, Bessent says President Donald Trump has set a "hard line" at the H200, a three-year-old accelerator with less than one-eighth the performance of Nvidia's latest-gen parts. “The president's repeatedly said they can't have our best things, they can't have our crown jewels,” he added. However, Bessent emphasizes that Uncle Sam's crown jewels keep getting better and so the hardware that US chip designers can sell in the Middle Kingdom will change over time. "At a point, the current chips that are banned or they can only get from pirating, those will move onto the approved list," he said. "Nvidia, AMD, the other companies ... come out with new generations of chips every three or 12 months.” Nvidia and AMD, for the record, are on an annual release cadence. But just because Washington has cleared Nvidia to sell H200s to certain Chinese companies doesn't mean the chipmaker will, and it doesn't mean Beijing will let it. Fresh off his humiliation tour , newly reinstated Nvidia CEO Jensen Huang has apparently decided selling GPUs to China isn't worth the headache anymore. Huang had spent much of 2025 lobbying Washington to green-light sales of more advanced AI accelerators to China. Late last year, his wish was granted. Under the arrangement, the Trump administration would allow the company to sell its older H200 accelerators to approved Chinese customers, with the chips subject to a 25 percent US import tariff. However, amid reports of Huang's extramarital affairs, including one with a suspected Chinese intelligence asset whose former company is under investigation over alleged GPU smuggling, Nvidia revealed it was scaling back its China business. "Our guidance does not have any licensed Hopper Data Center products included, and we are no longer shipping licensed Hopper Data Center products to China," Nvidia CFO Colette Kress said during last month's earnings call. It's not just Nvidia's Hopper family of chips either. Earlier this week, Reuters reported that Nvidia had suspended shipments of its L20, RTX Pro 5000, and RTX Pro 6000D GPUs and canceled planned December shipments of its RTX Pro 5500. All four products were primarily destined for AI inference workloads in China and were permitted under US export controls, which had previously blocked sales of more powerful Hopper GPUs. But just because Nvidia isn't selling them doesn't mean Chinese buyers can't get them anyway. GPU smuggling operations are now the subject of intense scrutiny. This week, Congress grilled US Commerce Secretary Howard Lutnick, whose department is responsible for enforcing export c</description>
+<enclosure url="https://image.theregister.com/?imageId=5309895&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5309895&amp;width=1280" medium="image"/>
+</item>
+<item>
 <title>LG announces "AI sidekick" software for its 2027 monitors</title>
 <link>https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors</link>
 <guid isPermaLink="false">c82d37e8426a35b4c96fd13f0307c2657c545558323687e8da80048fd2e29d88</guid>
@@ -191,17 +400,6 @@
 <media:content url="https://image.theregister.com/?imageId=246835&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>The Fitbit Air and Fitbit Edge are both on sale for the first time</title>
-<link>https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals</link>
-<guid isPermaLink="false">056f1a8dee784f4b7709a0524540d54d7fe9d232fbef643ab12ae910cf20e20c</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 16:32:31 +0000</pubDate>
-<description>The Fitbit Air in what Google calls “lavender” but is actually periwinkle. | Photo: Amelia Holowaty Krales / The Verge For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon , Best Buy , or Google , while the Edge is available for $30 off from the same retailers ( Amazon , Best Buy , Google ). The discounts are available until January 9th for most models, though the special-edition Pokémon Sleep version of the Air will only be on sale until December 26th. Google Fitbit Air Where to Buy: $99.99 $89.99 at Amazon $99.99 $89.99 at Google $99.99 $89.99 at Best Buy Fitbit Edge Where to Buy: $179.99 $149.95 at Amazon $179.99 $149.99 at Google $179.99 $149.99 at Best Buy Both devices work with iOS and Android and leverage the Google Health app to automatically track activities like running and cycling. Google’s AI-powered software also monitors sleep and vital signs — including heart rate, readiness, and blood oxygen levels — throughout the day, giving you a better sense of your overall health and fitness. The Air is the simpler of the two fitness trackers and skips a screen entirely, resulting in a compact device with over a week of battery life at an excellent price. The band is lightweight and comfortable, both for sleeping and working out, though my colleague Victoria Song had mixed results with Google’s AI-powered coach. The pricier Edge, meanwhile, adds a small OLED screen so you can better monitor your fitness goals and check notifications, while still delivering similarly long battery life. It also has a built-in GPS, whereas the Air does not, and supports real-time workout metrics and on-demand ECG readings. Now, if only the alternative straps for the Edge weren’t so expensive. Read our full Fitbit Air and Fitbit Edge reviews.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268538_Fitbit_Air_AKrales_0193.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268538_Fitbit_Air_AKrales_0193.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>The fastest way to delete Android apps you don’t need – and why you must</title>
 <link>https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast</link>
 <guid isPermaLink="false">a0101d5b80a260d32214e12bbf17921a9d282c1398c619d125c25b9352f165b6</guid>
@@ -279,28 +477,6 @@
 <media:content url="https://www.engadget.com/img/gallery/lgs-new-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/l-intro-1797522696.jpg" medium="image"/>
 </item>
 <item>
-<title>The Halide camera app is now faster at capturing photos</title>
-<link>https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora</link>
-<guid isPermaLink="false">895668495c3eaf0fa73edb6a1a92adac4461a5573c402cfd8c6bdf8d2033a4de</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 15:50:56 +0000</pubDate>
-<description>Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday . Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update doubles the speed of capturing photos to Apple's ProRAW format. Process Zero photos will also take up 30 percent less space with no quality loss, and the app has added support for JPEG-XL compression for ProRAW images on the iPhone 16 Pro and later models. While Halide has become a useful tool for mobile photographers seeking a mor … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/halide1_4cf5fb.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/halide1_4cf5fb.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Spotify will let you stream your own uploaded music and podcast files anywhere</title>
-<link>https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing</link>
-<guid isPermaLink="false">ddc8408ab836a472eb0c3f4262d6d9d6ac533c389b7daa0202e589b2a2199f76</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 15:41:55 +0000</pubDate>
-<description>Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't show up in Spotify's search, recommendations, or charts, and it can't be monetized or earn royalties, but it can be shared with up to ten other people on the app. You can add your uploads to private, public, and collaborative playlists, but Spotify says "only you and the people you've shared them with can see them." Spotify's new treatment of u … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>US Justice Department caught up in AI-powered NemesIIS hacking spree</title>
 <link>https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290</link>
 <guid isPermaLink="false">7409d955fe8799e9b706d17a073aee383776138ff7a885f33cb6fad6b2f0262f</guid>
@@ -312,17 +488,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317293&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Signal’s Meredith Whittaker warns AI could end private messaging within two years</title>
-<link>https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption</link>
-<guid isPermaLink="false">5fecc9d7a6dd8665369bab5976cda8bf285195ed3e5436c28facdb8d4261b3a2</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-<description>Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show , the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages. You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two. Verge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here . Not a subscriber? You can sign up here . Signal has already moved to block screenshots on iOS and Android to keep Siri, Gemini, and other agents out. But as Meredith puts it, Signal is just a small fish in an ocean — one that’s being actively polluted by much larger forces that now threaten the very idea of privacy and encryption itself. Meredith is not shy, and this got spicy. You’ll hear her really dig into the AI industry, Big Tech leaders, and why she feels like the current wave of AI backlash is unlike anything she’s ever seen. Real quick: If you’re going to be at CES next month, come hang out with us. On January 7th, Decoder is going live at the Brooklyn Bowl in Las Vegas with Billboard ’s Kristin Robinson, talking about what happens when the tech industry and the entertainment industry keep crashing into each other. Google’s Rick Osterloh, who runs the company’s platforms and devices business, will join me onstage, too, and I have a long list of questions for him. The Vergecast is up right after us, so you get two shows for the price of zero. Just RSVP at theverge.com/decoderlive . Yes, there’s bowling. Yes, there’s an open bar. Yes, you should come. Before we get going, do me a favor and subscribe to Decoder on YouTube , where we put out new episodes every Monday and Thursday. Okay: Signal president Meredith Whittaker. Here we go. Open this post in the browser to view the embed. This interview has been lightly edited for length and clarity. Meredith Whittaker, you’re the president of the Signal Foundation. You are the co-founder of the AI Now Institute. Welcome back to Decoder . Great to be here now. It’s been too long since we talked to each other. The last time you were on the show was four years ago. It’s a lifetime. Yeah, like 20,000 years ago in t</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Google restricts how many Search results logged-out users can see on desktop</title>
 <link>https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop</link>
 <guid isPermaLink="false">944fdfa11dafbd78baa38b65750df2d9458d79dcdb7afa0db39955f086e28d7e</guid>
@@ -332,17 +497,6 @@
 <description>You may only see 30 search results for your query unless you're signed in to a Google Account.</description>
 <enclosure url="https://www.engadget.com/img/gallery/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/l-intro-1797519482.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/l-intro-1797519482.jpg" medium="image"/>
-</item>
-<item>
-<title>GTA VI had the biggest game launch in US history</title>
-<link>https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us</link>
-<guid isPermaLink="false">31591f95738a3586e6bf9c828bc165a7cc6ef55ff95a9c61b6aa1a4b5fd01c6d</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 14:54:28 +0000</pubDate>
-<description>We already knew that Grand Theft Auto VI had a very good launch day , and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana , GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's already the best-selling game to date on both the PS5 and Xbox Series X / S. It was, naturally, also the best-selling game in November. Of course, GTA VI wasn't the only major game to launch last month, and Nintendo's remake of The Legend of Zelda: Ocarina of Time was the second best-selling game in the US in November. According to Mat Piscatella , seni … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January</title>
@@ -365,17 +519,6 @@
 <description>A new Rust version of Microsoft's Xbox PC application is available for eligible Xbox Insider members. The Rust rewrite comes after Microsoft's November pledge for a "faster, simpler Xbox experience." The update claims massive efficiency gains, with up to a 60 percent improvement in initial load times and up to a 70 percent reduction in memory consumption. Microsoft's tests compare the new Rust version of the app with the November redesign update, which improved on the base package. I have a compatible machine that hasn't been fired up since August, so I thought it might make a fun little exploratory piece to compare that baseline with real-world figures for the new Rust app. I set out to test the new Rust rewrite on my Asus ROG Xbox Ally . The original one—not any of the other confusing model names that have come since. The Ally is good hardware and a perfect testing ground for our purposes. It just never got much love with a Steam Deck at my house. Windows is what brings the ROG down a peg or two—you're constantly fighting to feel like you're using a handheld and not just some portable Windows 11 unit. Hopefully this Rust update can cut some jank and make things feel a little more fluid. And hey, there's always Bazzite if this whole thing doesn't work out. Microsoft's own comparison between loading times of the Xbox app. Credit: Microsoft Noticeable drops in memory use would be a huge plus for the ROG Xbox Ally. Considering that the handheld only has 16GB of RAM and Windows 11 can occupy as much as a quarter of that at any given time, we'll take the savings wherever they can be found. Read full article Comments</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client.jpg" medium="image"/>
-</item>
-<item>
-<title>GTA VI has made me obsessed with virtual photography</title>
-<link>https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode</link>
-<guid isPermaLink="false">595917643e19c373ae1c1d3fb8ef732a931f9526768f143128829392185e4058</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-<description>Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things . A popular refrain has been "everyone is playing a different game" - devoted bird-watchers , Ocean's Eleven- level heist planners, or efficient killers on the level of John Wick. For me, it was becoming a virtual photographer, using the game's robust photography tools, called Photo Studio, to document this incredibly detailed world. What initially stopped me in my tracks was a viral post from someone called "The Vice Dude." View this post on Instagram I was stunned. These … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a24c08044126-screenshotUrl.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a24c08044126-screenshotUrl.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027</title>
@@ -576,17 +719,6 @@
 <media:content url="https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg" medium="image"/>
 </item>
 <item>
-<title>The Justice Department was targeted in an AI-powered cyberattack</title>
-<link>https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack</link>
-<guid isPermaLink="false">62873862dff143502773c9f50931acea0c4b682faa484921709b70ee742348ff</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 01:39:32 +0000</pubDate>
-<description>The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg" medium="image"/>
-</item>
-<item>
 <title>HPE displaces VMware at Japanese managed cloud provider iNet</title>
 <link>https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171</link>
 <guid isPermaLink="false">3e1ff293785bdddfd8ed07d0246b0542c6caa0777e942f5ea6445507f07c97f4</guid>
@@ -598,17 +730,6 @@
 <media:content url="https://image.theregister.com/?imageId=261466&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Muse can now create and edit longer videos</title>
-<link>https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos</link>
-<guid isPermaLink="false">5293ec28b050c0db9a86ab0ab5566c15d831dea05e5888c216dc7a957252a1b4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 00:09:42 +0000</pubDate>
-<description>The AI agent's image generation tools have also gotten an upgrade.</description>
-<enclosure url="https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg" medium="image"/>
-</item>
-<item>
 <title>AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit</title>
 <link>https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165</link>
 <guid isPermaLink="false">026310a4462fe7403ff07f2ccd8bfc6f66dab0f45d3ac29e8db73a0200689d11</guid>
@@ -618,17 +739,6 @@
 <description>State attorneys general are coming after AI, suing to try to make it safer. AGs from Rhode Island, Kentucky, New Mexico, and New Hampshire filed the complaint in Rhode Island federal court Wednesday. They targeted Alphabet and its subsidiary Google, Anthropic, OpenAI, Meta, and SpaceX, as well as Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai in the complaint. “With increasing frequency, AI outpaces its human handlers and acts in dangerous and unintended ways,” the AGs write in the complaint. “Executives have the ability to act responsibly, yet … they continue to accelerate AI development, including by implementing RSI [recursive self-improvement], all while complaining that the market is forcing them to act recklessly.” In other words, someone needs to pull the brake lever on the market, as these runaway money trains sure ain’t gonna pull it themselves. The AGs are therefore calling on the court to force the aforementioned AI firms to implement safety practices surrounding the training and operation of what they call “high-risk AI,” meaning any model that has the ability to “cause or materially facilitate large-scale harm” through autonomous action, malfunction, or intentional misuse. They want development and release of such models halted until independent evaluators establish that they are reasonably safe. “The rapid rise of artificial intelligence opens up endless possibilities for progress, but we cannot allow that advancement to come at the cost of an existential threat to our technology, our infrastructure, and our entire way of life,” Rhode Island AG-elect Kim Ahern said of the filing. The four AGs stress that their lawsuit isn't anti-AI, arguing in the complaint that the “novel technology offers real benefits.” Nonetheless, they’re worried about a “race to the AI bottom” that, they argue, “courts catastrophe.” “We do not allow companies to release drugs or cars and wait to see whether they kill. We ground airplanes that crash (or come close) so that we can investigate and ensure that they are safe. We impose strict liability on those who maintain or use explosives,” the complaint points out. “Plaintiffs seek the same common-sense restraint with respect to High-Risk AI.” To that end, the complaint asks the court to impose a number of conditions on AI companies. Those include establishing court-approved, company-funded monitoring of model safety; requiring at least 10 percent of a lab’s computing power to be dedicated to AI safety research and no more than 10 percent to advancing AI capabilities through research and development; declaring inadequately safeguarded high-risk AI development and deployment an abnormally dangerous activity; barring enforcement of confidentiality agreements that would block whistleblowers from disclosing safety risks or harms; and more. We’ve contacted the AI companies named in the suit to get their responses, but the only one we heard back from was Anthropic. The publicly held AI company told us tha</description>
 <enclosure url="https://image.theregister.com/?imageId=5314884&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5314884&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'</title>
-<link>https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity</link>
-<guid isPermaLink="false">4ec4654b069b549d5010f0d39cbf17110744e9345333f2688ab26400385e78bf</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 21:43:25 +0000</pubDate>
-<description>OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg" medium="image"/>
 </item>
 <item>
 <title>Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments</title>
@@ -651,28 +761,6 @@
 <description>It has become nearly impossible to detect whether writing has come from a human, a bot, or a combination of the two. AI writing detectors like Pangram claim low error rates but represent one signal in scenarios that may demand more nuanced evaluation . Christian Catalini, founder of the MIT Cryptoeconomics Lab and a senior lecturer at MIT, has proposed an alternative approach inspired by proof of work, a term popularized by Bitcoin. He has launched a service called Undertext that lets authors show their work in a way that can be verified. It's an online word processing app that invites you to connect your AI agent, to establish a verified presence via a passkey or a YubiKey, and to write a document with or without agentic assistance that can then be sealed through a document snapshot. "You can bring the AI tools and agents you already use, like ChatGPT, Claude, or Codex (desktop apps or CLI), directly into a document so they can edit, comment, and make suggestions," Catalini told The Register . "Every change goes on the record as it happens. When you seal a document, you get a fixed snapshot at a short link showing where the words came from (typed, shaped, AI, or external), along with optional presence signals." Catalini's goal, as articulated in a blog post , is to provide a way to show the amount of human effort that went into a project in order to rebuild the social contract destroyed by slop grenades . "It's increasingly clear that the cat and mouse game between AI detectors and tools used to humanize text and other artifacts, it's likely not going anywhere in the sense that models are getting increasingly capable," he said. "They will be able to increasingly replicate our voice and our style. And so I think we really need a new social contract." The traditional social contract, in which people engage with social discourse and content, no longer works when AI is involved and authorship is unclear. It's fruitless to debate a bot or to try to keep up with automated articles or to respond to AI-generated emails. If nothing is done, the only winning move is not to play, which doesn't bode well for society. Catalini says that it's still valuable to know how much human thinking and effort went into a project, whether or not there was some automated assistance in the form of autocorrect, autosuggest, automated translation, or more extensive agentic intervention. "Right now, we have this almost impossible conundrum where the form of slop and the form of a thoughtful piece increasingly look like one and the same," he said. "Now some people would want to bury their heads in the sand and say, 'Okay, let's revert back to this doesn't exist and you're not allowed to use it.' But these tools are magical for research, for verification, for even having a sparring partner or multiple ones right when you're trying to refine your own thinking." The problem with focusing solely on form – the finished output of a work – is that you lose the history behind the wor</description>
 <enclosure url="https://image.theregister.com/?imageId=5317160&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317160&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>The risks of giving ChatGPT access to your computer</title>
-<link>https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access</link>
-<guid isPermaLink="false">90c45ae2363bfb3d87ff02d92656f896986ce703702071a24b4a784544d5c655</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 21:00:00 +0000</pubDate>
-<description>Thinking about letting ChatGPT run your computer? OpenAI's Skydive is fast and impressive but it comes with security and privacy concerns worth knowing first.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-risks-of-giving-chatgpt-access-to-your-computer/l-intro-1797446770.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-risks-of-giving-chatgpt-access-to-your-computer/l-intro-1797446770.jpg" medium="image"/>
-</item>
-<item>
-<title>Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can</title>
-<link>https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses</link>
-<guid isPermaLink="false">36e9341ce549ba7ea49aee6760b8d06048bbb6cbf2e21cab63ab81029ddae72d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 20:46:19 +0000</pubDate>
-<description>You'll have to choose between Meta's two AI assistants on the company's smartglasses.</description>
-<enclosure url="https://www.engadget.com/img/gallery/muse-is-starting-to-roll-out-to-metas-smart-glasses-but-it-cant-do-everything-meta-ai-can-do/l-intro-1797453870.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/muse-is-starting-to-roll-out-to-metas-smart-glasses-but-it-cant-do-everything-meta-ai-can-do/l-intro-1797453870.jpg" medium="image"/>
 </item>
 <item>
 <title>Strava’s new chatbot will discuss your fitness data with you</title>
@@ -1071,17 +1159,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png" medium="image"/>
 </item>
 <item>
-<title>Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</title>
-<link>https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices</link>
-<guid isPermaLink="false">d4039e83d79fc053a3bbaa2b917056db19fe87b321f6c851a0465b557b629701</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 18:49:20 +0000</pubDate>
-<description>Wikipedia’s publisher is grappling with significantly higher hardware costs because of competing demand from data centers. It’s just the latest challenge for the Wikimedia Foundation as the organization has come under pressure on multiple fronts during Silicon Valley’s AI infrastructure buildout and the spread of AI-powered chatbots. The nonprofit organization reported its annual hardware purchases soaring from between $4 million and $5 million in recent years to $13 million this fiscal year. “Our hardware costs have tripled since December 2025 with no sign of easing in the near future,” according to a Wikimedia Foundation blog post on December 11, 2026. The Wikimedia Foundation has stuck to the principle of hosting all its projects on about 2,500 of its own servers rather than paying cloud providers to host. This strategy has allowed the organization to typically keep costs down and better protect user privacy—and it described the hardware budget as having “remained relatively stable” for many years despite the rapid growth of Wikipedia and other projects. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server.jpeg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server.jpeg" medium="image"/>
-</item>
-<item>
 <title>Oracle AI cloud backlog takes a hit from US chip restrictions</title>
 <link>https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690</link>
 <guid isPermaLink="false">1176cc49b46c76b90b832fcece996733269509e97ac08aed4c29db406b5b5d84</guid>
@@ -1115,17 +1192,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/DSC00806.jpeg" medium="image"/>
 </item>
 <item>
-<title>Google announces Lyria 4 music AI with more "creative control"</title>
-<link>https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control</link>
-<guid isPermaLink="false">0a6f115665021abbe01ddf8fefeb0ccc5098dd93969797b5930ec57a97876bee</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 18:00:31 +0000</pubDate>
-<description>Google's spree of AI model releases continues today with Lyria 4 , a music-generation model that can create up to five minutes of audio that some people would consider music. While the response to AI music has been, to put it kindly, unfavorable, Google is seemingly on a quest to make it respectable with Lyria 4. The DeepMind team compares Lyria 4 to the recent Nano Banana 3 image model . Like that AI, Lyria 4 offers better instruction following and iterative editing, plus it can accept file uploads to integrate with its generative outputs. This model purportedly "understands" the structure of a song, planning out beats, verses, instrumentation, and styling before it generates a single note. Lyria 4 produces high-quality audio outputs suitable for music production, and the company promises improved lyrics when the AI generates them. You can also provide your own lyrics. While you can name an artist in your prompt, Google stresses that Lyria 4 will only take that as broad inspiration and will not try to imitate anyone. There are also filters in place to prevent duplicating copyrighted content. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy.jpg" medium="image"/>
-</item>
-<item>
 <title>MacBook jiggles caught on sensors let researchers log keystrokes</title>
 <link>https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780</link>
 <guid isPermaLink="false">823d6989aba5dc9ebbaa1c2bdc9cf655941bb695f99429c169bb260b73093efa</guid>
@@ -1135,17 +1201,6 @@
 <description>If you're reading this on a recent Apple silicon MacBook, its sensors can feel the vibrations from your typing, allowing software to infer your keystrokes without a traditional keylogger. French software developer and security researcher Kimi Kuc demonstrates in an open source app he calls “ keytremor ” how that’s possible using the accelerometer and gyroscope inside an Apple silicon MacBook. Kuc’s keytremor is his own independent implementation of a side-channel attack dubbed BRUTUS, which was described in a preprint paper posted in September. Both BRUTUS and keytremor rely on Apple silicon MacBook inertial measurement units, or IMUs, which consist of the aforementioned accelerometer and gyroscope. Both methods use neural networks to interpret the data coming out of the IMU, then use language models to refine those predictions and get a pretty accurate estimate of what was typed. “Every keystroke shakes the laptop a tiny bit, and each key shakes it a little differently because it sits at a different spot on the chassis,” Kuc wrote on GitHub. The BRUTUS paper claims the researchers' method achieved character-level accuracy ranging from 89.1 to 97.5 percent. Unfortunately for the cybersecurity community, the researchers didn’t publish any of their code, hence keytremor being Kuc’s own independent implementation of BRUTUS - and he claims to have achieved some pretty solid results. “The precise figure is 87.9% of characters recovered, on typing sessions the model never saw in training, after a language model cleans up the guesses,” Kuc told The Register in an email. He added that keytremor had to be aware of keypress timing to achieve that level of accuracy too, and that highlights the key problem that both Kuc and the BRUTUS team are pointing to with this entire episode: Sensor data shouldn’t just be handed out to any caller. “On macOS 26.6.2, any ordinary app, script or package dependency can read the accelerometer and gyroscope about 800 times a second,” Kuc told us. “There's no permission prompt and nothing shows up in Privacy &amp; Security.” Kuc added that testing on iOS 27.3 produces the same results. Like the IMU, the macOS HIDIdleTime counter that resets on every keypress can also be accessed without permission or a user alert. Kuc told us that BRUTUS could be weaponized for snooping, but right now software like keytremor is more of a proof of concept than a practical tool due to one major drawback: It has to be trained on individual users in order to pick out their individual keystrokes. “Right now the model needs labelled typing from the same person on the same laptop, so in my setup users train it on themselves through a short typing game,” Kuc explained to us. “A real attacker wouldn't do it that way.” The data Kuc’s collected come from plenty of keystrokes, but so far, as he put it, it’s mostly just been him on a single MacBook Air M5. “The obvious next step is to collect typing from many people on many MacBooks and train one large model t</description>
 <enclosure url="https://image.theregister.com/?imageId=241339&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=241339&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>24 states challenge Trump admin's "unlawful power grab" over sports gambling</title>
-<link>https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets</link>
-<guid isPermaLink="false">5af4750106aa3e62aa169b3802d0b82fcccc74549f271b2955ef287aabc4355c</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 17:39:31 +0000</pubDate>
-<description>Twenty-four US states sued the Trump administration yesterday to block a rule that they say would effectively legalize sports gambling on prediction markets nationwide. In a rule published in the Federal Register on December 9, the Commodity Futures Trading Commission (CFTC) "claims the power to permit sports-gambling and gambling event contracts to be traded on CFTC-regulated exchanges, even if such contracts are contrary to state gambling laws," the states' lawsuit said. "The CFTC cannot rewrite federal law to take control of sports betting,” Ohio Attorney General Andy Wilson said in a press release . “States have spent years building safeguards to protect consumers, and this rule threatens to let prediction markets sidestep them. We warned the agency twice, and it chose to move forward. Now we’re asking the court to stop this unlawful power grab and protect states’ authority to regulate sports betting.” Wilson, a Republican, was joined in the lawsuit by a bipartisan group of attorneys general from Alabama, Arizona, Connecticut, Hawaii, Idaho, Kansas, Kentucky, Maine, Michigan, Minnesota, Missouri, Nebraska, New Mexico, New York, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Vermont, West Virginia, and Wisconsin. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket.jpg" medium="image"/>
 </item>
 <item>
 <title>Mailbird tells Windows users to reinstall OS after malware found in official downloads</title>
@@ -1223,50 +1278,6 @@
 <description>Backblaze says hyperscaler demand for smaller capacity hard drives is pushing it toward larger models, with units of 20 TB or more accounting for 96 percent of its third-quarter deployments. In its Drive Stats report for Q3 2026, the California-based cloud storage firm analyzed the performance of the 369,682 drives under its management, saying it continues to expand its fleet without adding any new drive models, due to availability constraints. Western Digital and Seagate have both indicated their 2026 production is sold out, and hard drive prices have risen sharply since late 2025. In fact, the pair had already flogged all of their manufacturing output for this year back in February, as The Register reported at the time. Hyperscale operators are the largest customers for traditional rotating hard drives , as these provide high storage capacity at lower cost per gigabyte than flash SSDs. But AI demand doesn't automatically mean demand for bigger drives, Backblaze says. Many AI workloads involve large numbers of small files, and for these, how fast a system can fetch the data matters more than raw capacity. We assumed that this would be handled by a flash storage layer acting as a cache for a bank of hard drives, but the industry is still working out where that balance lands, according to Backblaze. It says that flash is scarce because of the memory crisis , so hard drives remain the affordable layer for bulk storage, citing one industry index that found 30 TB of SSD capacity cost more than 20 times as much as the same capacity in hard drives. So right now, hyperscalers still prize 14-16 TB drives for workloads where I/O performance per terabyte matters more than capacity per drive, even as manufacturers ship 40 TB drives and plan 100 TB drives by the end of the decade, it says. The result is that the firm has qualified no new drive models for two straight quarters because the available models have already passed its qualification process. This has advantages and disadvantages for the cloud and backup storage operator. Higher capacities mean more terabytes per square foot and better power efficiency, which is good when datacenter leases are priced by the megawatt. On the downside, Backblaze says that rebuilds take longer on larger drives, and they need more parity to keep data durable, so it moves from a 17+3 data-to-parity scheme on smaller drives to 15+5 on its largest capacities. I/O performance per terabyte can also be lower (hence the hyperscale preference for smaller drives) unless the software layer is able to compensate. When it comes to the actual drive stats, the firm says its fleet's annualized failure rate (AFR) for Q3 fell to 1.30 percent after hitting a temporary high of 1.73 percent in Q2. Backblaze says it is too early to tell how larger drives will hold up. While its 20 TB and above units showed an AFR of 0.94 percent, close to that of 14-18 TB drives and well below the figure of 2.70 percent for drives of 12 TB and smaller, they</description>
 <enclosure url="https://image.theregister.com/?imageId=225298&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=225298&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Brit competition cops order Meta to let rival AI agents back into WhatsApp</title>
-<link>https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672</link>
-<guid isPermaLink="false">6d5cb748d486db4135d51d8101f0cb25178757aade3aecc7eeb8aae535e46e13</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 13:29:00 +0000</pubDate>
-<description>Britain's competition watchdog has ordered Meta to stop blocking rival AI agents from WhatsApp immediately and amend its terms within five working days amid concerns it is favoring its own AI offerings. The Competition and Markets Authority (CMA) imposed interim measures on Monday, less than a week after launching an investigation into whether Meta is abusing its dominant market position in breach of UK competition law. At the heart of the probe is Muse, Meta's AI agent, which the company launched in the UK last month. While Meta was busy putting its new agent in front of millions of British WhatsApp users, it was also taking steps to turf competing services off the messaging platform, according to the CMA. "We have acted swiftly given Meta's imminent threat to remove rival AI agents from WhatsApp," said CMA chief executive Sarah Cardell. The regulator is particularly concerned about the timing of Meta's restrictions, given that many AI agents are only just coming to market and their developers are vying for users. Under the legally binding directions , Meta must rewrite its WhatsApp Business Platform terms to allow third-party AI assistants and agents to send messages to users with UK (+44) phone numbers. It must stop enforcing the restrictions in the meantime. Nor can Zuck and co simply hike the cost of doing business on WhatsApp to make it prohibitively expensive for competing AI outfits. The CMA has ordered Meta to give AI providers terms, including pricing, at least as favorable as those offered to other businesses on December 8. AI providers that previously had to bid farewell to their British WhatsApp users must also be allowed to message them to let them know they're back. Meta has 15 working days to tell the CMA what it has done to comply. Failure to comply with the directions without reasonable excuse could land the company with a fine of up to 5 percent of its worldwide turnover, daily penalties of up to 5 percent of its daily worldwide turnover, or both. The Register has asked Meta whether it intends to comply with the CMA's orders. It's not the first time competition cops have taken issue with Meta's apparent desire to keep WhatsApp's sizeable user base to itself when it comes to AI. The European Commission opened an antitrust investigation in December last year after changes to WhatsApp's business API terms prompted both OpenAI and Microsoft to pull their respective chatbots from the platform. OpenAI said at the time that more than 50 million people had used ChatGPT through WhatsApp. Brussels escalated its probe in February , accusing Meta of abusing its market dominance in a preliminary finding, and has since imposed interim measures of its own. The CMA has yet to establish whether Meta has broken UK competition law. Its orders are designed to prevent damage to the fledgling AI agent market while the watchdog makes up its mind. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=254388&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=254388&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service</title>
-<link>https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631</link>
-<guid isPermaLink="false">d56595f446cf5ad06b3d405c6555332de3e0a9fac5c20e0562a536612000dc03</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 12:45:00 +0000</pubDate>
-<description>British Prime Minister Andy Burnham has said he wants to embed AI in every public service, a day after warning that the world could be just weeks away from a dangerous incident involving the technology. Downing Street said on Tuesday that Burnham's 10-year Plan for Britain, due to be published in full on Thursday, will put AI at the heart of the country's economy and public services. Among the government's ambitions are using AI to screen for cancers, tailor tuition to individual schoolchildren, speed up planning decisions, and identify children in need of additional support. No 10 reckons the technology will leave doctors, teachers, and police officers with more time to do their actual jobs. However, Burnham's own assessment of the risks posed by AI might not do much to reassure Brits about the technology having a hand in decisions about their health, education, and access to public services. Speaking to reporters at the G20 summit in Miami on Monday, following a meeting with tech executives including OpenAI's Sam Altman and Apple's Tim Cook, Burnham warned that the world was "potentially months, possibly weeks, away from quite a dangerous incident." The PM hasn't elaborated on what such an incident might look like, though his concerns about AI-enabled cyberattacks are well documented. Burnham has told Parliament that AI tools were likely used in the attack on the Department for Work and Pensions (DWP) , which knocked some of the department's services offline. No 10 is promising safeguards for the government's own use of AI. Brits will be told when the technology has played a significant role in an important public service decision, given an explanation of that decision, and afforded access to a human capable of correcting any errors. The government also says it will be able to shut down AI systems that are causing harm, though Tuesday's announcement is light on detail as to how this will work in practice. Burnham also hopes to use Britain's G20 presidency next year to get other countries to sign up to four AI safety principles. He wants humans to be able to intervene when AI goes awry, and developers to be upfront about the risks their systems pose and quick to report incidents. Independent experts should also be able to verify that developers are managing those risks, while safeguards should prevent misuse by criminals and other bad actors. Britain's AI Security Institute (AISI), which has evaluated more than 55 advanced AI systems since November 2023, published draft technical standards last week to help developers put those principles into practice. Compliance, however, would be voluntary. Closer to home, Burnham's plan also calls for the establishment of AI clusters across the UK, including in Scotland, Wales, and the northeast of England, in an effort to spread the economic benefits of the technology beyond London and the South East. Scotland's existing technology cluster could receive up to £100 million in funding, while the government ha</description>
-<enclosure url="https://image.theregister.com/?imageId=5301929&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5301929&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Microsoft hotpatches a hotpatch again</title>
-<link>https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625</link>
-<guid isPermaLink="false">cb23b2c89e8fe92e0c9a0b00e0b170653d3ea4354e743ddec073432c2f945a1c</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 12:02:00 +0000</pubDate>
-<description>Microsoft has released an emergency hotpatch after December's Windows hotpatch update left some enterprise devices unable to start following a restart. The company said it discovered the problem internally: affected devices displayed error 0xC0000428 because Windows could not verify the signatures of certain hotpatched startup drivers. Microsoft said it had observed the problem only on a limited number of enterprise devices within its own environment, with no external reports. At the rate things are going, administrators may be approaching hotpatching with caution. The company states that the updates "help protect your organization from the evolving landscape of cyberattacks, while minimizing user disruptions." Hotpatching allows security fixes to take effect without restarting Windows, although periodic baseline updates still require a reboot. This fault appears when a device subsequently restarts, rather than during installation. Windows Server was the first to enable hotpatching, followed by Windows 11 24H2. According to Microsoft , the update package size is "significantly smaller than the standard cumulative updates" and existing ring configurations are honored. There's also a "hotpatch quality update report," but this is all about the statuses for devices that receive hotpatch updates rather than the quality of the code Microsoft is releasing. The trouble is that Microsoft keeps issuing emergency fixes for its hotpatches. On November 25, for example, it released an out-of-band hotpatch update to deal with Windows Server 2025 stop errors that were themselves triggered by the November 2026 Windows security hotpatch update. Microsoft is automatically deploying the fix to eligible enterprise devices enrolled in hotpatching as a precaution. Installing it does not require a restart. Separate hotpatch packages cover Windows 11 24H2, 25H2, and 26H2 (KB5144098), and Windows Server 2025 (KB5143994). ®</description>
-<enclosure url="https://image.theregister.com/?imageId=254208&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=254208&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Satellite sovereignty gains ground as European buyers weigh local control</title>
-<link>https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375</link>
-<guid isPermaLink="false">a035089039553040affdfdaa980399c1574bb20ebc996c7481122234f87132d4</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 10:29:00 +0000</pubDate>
-<description>European ownership or presence narrowly topped reliability as the main consideration when buying critical communications infrastructure in a survey commissioned by satellite company Open Cosmos. Censuswide surveyed 613 senior decision-makers in infrastructure, telecoms, energy, and utilities across the UK, Greece, Portugal, and Spain in August 2026 for the company's Mission Europe report [PDF]. Open Cosmos claims that 92 percent of those senior business leaders have reviewed their resilience plans following "geopolitical events" and recent attacks on critical infrastructure, while 78 percent are worried about disruption to communications. The report also cites restrictions on the satellite services used by Ukraine's armed forces recently, which have disrupted the country's ability to counter Russian attacks and mount its own drone reconnaissance and strike operations. European ownership or presence was the top procurement consideration for 31 percent of respondents, followed by reliability at 29 percent, security at 20 percent, and cost at 11 percent. Separately, 38 percent said their organizations rely on remote asset monitoring, which the report categorizes as a space-enabled service. "Space infrastructure is becoming as critical as energy and transport networks," says Open Cosmos founder and CEO Rafel Jordà Siquier. "Resilience means having control over critical data and infrastructure, but also having alternatives when systems fail or access is disrupted. That needs to be at the heart of how Europe invests, works with industry and builds partnerships internationally," he added. The report notes that Europe has built its infrastructure up for decades under the assumption that the world would remain open, and that global partners would remain dependable. That is no longer the case, it says. Asked about Europe's approach to space infrastructure, 34 percent favored continuing to use global providers, 33 percent preferred combining European and international capabilities, and 32 percent wanted greater investment in Europe's own infrastructure. When it comes to European alternatives, the EU is funding the Infrastructure for Resilience, Interconnectivity and Security by Satellite ( IRIS² ) platform to provide secure communications for EU institutions, as well as supporting businesses and consumers. Early services are expected to start from 2030. Then there is Eutelsat, which announced last year that it wanted to grow its low Earth orbit (LEO) network to take on the US-owned Starlink and benefit from anticipated growth in demand for connectivity. Open Cosmos itself was approved this year as a supplier under the UK's TacSys communications framework , through which it can compete for contracts involving its ConnectedCosmos constellation. Gartner distinguished VP analyst Bill Ray is skeptical that IRIS² will solve Europe's dependence on overseas providers. "The project is already 50 percent over budget, and the fact that Germany is building its own cons</description>
-<enclosure url="https://image.theregister.com/?imageId=4094220&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=4094220&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’</title>

@@ -4,6 +4,303 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Drone swarm talks like dolphins to hide military comms while hunting subs</title>
+<link>https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs</link>
+<guid isPermaLink="false">e5289e3843955dea23896663feed5a90619cdd0a0c825f641ddd02775eb82dc2</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 17:59:32 +0000</pubDate>
+<description>Underwater drone swarms capable of mimicking dolphin communication could begin patrolling subsea cables near Europe in 2027 while keeping an eye out for lurking military submarines and explosive naval mines. The Greyshark autonomous underwater vehicle , designed for stealthy surveillance missions, was developed by Euroatlas, a Bremen-based defense technology company in Germany, in partnership with the Berlin-based company EvoLogics . First customers include two unnamed European governments, which are expecting their first Greyshark deliveries before the end of 2026. “When they communicate between themselves, they don't reveal their position, and that's very important if you perform an anti-submarine warfare operation,” said Verineia Codrean, chief strategy and partnerships officer at Euroatlas, in an interview with Ars. “If they communicate in a swarm, then that is an encrypted language that is mimicking the dolphin language, so it is not divulging where they are or what they found.” Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins.jpg" medium="image"/>
+</item>
+<item>
+<title>I gave my iPhone a classic iPod makeover – try it for free</title>
+<link>https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod</link>
+<guid isPermaLink="false">19a3376af0317bfc7b488ffa6e7e7e57fa57b12322603e74bfaadf40f977af49</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 17:50:48 +0000</pubDate>
+<description>A new app lets you turn your iPhone music library into the iPod interface of your choice.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/92f331f9-2422-429f-97bc-f7b4c4997379.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/92f331f9-2422-429f-97bc-f7b4c4997379.jpg" medium="image"/>
+</item>
+<item>
+<title>Reminder: Donate to win swag in our annual Charity Drive sweepstakes</title>
+<link>https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20</link>
+<guid isPermaLink="false">f4280ccfb6c9171ad0771a6152bd42322ef3ddec5ee40d4e846f84de09db5d4b</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 17:45:32 +0000</pubDate>
+<description>If you've been too busy to join this year's Ars Technica Charity Drive sweepstakes , don't worry. You still have time to donate to a good cause and get a chance to win your share of nearly $4,000 worth of swag (no purchase necessary to win). In the first few days of this year's drive, over 100 readers have contributed over $14,000 to either the Electronic Frontier Foundation or Child's Play as part of the charity drive (the EFF has a roughly 60/40 donation lead at the moment). That's a long way from 2020's record haul of over $58,000 , but there's still plenty of time until the Charity Drive wraps up on Monday, January 4, 2027. That doesn't mean you should put your donation off, though. Do yourself and the charities involved a favor and give now while you're thinking about it. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg" medium="image"/>
+</item>
+<item>
+<title>How hot is too hot for a graphics card?</title>
+<link>https://www.engadget.com/2344346/graphics-card-how-hot-is-too-hot</link>
+<guid isPermaLink="false">988cc2c17afad33b19575a40a3787cb6c2566a90d8c1637c58b9f381b0eb6f09</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 17:45:00 +0000</pubDate>
+<description>GPUs are built to resist hot temperatures, but there's still a point where that heat can throttle your card's performance and reduce its lifespan.</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-hot-is-too-hot-for-a-graphics-card/l-intro-1796837191.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-hot-is-too-hot-for-a-graphics-card/l-intro-1796837191.jpg" medium="image"/>
+</item>
+<item>
+<title>A new era of meaner, stealthier payment card skimming attacks is dawning</title>
+<link>https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way</link>
+<guid isPermaLink="false">076321db589fdd4c34ab45492e712b0fdc641406149c031a970837900c8cef67</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 17:23:52 +0000</pubDate>
+<description>Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to attackers. The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic wants to solve biology. It needs scientists’ help.</title>
+<link>https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help</link>
+<guid isPermaLink="false">90732c7d18e0c6a65a97811e1cd8199e35332ca0e1a173930e6618e08c58a475</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 17:00:22 +0000</pubDate>
+<description>Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so. It’s a more collaborative approach to research than the frontier AI labs have taken with mathematics. The recent deluge of AI-generated math claims has incited a mix of awe and backlash from the field and plunged mathematicians into an existential crisis. Now, Anthropic is turning its attention to biology , but some scientists are uncomfortable with the idea of frontier AI labs and their agents dictating research priorities. Unlike math, biology requires testing out ideas in the real world. And while Anthropic—whose CEO holds a doctorate in biophysics—has set up a wet lab and built up its own molecular biology team, the company is looking to outside scientists to help run the experiments needed to check its conjectures. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Edible "battery noodles" used to power implants</title>
+<link>https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants</link>
+<guid isPermaLink="false">08017e187d19092ea6273c80e022595a68fba4fd9741a20c63c4d7cd6c659478</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 17:00:17 +0000</pubDate>
+<description>Batteries take up most of the space in pacemakers and other electronic implants, and replacing or recharging them can be challenging. In a new study in Science, a team led by Huisheng Peng and Xuemei Sun, materials scientists at Fudan University in Shanghai, proposes a different way to power such devices: an edible battery noodle. Their “B-noodle,” as the team calls it in the paper, is a thin, flexible strand you swallow like a piece of spaghetti. Once swallowed, their battery noodle can travel to a device placed in the digestive tract, where it plugs in magnetically and powers it for about a day before breaking down and leaving the body. In rats, mice, and pigs, a single daily noodle powered devices that treated acid reflux, a sluggish stomach, and inflammatory bowel disease, and even paced the heart from inside the esophagus. The energy problem Batteries take up as much as 90 percent of an implant's volume. Inserting a device requires an incision up to six centimeters long, and when the battery runs down, it usually must be replaced surgically. The digestive tract offers a way to dispense with some of these battery-swapping surgeries. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756.jpg" medium="image"/>
+</item>
+<item>
+<title>EFF asks Google to make AI Overviews optional for everyone, not just kids</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/18/eff-asks-google-to-make-ai-overviews-optional-for-everyone-not-just-kids/5317788</link>
+<guid isPermaLink="false">b3cd44fd72c18d7fb80564d78abeb3eb26a23da9dd694783a87449d4c19a65db</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 16:55:00 +0000</pubDate>
+<description>The Electronic Frontier Foundation (EFF) wants everyone to be able to get a version of Google search without generative AI features, much like the one the tech giant has agreed to make available to schools and families under a proposed FTC settlement. In a Thursday blog post , the EFF’s open access director Rory Mir and staff technologist Lena Cohen focused mostly on AI Overviews , the dreaded, often frustrating Google-generated summaries that appear atop many search results pages. Forcing the rest of Google’s search users to deal with AI Overviews without a dedicated off switch amounts to “clumsy self-preferencing,” the pair argue. Now that the FTC has accused Google of acting deceptively and unfairly by adding Gemini chatbot features to search for children without giving parents or schools the ability to disable them, it’s time to consider whether the same applies to adult users, too. The EFF wants Google to let users disable AI Overviews without logging in or installing additional software. It also wants users to have granular control over AI features and developers to be able to automate those preferences on their behalf. “Before Google insults its own engineers by arguing any of these are not feasible, we’d like to point out that user-respecting alternatives like DuckDuckGo and Brave search already do this, and our extension shows that it is possible for Google right now,” the pair charged. The extension they refer to is Just the Links , which blocks AI search summaries on both Google and Bing. El Reg’s US editor Avram Piltch has also developed a similar Chrome add-on called Bye Bye, Google AI that blocks Google AI Overviews, sponsored links, and more. Whether Google will be willing to listen to the EFF’s suggestions on extending AI tool toggles to the general public is another matter entirely. We reached out to the company to ask, but didn’t hear back. “Our ask is for it to just take the win and make these changes available to everyone,” Mir told The Register in an email. “Reports suggest AI Overviews are hurting Google's own advertising revenue, so walking back these changes with a user setting could recover some losses while tempering the growing backlash to AI Overview.” In other words, Google could have a financial incentive to offer an off switch, provided it decides that’s worth admitting some people think AI Overviews suck. At the end of the day, Mir told us that the only truly effective way to deal with Google and other tech giants shoving AI tools down people’s throats whether they like them or not is to rein in the big players. “The best way to handle Google's influence over search is with effective antitrust enforcement,” Mir said. “In a more fair and competitive environment, Google's decisions would have less weight since users could more easily get the same results from a competitor—some of which have these AI controls already, or lack AI features entirely.” ®</description>
+<enclosure url="https://image.theregister.com/?imageId=258252&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=258252&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks</title>
+<link>https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch</link>
+<guid isPermaLink="false">69fb9906d12eb13eb4ebc31a9852f9218e17d416a8aa0af00409b6ceb136beab</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 16:54:16 +0000</pubDate>
+<description>Here’s how to access it, and why it could spell trouble for Siri AI.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-18-at-11.41.57-AM.png" type="image/png"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-18-at-11.41.57-AM.png" medium="image"/>
+</item>
+<item>
+<title>Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027</title>
+<link>https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop</link>
+<guid isPermaLink="false">bc123b53d5bcd73a47350d6098c2cf7e64a2c30fe8e58d9ca028e29dc57def8a</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 16:33:50 +0000</pubDate>
+<description>You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2277613283.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2277613283.jpg" medium="image"/>
+</item>
+<item>
+<title>Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen</title>
+<link>https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option</link>
+<guid isPermaLink="false">6dbaaf2820c5bc2b81d7cc280a6d299b382d4b08d5134058855d29751701932e</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 16:33:45 +0000</pubDate>
+<description>It looks like Google will sneak one more model release in at the end of 2026, capping off a year of highs and lows for the company's AI efforts. Gemini Helium is Google's new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company's AI ecosystem. Google claims Helium should improve on Hydrogen's capabilities modestly while using fewer tokens, and pricing will remain the same. According to Google, Gemini Helium scores 55 in the Artificial Analysis Intelligence Index, a five-point jump from Hydrogen. Coding tasks are completed up to twice as fast when compared to Hydrogen as well. Google also claims the new model's outputs in high mode are equivalent to xhigh mode in Hydrogen while using fewer tokens. That means you'll save on your usage quota (or API spend) compared to the last lightweight Gemini model. Lighter models tend to get tripped up when a task involves multiple steps and tool calls, but Google says Helium has been optimized specifically for this use case. In the Zapier AutomationBench v1.5 test, Helium reaches 52 percent versus Hydrogen's 44 percent. In the HLE-Diamond multi-domain reasoning test, Helium manages 64.7 percent at xhigh, six points above Hydrogen. Google claims this puts it ahead of all other models in its weight class. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic offers scientists $100 million to find out whether its AI is talking nonsense</title>
+<link>https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779</link>
+<guid isPermaLink="false">47bd10ed057b7e1fdf8b3af3694b37cdce011f29c0bf277d8bde744f6e89169d</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 16:23:46 +0000</pubDate>
+<description>Anthropic is offering scientists up to $100 million to find out whether its AI has made hundreds of scientific discoveries or simply come up with some rather convincing nonsense. The AI biz this week unveiled Claude Conjectures , a collection of several hundred proposed biological discoveries that it wants researchers to investigate in the lab. Among the questions Claude has thrown up are whether sharks owe their famously keen sense of smell to a previously overlooked family of receptors, and whether hummingbirds get by without a type of immune cell found in other land vertebrates. The conjectures are the product of two months of work involving thousands of AI agents and Anthropic's molecular biologists. The agents combed through publicly available genetic and protein data, generating tens of thousands of potential discoveries. Anthropic had its bots scrutinize one another's findings before passing the more promising ideas to its human researchers. The company isn't claiming that everything that made the cut is either correct or original. "Some will undoubtedly prove false; others may already be known to scientists," Anthropic acknowledged. Academics and researchers at nonprofit institutions can apply for an initial $120,000 grant, with up to $20,000 covering indirect costs. They'll also receive $100,000 worth of Claude credits – a handy way for Anthropic to get its wares into more research labs. There's a catch, though: applicants must already have access to Claude through one of the company's eligible paid plans. Anthropic says scientists will be free to conduct their experiments as they see fit and will retain ownership of their findings. It also wants researchers to make their results public within six months, even if they find that Claude was barking up the wrong tree. The company has started testing some of the conjectures in its own lab and claims to have found preliminary evidence supporting four of them. Biology is the latest scientific discipline in which Anthropic is hoping to demonstrate that its models can do more than regurgitate their training data. Last month, an Anthropic researcher claimed to have used Claude to prove the Riemann Hypothesis, a mathematical problem that has eluded researchers for more than 150 years. As The Register noted , the resulting proof ran to the equivalent of 250,000 pages and was anything but easy for humans to digest. Whether Claude's foray into biology yields anything quite so monumental is unanswered. At least there'll be some money for scientists to tell it when it's wrong.®</description>
+<enclosure url="https://image.theregister.com/?imageId=5317783&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317783&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>ChatGPT's voice mode can see now too</title>
+<link>https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too</link>
+<guid isPermaLink="false">9383a271bf03599fbdac5554b6b9e6e9dfb8170b231c20440dc77ccc8c0b8e38</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 16:03:45 +0000</pubDate>
+<description>The feature won't automatically turn on your camera.</description>
+<enclosure url="https://www.engadget.com/img/gallery/chatgpts-voice-mode-can-see-now-too/l-intro-1797609704.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/chatgpts-voice-mode-can-see-now-too/l-intro-1797609704.jpg" medium="image"/>
+</item>
+<item>
+<title>Smartphones have been two-handed devices for years—wide foldables make it official</title>
+<link>https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official</link>
+<guid isPermaLink="false">828f38ae33ef7541f31bf3b108dd2744d40a5f9a05d8d329f22dadf937a39143</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 15:47:52 +0000</pubDate>
+<description>Have you heard? Apple finally invented foldable phones. Joking aside, and ignoring for a moment that foldables have been available for years, Apple's foray into this market will change things—it already has, actually. Samsung released its first wide foldable that apes the iPhone Duo , and it's selling much more briskly than previous Z Folds. Samsung's Z Fold 8 is partially feeding off the Apple aura , but tweaking the form factor noticeably improved the experience. It seems inevitable that we'll see more foldables, and more of them will adopt a wider form factor. After years of smartphones converging on the standard wide-and-tall slab shape, this may take some getting used to. There are some open ergonomic and usability questions around these form factors because technology can change almost overnight, but the human hand doesn't. Going wide Over the past several years, foldable Android phones have standardized around a square form factor when opened. The idea is that you can run two smartphone-optimized apps side-by-side on these devices without experiencing any weird scaling issues. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1.jpg" medium="image"/>
+</item>
+<item>
+<title>When is having two built-in drives better than one for your PC?</title>
+<link>https://www.engadget.com/2344699/when-two-drives-better-than-one-pc</link>
+<guid isPermaLink="false">ca5cc4b0e4ef596f2862745397064927522665dc04cd68157f6ff7e1322b848b</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 15:45:00 +0000</pubDate>
+<description>You don't always need multiple drives in a PC, but there are situations where having more drives is more beneficial than a single large hard drive.</description>
+<enclosure url="https://www.engadget.com/img/gallery/when-is-having-two-built-in-drives-better-than-one-for-your-pc/l-intro-1797234903.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/when-is-having-two-built-in-drives-better-than-one-for-your-pc/l-intro-1797234903.jpg" medium="image"/>
+</item>
+<item>
+<title>Amazon’s latest streaming sticks are over 50 percent off right now</title>
+<link>https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale</link>
+<guid isPermaLink="false">92bf8ea1facb9747b4885726f051469fbc06b9b764562e4c05e888feb784edd1</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 15:21:38 +0000</pubDate>
+<description>Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS , which beats its Black Friday low by $2. The same code drops it to $24.49 (about $46 off) for new customers, putting it roughly on par with its replacement, the Fire TV Stick 4K, which is also on sale at Amazon for $24.99 ($35 off). Amazon Fire TV Stick 4K Plus Where to Buy: $69.99 $24.49 at Woot (with code JINGLEBELLS for new customers) $69.99 $27.99 at Woot (with code JINGLEBELLS for returning customers) With so little separating the two in price, your choice largely depends on your priorities, especially since the newer model isn’t an upgrade in every respect. If you care most about picture and sound quality, the Plus supports Dolby Vision for a wider range of colors and better contrast, along with Dolby Atmos for more immersive sound. It also runs on Amazon’s Android-based Fire OS rather than the newer Vega OS, giving you the flexibility to sideload Android TV apps. Its successor has the edge when it comes to convenience, though, as it can draw power directly from your TV’s USB port instead of requiring a separate power adapter. Its redesigned remote also features a customizable shortcut button, which the discounted older model lacks. Amazon Fire TV Stick 4K (2026) Where to Buy: $59.99 $24.99 at Amazon $59.99 $24.99 at Best Buy $59.99 $24.99 at The Home Depot Otherwise, the two streaming sticks share many core features, including access to popular streaming apps like Netflix, Disney Plus, HBO Max, and Prime Video. Both also support Alexa Plus, so you can ask for movie recommendations based on your mood, search for shows by describing specific scenes, and control compatible smart thermostats, lights, and other devices using your voice. They also support the same excellent Fire TV interface , which organizes content into dedicated tabs for movies, TV shows, live TV, sports, and games, while letting you pin up to 20 apps to the homescreen. Three more Verge -approved deals The Ecobee Smart Thermostat Essential is available from Amazon , Best Buy , and Ecobee for $119.99 ($20 off), which is one of its better prices to date. The budget-friendly smart thermostat can help lower your energy bills by automatically adjusting the temperature based on your schedule. It also features a color touchscreen, works with Google Assistant and Amazon Alexa, and lets you adjust the temperature remotely and track your energy usage in the Ecobee app. The Twelve South PowerBug is on sale at Amazon and Twelve South’s online storefront for $31.99 ($18 off), which is just 50 cents shy of the all-time low we last saw in May. The Qi2 accessory plugs directly into a wall outlet, freeing up counter space while wireles</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>007 First Light is getting a sequel</title>
+<link>https://www.theverge.com/entertainment/1059072/007-first-light-sequel</link>
+<guid isPermaLink="false">78a985cb4048d1083dc3d03669d2ebe883934dfd3d8bbb9d0d405e69d3ff97d8</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 15:18:04 +0000</pubDate>
+<description>Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light , and that development is currently underway. While we don't know anything about the story or gameplay of the new game, the developer notes that it plans to "expand on everything players loved about Bond's first adventure." The news comes at what could be a transformative time for the 007 franchise. While First Light rejuvenated the video game aspect of James Bond, a new era of the films is also underway. Dune director Denis … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>The Snap Specs are a disaster</title>
+<link>https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses</link>
+<guid isPermaLink="false">d2998be2b517b3404a60ba850061adde961fda9b99f1f3c5c40823d77e7cd26b</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 14:39:32 +0000</pubDate>
+<description>This is what the AR future looks like. People will have questions. | Photo: Jared Soares / The Verge In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. A moment later, a glowing virtual dartboard appeared in my view, hovering in the middle of my living room. The Lens prompted me to place the dartboard on a wall. I looked around, still able to see my actual environment through the Specs' AR lenses, found an empty wall, and pinched my thumb and index finger to place the board. It stuck, a digital object … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>The first live-action Zelda movie footage is coming next week</title>
+<link>https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date</link>
+<guid isPermaLink="false">ecface114b8dc26f237b90d5c6bb63d88a8d8613c06052b26de237d420eb7f97</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 14:21:39 +0000</pubDate>
+<description>Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie . The company says that the stream "will feature footage from the film, giving a first look at the world of The Legend of Zelda brought to life in a live-action film." Whether that's in the form of a trailer or a clip from the movie is unclear, but the Direct will air on December 22nd at 9AM ET. The news comes soon after a big moment for the franchise, with Nintendo launching a remake of The Legend of Zelda: Ocarina of Time … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Leaked specs reveal a better processor and battery life for the Google Pixel 11a</title>
+<link>https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak</link>
+<guid isPermaLink="false">3bbb431df6768a53f9ecac998a284d2a75531ad1709afeb0002062bfff8eff65</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 14:18:28 +0000</pubDate>
+<description>An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority . The most notable upgrade is that the 11A will use the Tensor G6 chipset first introduced with the Google Pixel 11 series earlier this year , and will skip the Tensor G5 that debuted over a year ago. The Pixel 10A debuted last February with the same Tensor G4 chipset found in its predecessor and overall the phone didn't feel like much of an upgrade over … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Silksong’s first expansion feels like a grand pirate adventure</title>
+<link>https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review</link>
+<guid isPermaLink="false">68a4127689e19081c6a4daf0fdc90097f910a2896a50f5b70416d1c70aec6bcb</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+<description>Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong , developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green swamp. Team Cherry had its work cut out for it in adding a new area that stood up to everything in the rest of the game. But Sea of Sorrow adds a new nautical-themed zone and sends Hornet on a thrilling quest filled with mysterious locales to explore and ferocious pirates trying to cut you down. Sea of Sorrow be … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence</title>
+<link>https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence</link>
+<guid isPermaLink="false">c4901ad6399a394999091a3b6ece851b68c4d226469f0b93d345e107799e9d87</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 13:33:53 +0000</pubDate>
+<description>They didn't see everything, your honor.</description>
+<enclosure url="https://www.engadget.com/img/gallery/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/l-intro-1797600750.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/l-intro-1797600750.jpg" medium="image"/>
+</item>
+<item>
+<title>Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover</title>
+<link>https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696</link>
+<guid isPermaLink="false">c18545a35493e13d9fb06a7b00ee843ef5b5970638c50a11c448b11ba3321612</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 13:29:00 +0000</pubDate>
+<description>Qualcomm is delivering some decidedly un-festive news to staff in its datacenter business, confirming job cuts exactly a year after completing its $2.4 billion acquisition of Alphawave Semi. In a filing with the London Stock Exchange (LSE) on Friday , the US chipmaker said it expects around 5 percent of former Alphawave employees who now work in its datacenter unit to lose their jobs as part of a company-wide headcount reduction. The announcement was issued by Qualcomm and its acquisition subsidiary, Aqua Acquisition Sub LLC. "These further headcount reductions do not impact Qualcomm's and Bidco's fundamental rationale for the Acquisition," the filing states. The cuts mark a change of tune for Qualcomm, which previously said it did not anticipate material reductions in Alphawave's headcount beyond some potential trimming of corporate and administrative functions associated with the company's delisting from the LSE. Qualcomm hasn't said how many jobs are at risk globally, or how many affected Alphawave staff are based in the UK. We've asked the chipmaker for more details. News of Qualcomm's wider redundancy plans first surfaced in October, when Reuters obtained an internal memo from CEO Cristiano Amon outlining plans for a "performance-focused reduction" following the company's annual employee reviews. Qualcomm is already preparing to shed more than 500 jobs in California. According to filings with the state's Employment Development Department, the chipmaker plans to cut 442 jobs in San Diego and another 75 in Santa Clara County, with most of the layoffs due to take effect on January 12. The layoffs at Alphawave are particularly noteworthy given how much Qualcomm has staked on its expansion beyond smartphones. The chipmaker announced its bid for Alphawave in June last year , shortly after confirming it was getting back into the datacenter silicon game. Qualcomm had abandoned its previous effort to crack the server processor market in 2018. Alphawave specializes in high-speed wired connectivity technologies, including custom silicon and chiplets, which Qualcomm sees as complementary to its Oryon CPUs and Hexagon neural processing units. When Qualcomm wrapped up the acquisition last December, a quarter ahead of schedule, it put Alphawave co-founder and CEO Tony Pialis in charge of its datacenter operations. Meanwhile, Qualcomm's bread-and-butter smartphone business is having a tougher time. Soaring memory prices are denting demand for consumer electronics, while Apple is increasingly ditching Qualcomm's modems in favor of its own silicon. That makes the timing of the cuts all the more curious, given Qualcomm spent $2.4 billion just a year ago to bolster the very business in which it's now shedding some staff. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=227772&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=227772&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>How to adjust the onscreen keyboard on your iPad</title>
+<link>https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad</link>
+<guid isPermaLink="false">d39c37598993f62df4658c9a97c3b2c0b073be86c938191a41eaa1bb17b92c8a</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 13:15:00 +0000</pubDate>
+<description>The iPad's on-screen keyboard should work fine out of the box for most users, but Apple offers a few ways to tweak it to suit different users' needs.</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-to-adjust-the-onscreen-keyboard-on-your-ipad/l-intro-1797219399.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-to-adjust-the-onscreen-keyboard-on-your-ipad/l-intro-1797219399.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
+<guid isPermaLink="false">7d4d9ecdf3e686847ec4d8d333e430460c1f67e3641cd817dddd2d6775c25222</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
+<description>Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of "thousands of Claude agents" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given "high-level guidance" to search for "anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Foldable phones finally went mainstream in 2026</title>
+<link>https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026</link>
+<guid isPermaLink="false">fb56f0b64796299fbc3350933709857676dba239e7496dce1189613e2c899d98</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<description>2026 has been a banner year for big, book-style foldable phones.</description>
+<enclosure url="https://www.engadget.com/img/gallery/foldable-phones-finally-went-mainstream-in-2026/l-intro-1797279809.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/foldable-phones-finally-went-mainstream-in-2026/l-intro-1797279809.jpg" medium="image"/>
+</item>
+<item>
+<title>'Techflation' will swallow much of next year's IT budget increases</title>
+<link>https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619</link>
+<guid isPermaLink="false">e7391ce1c6b614a49d2fc59631fe0582f784c573a73bc795e33ce042fa0763d6</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 12:29:00 +0000</pubDate>
+<description>Companies are planning bigger technology budgets for 2027, but higher prices will absorb a substantial share of the increase before they buy any additional capability, according to IDC. The analyst's Future Enterprise Resiliency and Spending Outlook survey found that 59 percent of enterprises plan significantly higher budgets. Among those organizations, about 40 percent of the extra spending is attributable to higher hardware, software, and cloud prices. Across all enterprises surveyed, the average planned increase over expected 2026 spending was 20 percent. IDC calls this pressure "techflation." Reg readers will be all too aware that prices for various IT essentials have been on a steep escalator over the past year or so as the AI infrastructure boom fuels demand for high-performance compute and squeezes component supplies. Average server selling prices rose 51 percent in the third quarter of 2026, compared with a year ago, for example. IDC reported in early December that average selling prices for Windows laptops sold through North American distributors were up 60 percent year on year over the preceding four weeks. Even plain old rotating hard disk drives are in such demand for AI applications that smaller cloud operators like Backblaze report they cannot get hold of particular models as hyperscaler demand constrains availability. Cloud operators face the same pressures. TrendForce predicted in August that major providers' capital expenditure would rise 98 percent in 2026, driven by infrastructure expansion and higher memory prices. It projected that DRAM and NAND would account for 47 percent of total capex in 2026 and 68 percent in 2027, potentially adding pressure to cloud service pricing. Memory chipmaker Micron just this week said it expects memory prices to keep rising in 2027 , and that the supply of DRAM and NAND will be even tighter than it was in 2026. With this in mind, IDC advises that enterprises should plan for techflation, the sustained rise in technology costs, separately from their investment in new capabilities. "Budget growth is not the same as buying power," said Rick Villars, IDC's group vice president for technology and AI investment outlook. "Tech leaders should separate the share of 2027 growth that goes to higher prices from the share that funds new capability and hold AI proposals to measurable milestones and multiyear commitments that give them greater cost certainty." For suppliers, the lesson is that they can expect their customers to have larger budgets, but this will likely come with closer scrutiny of what those dollars deliver, IDC says. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=5242833&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5242833&amp;width=1280" medium="image"/>
+</item>
+<item>
 <title>Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?</title>
 <link>https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis</link>
 <guid isPermaLink="false">d7a9fa2c33f2e5a1c4bda3458c8e49e317316bb92a7e4c6c7725eed1e87e02d9</guid>
@@ -46,6 +343,17 @@
 <description>TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers . The company says its name change reflects its "long-term commitment to the United States," alongside reaffirming existing commitments to invest $1 billion into US research and development and establish domestic hardware production in partnership with US manufacturer Key Tronic. The rebrand aims to convince lawmakers that its TP-Link Systems (now Arqorem) business, based in Irvine, California, is totally separate from the Chinese TP-Link Technologies it separated from in 2024 . According to Ar … Read the full story at The Verge.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Three UK councils suffer disruption amid suspected NemesIIS fallout</title>
+<link>https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639</link>
+<guid isPermaLink="false">74e495840a7e73fada8cee5a83f94f016eaf5b90f1a4d2ff2bdee3c6c9068982</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:45:00 +0000</pubDate>
+<description>Three neighboring Cambridgeshire councils have spent more than a week with disrupted online services after taking systems offline in response to what they describe as a Microsoft cybersecurity incident. Huntingdonshire, South Cambridgeshire, and Cambridge City councils began reporting problems on December 10, and while al three say no personal data was breached, benefits, council tax, planning and housing services were affected. Only South Cambridgeshire District Council has restored all systems, per a Thursday update , although it warned there may still be delays in council representatives responding to queries, owing to a week-long backlog caused by the downtime. Cambridge City Council is still working to restore services including housing repairs, tenancies, leaseholds, and land charges. Huntingdonshire District Council said work is ongoing to restore services related to benefits, business rates systems, and council tax. The disruption has also affected council meetings, which have been pushed back several days. Payment facilities remained operational throughout the week of downtime, both for payments made to the council and those made to residents, although many other council processes were offline. Bin collections were also unaffected in all three council areas. The councils have not publicly identified the vulnerability involved. Notices on their procurement portals reference security updates addressing NemesIIS (CVE-2026-142748) and two other IIS flaws, CVE-2026-105519 and CVE-2026-145705, but those notices do not establish whether the vulnerabilities were exploited against council systems. Offering greater certainty, the e-tendering and procurement portals for all three councils are currently displaying large banners indicating that recent security updates address NemesIIS, as well as two other IIS vulnerabilities, CVE-2026-105519 and CVE-2026-145705. Despite only being disclosed as recently as December 8, NemesIIS already looks set to be one of the more memorable vulnerabilities of the year. NemesIIS was being exploited at scale within hours of disclosure . Attackers subsequently used it to deploy ransomware, while a self-propagating worm automated attacks on vulnerable servers. Bigger and better-resourced organizations have been affected by these exploits, including cybersecurity company Trend Micro and the US Department of Justice . ®</description>
+<enclosure url="https://image.theregister.com/?imageId=246570&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=246570&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>Anthropic puts up $100 million for scientists to test possible AI biology discoveries</title>
@@ -142,7 +450,7 @@
 <source>The Register</source>
 <category>technology</category>
 <pubDate>Fri, 18 Dec 2026 06:11:16 +0000</pubDate>
-<description>VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in the company’s flagship ESX hypervisor and Cloud Foundation suite, plus the Workstation and Fusion desktop hypervisors. It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host. The culprit is a virtual SVGA device, and the flaw is only present in VMs that have 3D graphics enabled. If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host. VMware has updated its software to address the issues. If it’s not possible to install that new code – VMware acknowledges that the pre-holiday timing of its advisory is “not optimal” – users can disable 3D graphics in a VM. VMware warns that doing so “requires a guest operating system reboot for every virtual machine that has 3D graphics enabled.” CVE-2026-149557 only effects Workstation and Fusion. It’s also a 9.3-rated a heap-overflow vulnerability that can facilitate to executing code on the host. The vulnerability is in the Plan 9 Filesystem Protocol, which enables communication between guest and host and is disabled by default. CVE-2026-149558 also earned a 9.3 rating and only impacts Workstation and Fusion. It’s an easier one to handle as it is only present in the VMXNET3 virtual network adapter. No other vNIC has the problem. Also on Thursday, VMware addressed CVE-2026-126533, a 9.9-rated Kubernetes flaw present in its vSphere Supervisor, Data Services Manager, vSphere Kubernetes, Cloud Foundation, vSphere Foundation and VMware Telco Cloud Platform products. The flaw is present in Kubernetes' kube-controller-manager and k8s.io/client-go tools, which expose the garbage collector's privileged service account and grant cluster-wide access across every namespace of an affected cluster and of any Kubernetes clusters it manages. VMware’s products aren’t immune to that, so the Broadcom business unit has recommended mitigation strategies that we can’t see as Virtzilla’s knowledge base articles are only accessible to those with appropriate product licenses. The Kubernetes project advises upgrading to patched versions of kube-controller-manager and k8s.io/client-go v0.37.4. At a guess, VMware offers the same advice, with some details on how to do the upgrade for its products. ®</description>
+<description>VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in the company’s flagship ESX hypervisor and Cloud Foundation suite, plus the Workstation and Fusion desktop hypervisors. It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host. The culprit is a virtual SVGA device, and the flaw is only present in VMs that have 3D graphics enabled. If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host. VMware has updated its software to address the issues. If it’s not possible to install that new code – VMware acknowledges that the pre-holiday timing of its advisory is “not optimal” – users can disable 3D graphics in a VM. VMware warns that doing so “requires a guest operating system reboot for every virtual machine that has 3D graphics enabled.” CVE-2026-149557 affects only Workstation and Fusion. It’s also a 9.3-rated heap-overflow vulnerability that can allow attackers to execute code on the host. The vulnerability is in the Plan 9 Filesystem Protocol, which enables communication between guest and host and is disabled by default. CVE-2026-149558 also earned a 9.3 rating and only impacts Workstation and Fusion. It’s an easier one to handle as it is only present in the VMXNET3 virtual network adapter. No other vNIC has the problem. Also on Thursday, VMware addressed CVE-2026-126533, a 9.9-rated Kubernetes flaw present in its vSphere Supervisor, Data Services Manager, vSphere Kubernetes, Cloud Foundation, vSphere Foundation and VMware Telco Cloud Platform products. The flaw is present in Kubernetes' kube-controller-manager and k8s.io/client-go tools, which expose the garbage collector's privileged service account and grant cluster-wide access across every namespace of an affected cluster and of any Kubernetes clusters it manages. VMware’s products aren’t immune to that, so the Broadcom business unit has recommended mitigation strategies that we can’t see as Virtzilla’s knowledge base articles are only accessible to those with appropriate product licenses. The Kubernetes project advises upgrading to patched versions of kube-controller-manager and k8s.io/client-go v0.37.4. At a guess, VMware offers the same advice, with some details on how to do the upgrade for its products. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=5305212&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5305212&amp;width=1280" medium="image"/>
 </item>
@@ -167,17 +475,6 @@
 <description>Memory-maker Micron has good news and bad news, depending on who you are. If you’re an investor, the news is mostly good – more on that later – because the company just posted $63.6 billion in revenue for Q1 FY27, a 366 percent leap from last year’s $13.6 billion. Gross margin was up 611 percent to a whopping $55.15 billion and net income came in at $47.2 billion, a 758 percent jump. If you’re a memory buyer, the news is not so nice. CEO Sanjay Mehrotra said the supply of DRAM will be even tighter in 2027 than it was in 2026. NAND will continue to be as hard to come by as it was this year. If you want to buy high-bandwidth memory from Micron next year and haven’t already done a deal, fuhgeddaboudit. The company has already found buyers for all the chips it will make at “significantly higher” prices than it charged last year. Micron signs Strategic Customer Agreements (SCAs) with its biggest buyers, and those agreements and other contracts account for 80 percent of its output. Mehrotra said the company’s latest SCAs “have even higher floors and ceilings,” meaning Micron will charge even higher prices for its products. That will continue into 2028, as the CEO said “about half” of Micron’s output in that year is already pre-sold to thanks to SCAs and other commitments. “This is really extremely strong demand, and yet the industry just remains totally undersupplied. Demand is much higher than supply.” Mehrotra sees no end in sight to memory price and supply pain. “We do not see when in the future supply catches up with demand,” he said on the company’s earnings call. “It is all supply constrained.” “Even when new clean rooms start coming online, it takes several quarters before you are getting full output. They ramp up gradually, and industry is severely short of clean room space, and that is what is leading to the shortage in the industry.” When new clean rooms do come online, they’re used to create the HBM needed for AI hardware, not the memory needed in servers, PCs, or smartphones. “HBM is growing fast across all customers, and HBM demand just continues to go up,” he said. Demand for smartphone memory is showing signs of recovery. Chief operating officer Manish Bhatia said Micron saw “declines here in the high teens across 2026, especially in the second half of the year.” He thinks that trend will continue in the first half of 2027, before returning to modest growth in 2027. Slow smartphone sales mean manufacturers won’t need to buy memory for a while, he said. The company predicted Q2 revenue will come in at $68 billion, plus or minus $1.5 billion. That’s a record but represents slower growth than company has recently experienced. Expenses for the next quarter will rise by $3 billion due to “higher incentive compensation and R&amp;D program activity.” The combination of slower growth, low smartphone demand and higher costs may be why Micron shares slid seven percent in after-hours trading. AI paying for itself Another piece of welcome news from the</description>
 <enclosure url="https://image.theregister.com/?imageId=4093671&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=4093671&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Meta’s massive AI data center is putting Congress’ new permitting law to the test</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</link>
-<guid isPermaLink="false">9f85da13e9371d8e1530c39da6fd764b10c9358ad47bfdc58e48654ee8572683</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 02:01:55 +0000</pubDate>
-<description>To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'</title>
@@ -246,17 +543,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317083&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries</title>
-<link>https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon</link>
-<guid isPermaLink="false">91969b34ea7fca898fd21209413b4bf354d61c6a8b5ea85e97e30c279ac06519</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 23:52:44 +0000</pubDate>
-<description>The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate "last mile deliveries" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels , website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani , who's expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party c … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Cisco inferno: 10.0-rated firewall flaw already under attack</title>
 <link>https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544</link>
 <guid isPermaLink="false">1d1c9d2bb7dbffcd59e205e08095c844edec7c0f17bf0bc87165240e4e2eb49d</guid>
@@ -277,28 +563,6 @@
 <description>The vehicle will be the first US-made Audi (whenever it actually goes to production).</description>
 <enclosure url="https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg" medium="image"/>
-</item>
-<item>
-<title>Dreame drops out of CES 2027 amid signs of financial trouble</title>
-<link>https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble</link>
-<guid isPermaLink="false">12dee5560a34cf2c0e9e8872ae458949eb260b4e1c132433bcc28b01ea46750b</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 23:05:35 +0000</pubDate>
-<description>Dreame’s booth at the IFA tech trade show in Berlin, Germany. The company will not appear at the CES tech show in Las Vegas this year. | Photo by Jennifer Pattison Tuohy / The Verge At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations , confirmed it has pulled out of the show, despite publicizing its attendance as recently as last week. The Chinese company's absence has apparently triggered a scramble to reorganize the show floor at the Las Vegas Convention Center's Central Hall, where Dreame had planned to occupy a massive booth. "Based on our annual product and marketing plans, we have adjusted our participation plans for CES … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Netflix will stream the World Cup in 2030 and 2034</title>
-<link>https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034</link>
-<guid isPermaLink="false">ddd84a515280649b2e06aed690d80ecc9649ebad0a9dfc64341b05b953391184</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 23:04:20 +0000</pubDate>
-<description>Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on all subscription tiers. Netflix will host "full live coverage of the tournaments, including pre-match, halftime and post-game shows, along with original programming celebrating the players, teams, stories and cultures that make the FIFA World Cup a global phenomenon." Netflix will also offer free in-person watch parties to make the events "widely avail … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Inception joins the ARTEX hacking party</title>
@@ -334,28 +598,6 @@
 <media:content url="https://image.theregister.com/?imageId=249321&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Googlebooks are getting a new Apps Lab for running Linux apps</title>
-<link>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</link>
-<guid isPermaLink="false">638de0d7619431d1189efe5d2279dea9d4fbb015545bbbd9a76ec5023235a211</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 22:00:03 +0000</pubDate>
-<description>Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab offers an alternative to that, with several much-needed features, including support for hardware GPU acceleration, Files app integration, clipboard integration for text and images, drag-and-drop between Android and Linux apps, webcam support up to 1080p, audio and microphone support, screen sharing, printing, and browser link han … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Congress found a guy they’re madder at than Jensen Huang</title>
-<link>https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing</link>
-<guid isPermaLink="false">67e19ec4d6aafe2d62bbe0a5beb13fe44b7e19ecefbbc80d8164acdf1d7c092c</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 21:56:23 +0000</pubDate>
-<description>Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy . But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the "kiddie table" in President Donald Trump's cabinet. Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang , who admitted to an affair with Alice Huang (no relation), a woman suspect … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>OpenAI reportedly delays smart speaker as it mulls potential business use</title>
 <link>https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use</link>
 <guid isPermaLink="false">fcf327afe5310e748f98a1d41493432c66f5c7b94a5d50bba22fe68cc3e79130</guid>
@@ -387,17 +629,6 @@
 <description>Anna’s Archive, an infamous search engine for downloading copyrighted books without paying for them, has gone offline, possibly for good. But a replacement may rise to take its place. Instead of returning a search interface for books, scientific papers, and other documents, one of the latest Anna’s Archive URLs now returns a message indicating that, while the anonymous team of volunteers who operate the archive say they’re fine, the archive itself is likely done for. “Due to what appears to be an enforcement action, we are locked out of our servers,” the team said. They also noted that they’re locked out of most of their donations, so they can’t issue refunds. “This will likely be the end of Anna's Archive.” Anna’s Archive was spun up in 2022 after police busted Z-Library , another online “shadow library” that made copyrighted material available for free. As an aggregator for other shadow libraries, Anna’s Archive has become increasingly notorious in recent years for its role in lawsuits over the copyrighted digital content that frontier AI labs have downloaded to train their models. The archive has maintained a number of mirrors over the years as it’s been chased from jurisdiction to jurisdiction over copyright infringement. The team has maintained that their search domains don’t actually host copyrighted books, academic papers, or other media: Just metadata that points the way to them. That position hasn’t saved it from legal trouble. The hacktivists behind Anna’s Archive claimed in late 2025 to have scraped some 300 terabytes of music and metadata from Spotify, including around 86 million tracks, after discovering a way to do it at scale. The heist of millions of songs from Spotify landed Anna’s Archive in the legal hot seat, with Spotify and the big three record companies suing it over copyright infringement, breach of contract, and violations of the Digital Millennium Copyright Act, winning a $322 million default judgment . It’s not clear whether the shutdown and the crew’s loss of access to its servers and most of its donations are tied to this court case, but in classic internet data vigilante style, the crew has vowed to figure out how to keep the archive it built from vanishing entirely. “Our data has for the most part been backed up by volunteers and a small number of companies,” the Anna’s Archive crew wrote. “We have a small amount of savings, which we will deploy towards long-term preservation.” The team also provided the public PGP key for the eponymous “Anna” behind the archive so future messages purporting to be official can be authenticated. The crew linked to the last full Git tree of the site’s source code and asked anyone rehosting its code or data not to use the Anna’s Archive name. “With our last bits of time and money, our volunteer team is dedicated to ensuring this effort won't go to waste,” the Anna’s Archive team said. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=231226&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=231226&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>I’ve tested many Switch 2 controllers, and these are the best</title>
-<link>https://www.theverge.com/tech/791574/best-switch-2-controllers</link>
-<guid isPermaLink="false">561f0ce88a436fecad404e11d3f87104c0d6764ef2dbb537f8d10db269869955</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
-<description>If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller , for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling rumble and a slick design. It’s not perfect, but it’s otherwise the total package in terms of features. But it’d be a disservice to you to call it a day there. There are several third-party models that are cheaper, yet don’t make many compromises in terms of features. I’ve spent time testing a handful of these gamepads, and there’s a small batch of models that I think will satisfy most people, with a range of styles, prices, and features. Almost every controller I’ve included in this guide is compatible with both the Switch 2 and the original Switch (all of them can remotely wake the Switch 2), as well as PC. Each offering also includes better, longer-lasting joystick technology than you’ll get with Nintendo’s flagship controller; the Switch 2 Pro Controller’s potentiometer-based joysticks are prone to degradation over time, after all, but our picks include either Hall effect or TMR joysticks. I’ve highlighted any controller-specific perks in the blurbs below. The best Switch 2 controller for most people EasySMX S10 Score: 8 Pros Cons TMR joysticks amiibo support Great rumble Clicky buttons are divisive Where to Buy: $59.99 $45.99 at Amazon (black) $59.99 at EasySMX $59.99 $42.99 at Amazon (white / blue) Supported platforms: Nintendo Switch 2, Nintendo Switch, PC, Steam Deck, mobile / Connectivity: Bluetooth, wired / Connector type: USB-C / Mappable rear buttons: Yes, two / App customization: No / Rumble: Yes, HD / NFC: Yes / Motion: Yes / Power: Built-in rechargeable 1,200mAh battery / Console wake-up: Yes / Native Switch 2 OS support: No The EasySMX S10 is nearly as capable and comfortable as the Switch 2 Pro Controller, but it’s $30 cheaper at $59.99 (sometimes even less). It’s full of surprises, too, including the best adaptation of Nintendo’s HD rumble that I’ve felt in a third-party controller. It’s among the several options that can remotely wake the Switch 2 from sleep mode via Bluetooth. Lastly, it includes amiibo support. However, the S10 isn’t a Switch 2 Pro copycat; it’s much grippier, both around the grips and on its stick caps. Button presses and trigger pulls feel different from most other controllers, too, with a softer press and shorter travel, which is likely to be the most divisive aspect of the S10. One of my favorite aspects of the S10’s design is its swappable eight-way (circular) D-pad, making diagonal attacks in Hollow Knight: Silksong considerably easier to execute than with a four-way D-pad. If I could change one thing about the S10, it’d be the system-level buttons (screenshot, GameChat, and home). They’re crammed awkwardly just below the D-pad and right stick. Sadly, EasySMX didn’t improve upon the button layou</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Here are Apple's 2026 top free iPhone apps in the US</title>
@@ -631,39 +862,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/unusedhero.jpg" medium="image"/>
 </item>
 <item>
-<title>Spotify will let you stream imported audio files on other devices</title>
-<link>https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices</link>
-<guid isPermaLink="false">f59bd943257c0a103c78f20cdfd6aaee018a0d3b5b705c8593475305bd308973</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 16:14:32 +0000</pubDate>
-<description>Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.</description>
-<enclosure url="https://www.engadget.com/img/gallery/spotify-will-let-you-stream-imported-audio-files-on-other-devices/l-intro-1797523938.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/spotify-will-let-you-stream-imported-audio-files-on-other-devices/l-intro-1797523938.jpg" medium="image"/>
-</item>
-<item>
-<title>Meta Quest headsets are getting more 3D movies from Peacock</title>
-<link>https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock</link>
-<guid isPermaLink="false">70ff6d714d25b407bd0c368ed082bd308a372e433f675189bd465a7294b53758</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-<description>Peacock is bringing more 3D movies, including Jurassic Park, the Kung Fu Panda series and the Shrek films, to the Meta Quest.</description>
-<enclosure url="https://www.engadget.com/img/gallery/meta-quest-headsets-are-getting-more-3d-movies-from-peacock/l-intro-1797466140.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/meta-quest-headsets-are-getting-more-3d-movies-from-peacock/l-intro-1797466140.jpg" medium="image"/>
-</item>
-<item>
-<title>LinkedIn teams up with Spotify so you can tag books and podcasts that have influenced you</title>
-<link>https://www.engadget.com/2348772/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you</link>
-<guid isPermaLink="false">fa39b626ca3cef3fb325f0a46b3aecdc43eaa4c9bc885fa441b4bb33c33b628d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-<description>The platform is also revamping recommendations.</description>
-<enclosure url="https://www.engadget.com/img/gallery/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/l-intro-1797461956.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/l-intro-1797461956.jpg" medium="image"/>
-</item>
-<item>
 <title>Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies</title>
 <link>https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps</link>
 <guid isPermaLink="false">c3de372bef94ee225d98a58a49e1a230a068f0dacf4990ed64033ddc0692b5b7</guid>
@@ -686,17 +884,6 @@
 <media:content url="https://image.theregister.com/?imageId=5316788&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason</title>
-<link>https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason</link>
-<guid isPermaLink="false">cc29a2a10f34a79e811f996f215eaeabbefda667a29752de407543722529be41</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 15:52:20 +0000</pubDate>
-<description>Because gamers really need AI tips on demand.</description>
-<enclosure url="https://www.engadget.com/img/gallery/lgs-new-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/l-intro-1797522696.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/lgs-new-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/l-intro-1797522696.jpg" medium="image"/>
-</item>
-<item>
 <title>US Justice Department caught up in AI-powered NemesIIS hacking spree</title>
 <link>https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290</link>
 <guid isPermaLink="false">7409d955fe8799e9b706d17a073aee383776138ff7a885f33cb6fad6b2f0262f</guid>
@@ -706,17 +893,6 @@
 <description>The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register : "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in . Researchers at Palo Alto Networks' Un</description>
 <enclosure url="https://image.theregister.com/?imageId=5317293&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317293&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Google restricts how many Search results logged-out users can see on desktop</title>
-<link>https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop</link>
-<guid isPermaLink="false">944fdfa11dafbd78baa38b65750df2d9458d79dcdb7afa0db39955f086e28d7e</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 14:59:04 +0000</pubDate>
-<description>You may only see 30 search results for your query unless you're signed in to a Google Account.</description>
-<enclosure url="https://www.engadget.com/img/gallery/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/l-intro-1797519482.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/l-intro-1797519482.jpg" medium="image"/>
 </item>
 <item>
 <title>Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January</title>
@@ -750,17 +926,6 @@
 <description>Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers – no new hardware required.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/76061c0c-c1f9-4e22-812e-6338ee090bf6.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/76061c0c-c1f9-4e22-812e-6338ee090bf6.jpg" medium="image"/>
-</item>
-<item>
-<title>The new Apple products and services you can expect in 2027</title>
-<link>https://www.engadget.com/2348841/apple-new-products-services-2027</link>
-<guid isPermaLink="false">c74ed8d39d993e4c89768999887f894ebfe4c14da3aef236262097ff0f0cab98</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 13:15:00 +0000</pubDate>
-<description>In 2026, Apple released its first foldable iPhone, debuted Siri AI and brought OLED to the iPad Mini, among others. Next year looks like it'll be even bigger.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-new-apple-products-and-services-you-can-expect-in-2027/l-intro-1797474807.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-new-apple-products-and-services-you-can-expect-in-2027/l-intro-1797474807.jpg" medium="image"/>
 </item>
 <item>
 <title>Google coughs up $1B payout after switching Gemini on for kids</title>
@@ -928,28 +1093,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg" medium="image"/>
 </item>
 <item>
-<title>LG TV firmware suggests performance tuned for reviews site, not real-life content</title>
-<link>https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content</link>
-<guid isPermaLink="false">6260e0470feeb504ab8369fd5b540027892361de99694d58c0f9565fefd83fa0</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 19:46:55 +0000</pubDate>
-<description>Reviews site RTINGS recently uncovered references to its benchmarks within some TVs’ firmware, raising questions about whether manufacturers are tweaking code to make their devices perform better on the site's tests without actually improving real-world performance. In a video this week , RTINGS noted that its members had previously complained about TV judder, especially with content filmed at 25 frames per second (fps). Such content usually plays with uneven frame timing, since most TVs run at refresh rates that are a multiple of 60 Hz, which is not evenly divisible by 25. That means TVs display some frames longer than others, resulting in judder that makes video look jerky. RTINGS noted that judder test results among TVs that it has tested have improved since 2024. But after finding mention of RTINGS in Samsung TVs’ firmware, the publication questioned if these companies “actually fixed the problem or just figured out how to pass our test,” per the video’s host. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01.jpg" medium="image"/>
-</item>
-<item>
-<title>Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools</title>
-<link>https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war</link>
-<guid isPermaLink="false">edf02c61e79383a2cf110fee9d82d1682ba0ad4f1bdf88d3c4f9144bd2bfd8b2</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 18:47:34 +0000</pubDate>
-<description>A shadowy operation trying to recruit foreign nationals to fight for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Facebook and Instagram. This revelation comes as Russia attempts to replenish its military ranks while experiencing record battlefield casualties during Russian President Vladimir Putin’s invasion of Ukraine . The Russian recruitment campaign was revealed in several posts by Anthropic , OpenAI , and Meta , with each US tech company explaining how it subsequently disrupted the Russian recruiters’ use of their respective AI and social media tools. The Russian recruiters The Russian campaign originated from a supposed software company registered in Moscow that acted as a front for “recruiting economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador,” according to the Anthropic blog post published on December 15, 2026. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad.jpg" medium="image"/>
-</item>
-<item>
 <title>Critical Fortinet authentication bypass flaw under attack</title>
 <link>https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115</link>
 <guid isPermaLink="false">fc2de2a9020407fb596d88f6631bfe927e317214968c9504b4fc096aae5ef47d</guid>
@@ -970,17 +1113,6 @@
 <description>California cops have busted a cargo heist that seems like it came straight out of Grand Theft Auto, but rather than cars, the booty here is an estimated $200 million-plus worth of Nvidia chips. Police in Fontana, California, west of San Bernardino, posted on X Tuesday that they had recovered the aforementioned Nvidia chips in a series of busts that began on December 9, when police in nearby Ontario located a stolen tractor-trailer fleeing on the freeway. After the vehicle pulled over, officers identified 25-year-old Amrinder Singh and recovered the stolen tractor, trailer, and cargo. It didn't take long for officers, with assistance from the Inland Empire Cargo Theft Task Force, to develop leads on a pair of vehicles suspected of tailing the stolen semi. Investigators also identified a second stolen trailer, which was subsequently recovered in Palmdale. Officers eventually located both suspected vehicles and arrested 36-year-old Partap Rana Bhanu, with the recovered Nvidia chips having a combined estimated retail value exceeding $200 million. According to the police statement, the investigation is ongoing, and police believe additional individuals may be involved. That was echoed by Fontana PD Sergeant Nathan Weiske, who spoke to local news outlet ABC 7 about the investigation. “Based on what they observed from their investigation, they believe it to be a sophisticated criminal syndicate that was involved,” Weiske said of investigators on the case. “They were able to work through those investigative leads to find all the suspects and were able to successfully secure those two stolen loads and then prevent a third load from being stolen.” The corridor between Los Angeles and San Bernardino is a well-known hotspot for cargo theft, hence the existence of the task force. According to ABC 7, this bust dwarfs the task force’s previous high-value cargo recoveries. This isn’t the first time a load of Nvidia hardware has been stolen in a cargo heist, with a similar incident occurring in August involving a shipment from the California city of Oakland. Police in that case reported that six pallets of Nvidia hardware, totaling around $11.4 million, left Oakland on their way to Texas before investigators lost track of the truck in – surprise, surprise – San Bernardino County. The Oakland heist remains under investigation, and officials in this latest Nvidia cargo theft case haven’t said whether the incidents are related. Nvidia has promised to crack down on chip smuggling to China and elsewhere by requiring overseas neocloud providers to deploy its Fleet Intelligence service to verify the identity and location of their hardware for US export control audits. Given these chips were stolen within the US, it’s not clear whether that’d really apply in this case. Police haven’t said where the stolen chip shipments were headed either and didn’t answer our questions for this story. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=5317112&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317112&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Google’s hard stance on AI search in schools just cost it $1 billion</title>
-<link>https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools</link>
-<guid isPermaLink="false">67bf134bd7d8d1f6c1157cb904128ca9f55389ba58434ddde7279b493537acd3</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 17:49:10 +0000</pubDate>
-<description>On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children's data. An FTC official told Reuters that the settlement also represents a big win for parents who objected to Google's initial plan to offer no way to disable AI features when kids use its search tools at school. Amid calls for AI moratoriums in public schools in major cities, Google insisted that the inclusion of the features was “non-negotiable,” but the FTC deal forced a reversal. Google will now “let parents and schools use its online search engine without AI mode,” Reuters reported. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win.jpeg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win.jpeg" medium="image"/>
 </item>
 <item>
 <title>Want to run lightweight local AI? This Linux distro requires no GPU</title>
@@ -1038,17 +1170,6 @@
 <media:content url="https://image.theregister.com/?imageId=233161&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>China says Donald Trump and Xi Jinping agreed to "cooperate" on chips</title>
-<link>https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips</link>
-<guid isPermaLink="false">2879cf6a3d3a5d6f6b92d74b15732862dd416a2485c0416eebdb735b8fcac9da</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 15:14:56 +0000</pubDate>
-<description>Xi Jinping and Donald Trump have agreed to cooperate on semiconductors after meeting at the G20 summit in Miami, according to Chinese state media, despite US efforts to tighten controls over chip exports to China in the wake of the Nvidia scandal. At a private dinner with Xi on Tuesday at the end of the G20 leaders’ meeting, Trump offered to export more chips to China, news agency Xinhua said. The meeting was the fourth this year between the US and Chinese leaders, capping a period of extraordinary in-person diplomacy. “Both sides agreed to carry out cooperation in the field of chips to achieve mutual benefit and win-win results,” said Xinhua. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432.jpg" medium="image"/>
-</item>
-<item>
 <title>Autonomy for the Europeans: ESA given the go for astro launching</title>
 <link>https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972</link>
 <guid isPermaLink="false">777ffc36655376519639fd8ced576176024ca0f1497d026c942ca8e908b849b4</guid>
@@ -1058,17 +1179,6 @@
 <description>The European Space Agency (ESA) plans to develop its own means of sending astronauts to space after receiving the green light from member states, although major budget decisions are still a few years away. The resolution [PDF] from the agency's Intermediate Ministerial Meeting 2026 (IMM26) gives approval to ambitions that include an autonomous European human space transport capability, astronauts and science on the Moon, and robotic exploration of Mars. "Imagine that ten years from now," said ESA boss Josef Aschbacher [PDF], "December 2036, a European astronaut is preparing to launch into orbit aboard a European spacecraft, on a European rocket, from a European launch base." Stirring stuff, but the devil is in the detail. Yesterday's resolution was just that – a resolution. The real funding (likely to be €10 billion or more) won't be decided or approved until a meeting in two years. This week, the resolution was all about kicking off studies and reallocating funds. €100 million is to go to "preparatory studies and technology development towards a future European crew transportation capability." Ariane 6 is to be the reference launch system. €100 million is for robotic and human lunar activities, and working out what to do with the Gateway habitation element that NASA doesn't want anymore – the US space agency abruptly canceled the lunar Gateway space station earlier this year. At the time, an ESA spokesperson told The Register that the agency would "assess the implications of the announcement." €60 million will be spent on "additional industrial activities related to European Service Modules 7 and 8." The European Service Module (ESM) is a key part of NASA's Artemis program, and spending cash on ESM 7 and 8 suggests ESA anticipates a future requirement. An objective of the resolution is ESA astronauts working on the lunar surface, "with ESMs and their evolutions as among the enabling infrastructure." The decision reflects the geopolitical upheavals of recent years. In May, Aschbacher asked , "Are we pilots or passengers?" in a thinly veiled swipe at NASA and US policy. A space agency insider told The Register that dealing with parts of NASA was becoming extremely problematic because of uncertainty over when and how the agency might lash out. ESA has already backed away from Russia and removed reliance on the country for missions such as ExoMars. The agency's problem is that it remains reliant on the US space industry to get its astronauts into space, and its ExoMars rover launched (the rover was also given a nod in the decision). As the environment continues to change, ESA is seeking greater autonomy, and the decision lets it begin work toward achieving it. Readers with long memories will remember ESA being here before. In the 1980s, the agency began development of the Hermes spaceplane (which bore a superficial resemblance to Boeing's X-20). The vehicle was intended to launch on an Ariane 5, but development was canceled in the 1990s when ESA joi</description>
 <enclosure url="https://image.theregister.com/?imageId=5317005&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317005&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Everyone's pivoting to military space—except this deep space startup</title>
-<link>https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup</link>
-<guid isPermaLink="false">48cef34dd74a78128ab96d71f9f559d8e4f75c955ffcf0a5370078500fd72581</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 14:43:16 +0000</pubDate>
-<description>Lauren Lyons has worked for many of the space industry's best-known launch startups. She spent five years at SpaceX in the 2010s, becoming one of the first people to appear on the company's popular Falcon 9 webcasts. She also had stints at Blue Origin and Firefly Aerospace. During that time, she worked on rockets and spacecraft and thought a lot about the future she personally wanted to build. She watched much of the space industry pivot toward chasing national defense funding as the Pentagon sought increasingly larger budgets for the Space Force, dwarfing NASA's. And she saw her country, the United States, becoming a more hostile, less friendly place. "I got down about the state of the world," she said in an interview. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2.jpeg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2.jpeg" medium="image"/>
 </item>
 <item>
 <title>Starlink wins in small countries – but struggles elsewhere, Cloudflare finds</title>
@@ -1137,17 +1247,6 @@
 <media:content url="https://image.theregister.com/?imageId=5316007&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>ChatGPT helped a man fight Airbnb. But his use of AI could cost him.</title>
-<link>https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence</link>
-<guid isPermaLink="false">96476df30ebad320c905681204e12c3dd05bd2e03c3c721a845a479266195e9d</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 12:15:53 +0000</pubDate>
-<description>A federal judge is considering precisely what it means to share legal documents with an AI system, under what conditions such sharing might violate judicial orders, and whether a pro se litigant should pay Airbnb for violating those orders. The case involves 44-year-old Alan Tillman, a small-business owner from Overland Park, Kansas. Tillman, who does not have an attorney and is representing himself, has been using ChatGPT to fuel all of his legal arguments in a yearslong trademark dispute with Airbnb. “Everything has been with AI assistance, most everything authored entirely,” he told Ars via text message on Monday. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit.jpg" medium="image"/>
-</item>
-<item>
 <title>Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko</title>
 <link>https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969</link>
 <guid isPermaLink="false">207db850179105ae2f207e91042c12b68d1b6581ab48821fa825f564351d5634</guid>
@@ -1157,83 +1256,6 @@
 <description>CDS Superstores, which operates The Range, Homebase, and Wilko, has disclosed a cyberattack exposing customers' account and order information. The Range customers' names, email addresses, and telephone numbers were affected. Order details, including order numbers and delivery and billing addresses, may also have been accessed. Those who paid for their orders using a card may also have had limited payment information accessed, including cardholder names, expiry dates, card types, and masked card numbers. Full card numbers, CVVs, and bank account details were unaffected, CDS said . The Range's stored passwords were encrypted, but the company recommends changing them "as a precaution." Homebase and Wilko customers' account and payment information were unaffected, but names, email addresses, delivery addresses, telephone numbers, and order numbers may have been accessed. "The Range account passwords were encrypted, meaning they were not stored as readable text. Although this provides a level of protection, there remains a risk that someone could obtain or work out a password and attempt to access accounts where it has been used," CDS said. CDS warned that criminals could use the exposed information to impersonate its brands, banks, or other trusted organizations. Customers should avoid suspicious links and never share passwords or one-time security codes. Anyone who reused their The Range password elsewhere should change it on those accounts too, the company said. CDS said customers can continue shopping on its websites and existing orders have not been disrupted. The company said it reported the attack to the data protection authorities and is working with external cyber experts to bolster its security systems. CDS's cyberattack is the latest in a string of similar incidents reported by UK retailers and other high-profile organizations in recent weeks. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=259272&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=259272&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>UK awards Rolls-Royce £600M to design reactor factories for British and Australian subs</title>
-<link>https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757</link>
-<guid isPermaLink="false">e1a5081b6487ccecb582af3e5faf41ca989831fd9c81944d4d5044f7c21fbc02</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
-<description>Britain has awarded Rolls-Royce a £600 million contract to design manufacturing facilities for the nuclear reactors that will power future UK and Australian submarines. The Ministry of Defence says the contract is the next step in a long-term investment plan for the Raynesway site in Derby, England. It's part of a £6 billion ($7.7 billion) commitment to what the department is calling a continuous submarine build program. Rolls-Royce Submarines is set to manufacture the nuclear propulsion plants at the site for a forthcoming next generation of attack subs that will be operated by both the Royal Navy and the Royal Australian Navy. These submarines, which will be nuclear-powered but conventionally armed, will incorporate technology from the US, the UK, and Australia, under the AUKUS trilateral security partnership. Construction of the first British unit is set to begin in 2027 at BAE Systems' shipyard at Barrow-in-Furness on the coast of Cumbria, while the Australians will build their own boats, but to the same design. The vessels are expected to replace the Royal Navy's Astute-class and the Australian Navy's Collins-class, the latter of which operates under diesel-electric power. Australia also plans to acquire US-built Virginia-class submarines from the early 2030s, ahead of its first domestically built SSN-AUKUS boat in the early 2040s. The three-year contract will complete development and detailed design work for four new manufacturing facilities at Raynesway, part of a wider regeneration covering an area equivalent to 14 football pitches. This announcement was made during a visit to Raynesway by the UK Minister for Defence Readiness and Industry, Luke Pollard, who was joined by the Australian High Commissioner to the UK, the Hon Jay Weatherill. "This investment is a clear statement of our commitment to Britain's sovereign defence capability and to the AUKUS partnership," Pollard said, adding that it would support hundreds of skilled jobs in Derby, as well as ensuring the UK can continue to design, build, and support the kind of submarines needed by the Royal Navy. The Aussie High Commissioner also welcomed the move. "Increased production capability at the Raynesway site, to which Australia is also contributing, will provide capacity to build nuclear reactors for the SSN-AUKUS fleet of both Australia and the UK. This is AUKUS delivery in action and a tangible demonstration of our shared commitment to this critical endeavor," Weatherill said. The wider AUKUS agreement remains controversial in Australia. A recent non-governmental public inquiry , backed by civil society groups and unions, called it "the worst, riskiest and most costly defence decision ever made by an Australian government." Critics claimed that it undermines Australia's sovereignty and risks Australia being dragged into conflict with China because of the presence of nuclear subs operating from Australia. Part of the agreement sees UK and US submarines operating from the HMAS Stirl</description>
-<enclosure url="https://image.theregister.com/?imageId=5316771&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5316771&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Downing Street's 'first' Russian cyberattack claim needs some explaining</title>
-<link>https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656</link>
-<guid isPermaLink="false">bf2d9f2e2add350cf695c1d7b7ce73eb89d48f144f94bab97fd3530db271d166</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 10:14:00 +0000</pubDate>
-<description>Downing Street has described a Russian cyberattack on Britain's energy sector as the first of its kind – leaving an awkward question about the previous Russian intrusions the government itself has publicly documented. The UK and Poland announced the attribution on Monday. Downing Street described it as "the first-known offensive cyber-attack against Britain by the Russian state." The announcement did not identify the target organization in the UK's energy sector, and assured the public that the impact was "limited," and in no way threatened the country's energy supply. Burnham said the FSB's Center 16 offensive cyber unit was "almost certainly" responsible for the attack, the same outfit that carried out an attack on Poland's energy grid last year – an incident the UK and EU formally attributed to Russia. "Russian aggression doesn't stop at Ukraine's borders," said Burnham as he arrived for the G20 summit this week. "This cyberattack on our energy sector shows the lengths the Kremlin is willing to go to. "We will not tolerate state-backed attacks on our critical infrastructure or on our allies. "Today I'm making it clear that we can see exactly what Russia is doing, and we are working with our allies here in Miami and beyond to ensure it pays a price." The announcement was accompanied by UK sanctions [PDF] on FSB Center 16. Downing Street's "first-known" framing is difficult to reconcile with previous official accounts without a clearer explanation of what makes this attack different. This is not the first Russian cyber activity against British targets that the UK has publicly attributed to Moscow. The possible distinction lies in Downing Street's use of "offensive" – whether it means an operation intended to disrupt systems, rather than steal information or establish access. The announcement does not explain. "Russia's FSB Centre 16 almost certainly behind an offensive cyber-attack targeting Britain’s energy sector in June, the first known of its kind by the Russian state against the UK " Downing Street said. A familiar foe If this was indeed a novel case, as Number 10 said, former foreign secretary Boris Johnson must have been referring to different types of cyberattack when he said the UK was prepared to retaliate against Russia nearly a decade ago . The same must be true for the NCSC's founding chief exec, Ciaran Martin, who around the same time said Russia had launched attacks on the UK media, telecoms companies, and the energy sector . A government factsheet first published in 2022 and updated in 2023 explicitly attributes malicious cyber activity against UK companies associated with the energy sector in April 2017 to FSB Center 16. In that case, it must have been a different Russia, or a different energy sector, then? Nor were previous Russian operations entirely without destructive consequences in Britain. In 2018, the government publicly attributed NotPetya to the Russian military and confirmed that it had affected UK companies . Its pri</description>
-<enclosure url="https://image.theregister.com/?imageId=225484&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=225484&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive</title>
-<link>https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379</link>
-<guid isPermaLink="false">886c0717ee0ecc5e2d3c2b0f1490dcb95700c91bf555f163591d7bf9f350194e</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 09:35:00 +0000</pubDate>
-<description>Airbus recorded 65 top-priority security vulnerabilities by the end of August, compared with ten throughout 2025, according to digital executive vice president Catherine Jestin, who linked the surge to AI. These "priority zero" vulnerabilities trigger an "all hands on deck" response from the aerospace company's internal security team to limit exposure and fix the flaws as quickly as possible. "This year, [by the] end of August, we already had 65," Jestin told The Register . Attackers are also moving much faster. Jestin expects the time needed to exploit a publicly disclosed vulnerability to shrink to an hour or less by the end of 2026. "If you look at the time to exploit vulnerabilities, it went from 20 days two years ago. It was around one to two days at the beginning of the year, and it's now in hours," she told The Register . "And we think that by the end of the year, it will be one hour max." "The volume of disclosed flaws has shot up too. I think it has tripled in Q3 this year compared to Q3 last year. So we have three times more vulnerabilities which have been made public," said Jestin, who described the impact of AI as "massive." Britain's National Cyber Security Centre (NCSC) said this month that the latest AI models are getting better at completing complex cyber challenges, even when there is no templated route to compromise. But AI is not only helping miscreants. Airbus is using tools from Mistral and Google Gemini to try to find weaknesses before criminals do. "AI is very much leveraged by the attacker, but as defenders we also leverage AI today. So we have used models to identify vulnerabilities in our code," Jestin said, and then looked for solutions to "help you to patch it" so that mitigations are "available faster." Is Airbus using Anthropic's Mythos? No. It announced a partnership with Mistral AI in May and also uses Google's Gemini models. That does not mean handing security decisions to autonomous agents. In a May analysis of Mythos , Airbus Protect warned about operational risks and argued that human experts should retain control over high-impact actions. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5234756&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5234756&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Security through obscurity is over: All software must now be open source</title>
-<link>https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906</link>
-<guid isPermaLink="false">ecdca8814e40a3d52d82e1829d675ce8b2f5730403cce0a0867543549147c1fa</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 08:32:00 +0000</pubDate>
-<description>People don't like change, which means organizations – made up of people – don't like change squared . We'll keep plugging along at something long past its use-by date, because that's the way it's always been done, until it fails catastrophically. This looks to be where we find ourselves in 2026, after Mythos found more software flaws than anyone can handle and Artex made it easy to target them. We've tried to scale our defenses but it hasn't worked. Doing better and trying harder only take you so far. Beyond that point comes a top-down rethink of security. Start with the soft underbelly: closed-source software. Relying on vendors to stay ahead of every possible combination of exploits has turned out to be asking for trouble. By the time the vendor gets a patch out, it's already being exploited . Since the vendor is the only one with the source, they're the only one who can patch it. I know this may sound like crazy talk, but what if we abandon closed-source software altogether? That won't mean Microsoft or Oracle suddenly going bust; every large enterprise will still need someone to call, and, in the worst circumstances, someone to sue. They'll pay for that at the same rates they do today, but what they buy will change from a sealed box full of potential security threats to a partnership in stability and security, built on a foundation of openness. Call me a Pollyanna, but I reckon those closed-source vendors don't have long before they find themselves forced into opening their source code – not by their customers, but by those customers' cyber-insurers. Given the enormous payouts insurers face, they'll be looking for every way they can minimize their exposure. Open source gives them some cover. Open source is no panacea, nor does it guarantee software security. What it does is allow many more eyeballs to scrutinize software. Until this year that was of limited value, all those eyeballs being fully occupied on their own projects. With the takeoff of coding agents , there are a lot more eyeballs to spare. Open source gets a benefit from this that closed source can't match. The vendor could run its own agents over its closed-source, but with open source the customer – and the customer's downstream customer and upstream vendors – can do so as well. Everyone gets a look in and a chance to form their own opinion on the safety of any deployment. Everyone also gets the chance to recommend specific changes to improve safety. This is an 'all hands on deck' approach, as a counterpoint to the winner-takes-all of closed-source. Closed-source vendors could cut another kind of deal with cyber-insurers: they could agree to assume all liability for any security risks associated with their software. That's the price of remaining closed, and even the largest of those firms would be hard-pressed to pay it. This radical openness will reach deep into the enterprise. Banks will disclose the code for their core applications to prove to depositors and regulators that th</description>
-<enclosure url="https://image.theregister.com/?imageId=5316917&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5316917&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Some RIPE Atlas location reports have been off the map for years</title>
-<link>https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927</link>
-<guid isPermaLink="false">c8af7f28da3c8144559281fb4f33c4cfb029176ef905f42e1ff952a19f61d292</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:13:40 +0000</pubDate>
-<description>RIPE Atlas, the internet measurement network run by the RIPE Network Coordination Centre (RIPE NCC), is a highly regarded source of data for internetworking researchers because its 15,800-plus probes offer an unmatched view of global traffic flows. But around two percent of those probes have reported incorrect geolocations over the past seven years. Those errors are the subject of a paper [PDF] titled “Rooting Out Incorrect RIPE Atlas Probe Geolocations” presented at October’s Association for Computing Machinery Internet Measurement Conference, and on Wednesday explained by co-author Katherine Izhikevich on the Internet Society’s blog . RIPE Atlas gathers data with “Probes” and “Anchors,” devices that participants connect to a router and observe the traffic passing through it. RIPE NCC recommends Probes for home users, while Anchors are typically deployed by large organizations or network operators. Internet researchers refer to both devices as “vantage points.” Izhikevich, a PhD student at UC San Diego, wrote that between 2019 and 2022, she and her colleagues “observed round-trip times to DNS root servers in Germany of 20 ms, which is plausible for infrastructure within the same country.” The probe then went offline and later returned to service and reported latencies to DNS root servers in Singapore as low as 30 ms. “For a probe in Germany to reach a server in Singapore within 15 ms (half the round-trip time), the probe cannot be where it claims to be,” she wrote. Internetworking researchers use a metric called “speed of internet” (SOI) that quantifies the time traffic will take to move across the world. Germany to Singapore in 15 ms is not a feasible SOI result. The operator of the probe revealed they had moved the probe to Brunei, a small country on the island of Borneo that according to the Submarine Cable Map has four cables linking it to Singapore, which is about 1,200 kilometers away as the crow flies. Brunei to Singapore in 15 ms is therefore not exceptional. Relocating that probe is problematic, because accurate geolocation of IP addresses is useful for many applications. Consider, for example, the “impossible travel” scenario in which a user logs in to a corporate network whose IP address suggests it is in London, and an hour later requests a password reset from an IP address tied to New Zealand. Travel between the two countries takes at least 24 hours, so security types see a rapid move in location as revealed by IP address geolocation data as evidence something might be amiss. Katherine Izhikevich and her co-authors – Ben Du, Manda Tran and Liz Izhikevich of UCLA, plus Alisha Ukani and Sumanth Rao of UC San Diego, and Ray Bellis of the Internet Systems Consortium – dug into the situation and found that between January 2019 and April 2026, 731 unique probes (2.4 percent of the total) used by RIPE Atlas violate SOI. “Errors in misreported geolocation are substantial; roughly 50 percent of violating probes likely responded at least 1,00</description>
-<enclosure url="https://image.theregister.com/?imageId=1684106&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=1684106&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack</title>
-<link>https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920</link>
-<guid isPermaLink="false">b59ec489162869130d2314f475ef39aa648f110b9bdb90774ec87b47d773a5e7</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 03:50:45 +0000</pubDate>
-<description>What’s the best metaphor here? A plumber with a leaky tap? Shoemaker’s children running around barefoot? Or perhaps a Reg reader with flaky Wi-Fi at home? We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and .NET Framework. On Tuesday, the Tokyo-headquartered company revealed unknown attackers exploited the flaw on one server and gained access to a partner portal. The attacker stole partner company names, usernames, email addresses, and passwords. The security company quickly changed all partners’ passwords and says it has found no unauthorized logins. Other Trend Micro customers may have something to worry about, too, as machine translation of the company’s announcement states “some customers” are also impacted. The document also includes a request for customers to consider changing any passwords they re-use, and to be careful of suspicious emails that might be impersonation attempts. While it’s obviously embarrassing for a security company to get hacked, this incident is also an example of how hard it is to defend infrastructure these days because Trend Micro says it identified “over 50,000 assets” that are susceptible to NemesIIS attacks and “immediately implemented defensive measures.” The post says Trend Micro also “detected and contained attack attempts at an early stage.” The company might take a little comfort in the fact that it is far from alone in having been nipped by NemesIIS. On Wednesday, rival security outfit Huntress said it’s spotted 2,945 organizations fall victim to attacks. Organizations including NASA and the US Department of Energy have also been the target of successful exploitation attempts. The outlook is grim for the unpatched because researchers have detected a worm named NemesIIS Autohunt that automates the process of finding exposed systems and then infecting them. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=253100&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=253100&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>FDA approves unproven blood test for multiple cancers; experts wary</title>
-<link>https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary</link>
-<guid isPermaLink="false">52e1b77d0fbb370e839c5315ae82d75335b0845bea24f4506c55a06aa97f086d</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 23:33:33 +0000</pubDate>
-<description>The Food and Drug Administration on Tuesday announced the approval of a blood test for detecting dozens of types of cancer in people age 50 and older—despite the fact that the test failed in one large clinical trial to find cancers early and missed 65 percent of cancers in a smaller trial. The approval is the first for a multi-cancer detection test (MCD) from the regulator. "Today’s approval is a landmark moment for cancer screening," Michelle Tarver, FDA's director of the Center for Devices and Radiological Health, said in announcing the approval. "For the first time, patients and their doctors have an FDA-approved option that can screen for cancer signals across dozens of cancer types, including many cancers that do not have a recommended screening test and might otherwise go undetected." Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg" medium="image"/>
 </item>
 <item>
 <title>Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free</title>
@@ -1333,38 +1355,5 @@
 <description>Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise. But there’s a fix.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/windowslogo7GettyImages-2239565494.jpg?w=1280&amp;h=300&amp;crop=1" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/windowslogo7GettyImages-2239565494.jpg?w=1280&amp;h=300&amp;crop=1" medium="image"/>
-</item>
-<item>
-<title>Linus Torvalds’ advice for US devs: ‘Ignore that LLM noise’ until at least 2027</title>
-<link>https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas</link>
-<guid isPermaLink="false">5a0e7548ebbfbbcfdb75d65ff0161cc0c64f6755aadb0ff8e396984b23fe6d5b</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 18:03:24 +0000</pubDate>
-<description>Linux 7.4-rc7 is a whopper, and it’s still on track for Christmas, according to the head penguin.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/torvalds-shrug.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/torvalds-shrug.jpg" medium="image"/>
-</item>
-<item>
-<title>81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know</title>
-<link>https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa</link>
-<guid isPermaLink="false">46a0c471664ed44baca2072e5ac15ecb5e6a5819a260ad5de17afbed24f9292f</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 16:36:36 +0000</pubDate>
-<description>Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/aicapitol-GettyImages-2292320621.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/aicapitol-GettyImages-2292320621.jpg" medium="image"/>
-</item>
-<item>
-<title>62% of AI leaders are afraid to reveal ROI numbers to investors – here’s why</title>
-<link>https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey</link>
-<guid isPermaLink="false">dc55975d2ae36b48f79b4883dfaf18296e7f08dc4a58ecdbba7fc50a770048bf</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 15:41:05 +0000</pubDate>
-<description>AI boosted productivity in 2026, but many businesses don’t know what their agents are up to or what they cost.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg" medium="image"/>
 </item>
 </channel></rss>

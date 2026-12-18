@@ -4,6 +4,237 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Coinbase Drops Identity Verification Provider After Customer Data Breach</title>
+<link>https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach</link>
+<guid isPermaLink="false">26930cbc94d10adb17f179e107fed03d93d4128dce175c79465739d8f1fd35bd</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 17:52:03 +0000</pubDate>
+<description>Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin reclaims $45K as Japan raises interest rates to 31-year high</title>
+<link>https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high</link>
+<guid isPermaLink="false">82dc7fbae5d810fc5cd51c1c734d73b15e2adc298ccead89434571e037a18f9a</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 17:40:44 +0000</pubDate>
+<description>Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy</title>
+<link>https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy</link>
+<guid isPermaLink="false">54d24a2395f620d5b2e15018134afe0ae4934ba2adfa1d3f8adbb658c1c19110</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 17:08:44 +0000</pubDate>
+<description>The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/09/bitcoin-whale-decrypt-style-02-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/09/bitcoin-whale-decrypt-style-02-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin</title>
+<link>https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire</link>
+<guid isPermaLink="false">37ac5cf6a1ea30071b78dc355030254c7330a72da6a18a628e4967fb6623aab0</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 16:55:00 +0000</pubDate>
+<description>Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management called Waystone, the revised proposal for upgrading Bitcoin’s cryptography, “the best quantum news we’ve had this month” in an analysis published on X on Friday morning, arguing that dropping a built-in “Tripwire” made the plan easier to support. Bitcoin Core developer Pieter Wuille posted Waystone on the Delving Bitcoin forum on Thursday evening. It updates a Dec. 7 design from Antoine Poinsot and nine other developers. The Dec. 7 version built in a Tripwire meant to disable the new P-521 path if someone showed they could break a P-521 key, with SHRINCS backup branches required. “Ten days after the first draft, Bitcoin’s cryptography upgrade got smaller, less divisive and much easier to rally behind,” the firm wrote in its X Article, titled “The Tripwire Is Gone, and That’s Bullish for Bitcoin.” UTXO Management said it opposes freezing coins except as a last resort, and that the upgrade should help owners move to stronger keys without pulling the network into that fight. The biggest fight leaves the room The Tripwire “wasn’t a side detail,” UTXO Management wrote, because it pulled the conversation toward the freeze-and-burn debate, “the one argument in Bitcoin that never seems to end.” On Dec. 11, the authors of Hashcover , a smaller alternative, called the Tripwire a “complex, novel design with unclear motivations.” On Dec. 12, Bitcoin developer Greg Maxwell described a non-opt-in Tripwire as “an unacceptable concession to tokenomics fueled freeze proposals.” “Waystone listens,” the firm wrote. By removing the Tripwire and the expected disabling from the core proposal, it said, the authors left a design that people can judge on its cryptography. UTXO Management argued that this raises the odds of broad support for a proposal before the end-of-January draft deadline nine developers set on Dec. 3. Disagreement over P-521 remains. The Hashcover authors called P-521 “unnecessary at this time,” while Maxwell argued that a larger curve is “critical” and called P-521 “the obvious choice.” UTXO Management called that a debate about engineering tradeoffs, “and those are the kind Bitcoin actually knows how to settle.” A focus on the most urgent problem The second reason is a change in approach, the firm wrote, as Waystone focuses on getting stronger cryptography into Bitcoin and stops trying to solve the next migration at the same time. Waystone would add a new Pay-to-Merkle-Root output type, described in the draft BIP-360 , with addresses that start with “bc1z.” Each public key would carry a prefix byte naming its type: P-521 Schnorr, which has a larger safety margin than Bitcoin’s current secp256k1 curve but is not quantum-safe; SHRINCS, a hash-based post-quantum scheme in draft BIP-363; or a hybrid of the two. Any of the three could add a secp256k1 key. The design leaves out standalone secp256k1, ECDSA, and ML-DSA or other lattice-based schem</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg" medium="image"/>
+</item>
+<item>
+<title>Chicago’s Byline Bank set to vault over $10B mark with 2 deals</title>
+<link>https://www.bankingdive.com/news/byline-fnbc-66-million-acquisition-10-billion-assets-paracchini-chicago-illinois-wealth/886317</link>
+<guid isPermaLink="false">7a8ff00a2153def0ceb9865764e7d35e2e9a9dd969b9cdcf34f72b9e8d9af8ef</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 16:36:01 +0000</pubDate>
+<description>The lender will acquire FNBC Bank &amp; Trust, in the city’s western suburbs, for $66.5 million. That’s on top of an $87.9 million deal the bank announced in October.</description>
+<enclosure url="https://imgproxy.divecdn.com/qvv_9jVUK-QIWgquTdEwycfbKFCv6Bf438BxXjiQyTs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjMyMjg2NzYwLmpwZw==.webp" type="image/webp"/>
+<media:content url="https://imgproxy.divecdn.com/qvv_9jVUK-QIWgquTdEwycfbKFCv6Bf438BxXjiQyTs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjMyMjg2NzYwLmpwZw==.webp" medium="image"/>
+</item>
+<item>
+<title>Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire</title>
+<link>https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone</link>
+<guid isPermaLink="false">af08a628ed6897cab55ec828ac1dbf694ba0cc751084630c2e71c0a56e508366</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 16:30:00 +0000</pubDate>
+<description>Bitcoin Magazine Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire A group of Bitcoin developers published Waystone, a revised proposal for upgrading Bitcoin’s cryptography, on Delving Bitcoin on Thursday evening. The revision drops a built-in “Tripwire” tied to a required post-quantum backup branch, a change the authors made after community pushback on a design the group shared on Dec. 7. Bitcoin Core developer Pieter Wuille posted the proposal under the name sipa at 5:16 p.m. ET, and co-author Matt Corallo shared it on X. “We received a lot of push-back on this approach, and a migration like this cannot go anywhere without consensus and adoption, so we are dropping that aspect,” the proposal says. What Waystone would add to Bitcoin Waystone would add a new output type called Pay-to-Merkle-Root (P2MR), the design described in the draft BIP-360 . In plain terms, a P2MR address locks coins to a tree of spending conditions, and public keys stay hidden until the coins are spent. Its scripts would use the same rules and opcodes as Taproot. Each public key would carry a one-byte tag showing which kind of key it is. Holders could choose three options: P-521, a larger elliptic curve, with 66-byte public keys and 131-byte signatures. It keeps the small signatures and familiar wallet features of today’s curve, but it is not quantum-safe. SHRINCS, a hash-based signature scheme described in draft BIP-363 whose security rests on SHA256. Its signatures run from 548 bytes, for signers that can keep track of state, to 5,777 bytes. A hybrid of P-521 and SHRINCS, which stays secure as long as one of the two holds. Each option could add a secp256k1 key, Bitcoin’s current curve, so a spend would need both signatures. There is no option to use secp256k1 on its own. The authors said any address starting with “bc1z” would mean “safe against a weakened secp256k1,” which would let anyone see on chain how many coins had moved to stronger cryptography. The authors chose P-521 because it is the largest standardized prime-field elliptic curve, and they said findings about the origins of its parameters make it “exceedingly unlikely” they contain hidden weaknesses. They passed on ML-DSA and other standardized post-quantum schemes, citing “the recent breakthrough in lattice-based cryptography” and the youth of non-hash-based systems. Waystone would arrive through a soft fork, a change that older nodes can accept. Why the Tripwire was dropped The Dec. 7 design , posted by Antoine Poinsot with nine other developers, split the new output into two kinds of branches. Branches secured by P-521 could be disabled in a future soft fork if P-521 came under threat, and a Tripwire would set the expectation of that shutdown. Wallets would have had to include a SHRINCS backup branch so coins stayed spendable. The group added a hybrid secp256k1 option to both kinds of branches on Dec. 8. Waystone removes that requirement. “That means backup SHR</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg" medium="image"/>
+</item>
+<item>
+<title>We have never seen this many cyber-attacks. This is why they're happening</title>
+<link>https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">e53cf84bf1adf7cdec04c24eb2fb0c408eb5b747386b23b96985fa6bf1a4baee</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 16:25:48 +0000</pubDate>
+<description>There has been an explosion in hacking in the last two months, hitting services and big brands alike.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg" medium="image"/>
+</item>
+<item>
+<title>Bee Network fares frozen for whole of 2027</title>
+<link>https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">877147b6948f2a20fdb14697c69f6e8e2331a0380200f5fefd6f991fa3965c92</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 15:54:49 +0000</pubDate>
+<description>Mayor Bev Craig says the freeze will make a "big difference" for people struggling with the cost of living.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6199/live/e371b010-fafb-11f1-ab45-c5c33df3b5a5.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6199/live/e371b010-fafb-11f1-ab45-c5c33df3b5a5.jpg" medium="image"/>
+</item>
+<item>
+<title>Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal</title>
+<link>https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy</link>
+<guid isPermaLink="false">ae3ba8ca7c3eacd467a686005fa5f4f5bd38522a9b68efd086e19f75e50a9f18</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 15:45:00 +0000</pubDate>
+<description>Bitcoin Magazine Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal Block (XYZ), the company behind Cash App, was charged Thursday with violating the Bank Secrecy Act and agreed to pay $964.4 million under a three-year deferred prosecution agreement, federal prosecutors in Manhattan announced , in a case that cites internal warnings that Cash App’s bitcoin features had become a channel for laundering fraud proceeds. The Manhattan U.S. Attorney’s Office and the Justice Department’s Criminal Division filed a one-count information charging Block with a willful failure to maintain an effective anti-money laundering program from November 2019 through March 2023. Block admitted the conduct in a statement of facts attached to the agreement . If Block meets the terms, prosecutors will move to dismiss the charge with prejudice after three years. “Block knowingly and willfully failed to implement an effective anti-money laundering program for years in order to maximize its profits,” Deputy U.S. Attorney Sean S. Buckley said in the announcement the office posted on X. “As a result, criminals used Cash App to commit fraud, launder money, and facilitate other serious offenses, like human trafficking and child exploitation.” What prosecutors say went wrong at Cash App According to the information, Cash App removed two controls in November 2019. One, “hardblock,” stopped terminated users from opening new accounts, and the other, “denylist propagation,” closed linked accounts. A compliance leader warned the removal “creates a major gap in our program.” The filing says Cash App set no limit on accounts per customer until January 2023. A December 2020 internal review found 269,431 accounts created that year using 2,305 Social Security numbers. By July 21, 2020, a compliance program manager estimated that Cash App had processed more than $2 billion in fraudulent state unemployment deposits, and in August 2020, the filing says, Cash App’s head of bitcoin wrote to another executive, “I mean we were FRAUD BOOSTING. Hundo p.” Bitcoin runs through the filing. In June 2019, a compliance program manager warned that weak monitoring of bitcoin transactions meant that by “allowing BTC deposits and withdrawals,” Cash App was becoming “the most optimal money laundering platform the world has ever seen.” A January 2021 sample found that about 53% of sampled Cash App bitcoin accounts were created with falsified or unverifiable IDs or selfies, and an internal estimate found that about 47% of peer-to-peer bitcoin volume from January 2022 to February 2023, totaling $423,958,224, was tied to customers whose accounts had been suspended or closed. Block’s response and the terms of the deal Block said in a blog post Thursday that it would pay about $764.4 million after the $200 million credit and that the agreement includes no monitor. “We take our commitment to protecting our customers seriously and continually work to strengthen the safety of ou</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Jack-Dorseys-Block-XYZ-Sets-Aside-764-Million-for-DOJ-Settlement-as-Bitcoin-Profit-Halves.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Jack-Dorseys-Block-XYZ-Sets-Aside-764-Million-for-DOJ-Settlement-as-Bitcoin-Profit-Halves.jpg" medium="image"/>
+</item>
+<item>
+<title>VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation</title>
+<link>https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying</link>
+<guid isPermaLink="false">c485bd1df985d24f5a6803b572cf444fbeeca86651607c5a7d6013084b098fb4</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 14:49:21 +0000</pubDate>
+<description>Bitcoin Magazine VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation VanEck said aged bitcoin that moved during this month’s selloff looks like holders shifting coins to newer address types, not selling, and its head of digital assets research, Matthew Sigel, wrote on X on Thursday that a chart showing large holders piling into bitcoin was “Not accumulation.” VanEck’s Mid-December 2026 Bitcoin ChainCheck , published Thursday by Sigel and senior investment analyst Patrick Bush, found that 1.01 million BTC older than one year moved over 30 days, compared with 0.23 million BTC in the prior 30 days. About 37% of the movement came on Dec. 6. At 9:39 a.m. ET Thursday, on-chain analyst Joao Wedson posted an Alphractal chart on X and called it “ the largest Bitcoin accumulation by addresses holding between 10K and 100K BTC in the past decade.” Sigel quoted the post that afternoon. “Not accumulation. This is coins consolidating into new address types after the quantum/cryptography scare,” Sigel wrote. “Entity-adjusted, the 10K–100K cohort is up only ~35K BTC, not ~517K.” The distinction matters because address balances can jump when a holder moves coins from an old address into a new one, which a raw count of large addresses can read as buying. VanEck’s report makes the same point about aged coins. “It looks like a shift to newer address types, not selling,” the authors wrote. Why VanEck reads the moves as migration The report adjusts for coins moving between addresses owned by the same holder. On that measure, about 0.42 million BTC of aged coins moved, compared with 0.20 million BTC in the prior 30 days. The adjusted total is not a record, VanEck said. The 5-to-7-year age band led the gross measure, moving about 374,000 BTC, which the report called the largest 30-day total on record for that band. That band’s balance fell 335,000 BTC on Dec. 6, while bitcoin deposits to exchanges fell to about 37,000 BTC from 112,000 BTC the day before. Adjusted for entities, about 31,000 BTC moved from the band, which “points to holders shifting coins between their own addresses, most likely to newer address types that do not expose public keys, rather than depositing on exchanges to sell,” the authors wrote. They added that moving coins resets their age to zero, so the migration “will keep pulling supply out of the older bands and make aged-supply metrics a less reliable read on holder conviction until it runs its course.” The pattern matches moves by holders of older addresses. Wallets dormant since 2009 moved 800 BTC into newer address types in early December, and Binance moved $15 billion in bitcoin to quantum-safe addresses on Dec. 7. VanEck said about 33% of supply, or 6.6 million BTC, sits in outputs with an exposed public key, down from 35.6% the prior month. About 525,000 BTC left exposed outputs in 30 days, including about 400,000 BTC from exchange addresses that had been reused, which the report said fits the migration. Losses, liquidatio</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2025/12/Despite-a-Volatile-December-For-Bitcoin-Bullish-Signals-Are-Emerging-VanEck.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2025/12/Despite-a-Volatile-December-For-Bitcoin-Bullish-Signals-Are-Emerging-VanEck.jpg" medium="image"/>
+</item>
+<item>
+<title>Here’s what happened in crypto today</title>
+<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
+<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 14:43:56 +0000</pubDate>
+<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitget secures Dubai license for spot and margin crypto trading</title>
+<link>https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara</link>
+<guid isPermaLink="false">6fa22da36251d92e279b255b53a7e933db61af9857e39d9ef84d9a643d1b9702</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 14:35:31 +0000</pubDate>
+<description>Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg" medium="image"/>
+</item>
+<item>
+<title>Amazon Is Threatening to Pull Deliveries Out of New York City Over a New Bill — Here’s What It Could Mean for the Rest of the Country</title>
+<link>https://www.entrepreneur.com/business-news/amazon-is-threatening-to-pull-deliveries-out-of-new-york-city-over-a-new-bill</link>
+<guid isPermaLink="false">21d169df239306d72f825fb680a5c65962e1cf44528a8362f4155c70678622d2</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 14:20:00 +0000</pubDate>
+<description>The city wants Amazon to take responsibility for its delivery drivers. Amazon says that would raise costs and make streets less safe.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/amazon-deliveries-1226-g-2212129725.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/amazon-deliveries-1226-g-2212129725.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates</title>
+<link>https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron</link>
+<guid isPermaLink="false">b03252092a26ecde4f87fe1103cdd4434d8fc949862d9f8d8bfd5b4c3dad46b7</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 14:03:57 +0000</pubDate>
+<description>Bitcoin Magazine Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates The bitcoin price fell below $44,000 on Friday morning, dropping to $43,773.67 at 8:30 a.m. ET, its lowest level since Wednesday evening, as Micron Technology shares slid in premarket trading after the chipmaker’s results and the Bank of Japan raised interest rates. Bitcoin price traded near $44,000 at 8:48 a.m. ET, down about 1.7% from its Thursday 7 p.m. ET close of a bitcoin price of $44,770.85. The morning low sits about 5.8% below Thursday’s high of $46,444.44 at 1:15 p.m. ET, when the price soared above $46,000 as Strategy and Strive shares jumped about 10%. The slide started Thursday evening, when bitcoin price fell to $44,453.11 at 6:40 p.m. ET. It recovered to $45,456.34 at 8:35 p.m. before dropping to $44,257.34 at 9:43 p.m. The price rose above $45,000 at 1:20 a.m. Friday, reaching a bitcoin price of $45,046.46, and stayed below $45,000 through the morning. A Bank of Japan hike and a Micron slide The Bank of Japan raised its policy rate to around 1.5% from around 1.25% on Friday in a 7-2 vote, its third increase this year and the first time since 1989 that the bank has raised rates three times in a single year, according to the BBC. The new rate is the highest since April 1995. “The Bank will continue to raise the policy interest rate and adjust the degree of monetary accommodation, in response to developments in economic activity and prices as well as financial conditions,” the bank said in its statement. The two dissenters, Toichiro Asada and Ayano Sato, wanted to keep rates unchanged. Governor Kazuo Ueda said at a news conference that the direction of policy was to keep increasing interest rates, the BBC reported. The yen weakened against the dollar after the decision. The dollar bought about 160.78 yen at 1 a.m. ET and about 161.60 yen at 8:48 a.m. ET. For years, investors have borrowed yen at low rates to buy higher-yielding assets, and a stronger yen can force those trades to unwind. Micron, the largest U.S. memory chipmaker, reported fiscal first-quarter revenue of $63.61 billion after the close Thursday, above the $62.12 billion analysts expected, and forecast about $68 billion for the current quarter. Its shares fell after the report, and traded at $802.45 in premarket action at 8:47 a.m. ET Friday, down 6.7% from Thursday’s close of $859.81. Micron CEO Sanjay Mehrotra cited “consumer market weakness” among factors that “have impacted our demand outlook,” Reuters reported. Nvidia fell 1.5% in premarket trading to $135.68 after jumping 11.8% on Thursday. U.S. stock futures slipped. S&amp;P 500 futures were down 0.3% and Nasdaq 100 futures were down 0.6% at 8:38 a.m. ET, compared with Thursday’s settlement. The 10-year Treasury yield stood at 4.981%, near Thursday’s 4.971%. Gold futures fell 2.1% to about $3,657 an ounce, and the dollar index rose 0.2% to 106.21. Bitcoin-linked stocks slide before the open Bitcoin treasury stocks lost p</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Price-Down-Clarity-Act.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Price-Down-Clarity-Act.jpg" medium="image"/>
+</item>
+<item>
+<title>World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs</title>
+<link>https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees</link>
+<guid isPermaLink="false">d1d9f549e18b0b2ebf8e700b7a9e93d7a2e7447906e74e003e3f1b6eaa008184</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 13:51:47 +0000</pubDate>
+<description>The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg" medium="image"/>
+</item>
+<item>
+<title>BofA’s Moynihan: AI delivers, but defending against it costs</title>
+<link>https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279</link>
+<guid isPermaLink="false">59654dea52e06d6930ca5a3e08b05752e2e98272b1702fbba4889005e3fb66ee</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 13:38:33 +0000</pubDate>
+<description>Bank of America is “spending about $1 on every three defending ourselves,” CEO Brian Moynihan said this week, adding that’s “not the greatest business model.”</description>
+<enclosure url="https://imgproxy.divecdn.com/uJc6bUwoIgPRmP6uwF5BPyLz8qxHTbLHr3AsqpfMvF4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS85MmM0YTJlMS03ZTE5LTRhZmEtODMyZi01NTlkNDk0MzUxMWIuamZpZg==.webp" type="image/webp"/>
+<media:content url="https://imgproxy.divecdn.com/uJc6bUwoIgPRmP6uwF5BPyLz8qxHTbLHr3AsqpfMvF4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS85MmM0YTJlMS03ZTE5LTRhZmEtODMyZi01NTlkNDk0MzUxMWIuamZpZg==.webp" medium="image"/>
+</item>
+<item>
+<title>Free activities for families over Christmas</title>
+<link>https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">f237bb5b0ea7f06bd9d435e5dff921418251f1e21866a5379d1f5f0a1d44d567</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 13:30:41 +0000</pubDate>
+<description>Almost 100 activities are on offer across Hull for free or at low cost for families.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1a3/live/d0d68ad0-f64a-11f1-998e-cbcd9eefb829.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1a3/live/d0d68ad0-f64a-11f1-998e-cbcd9eefb829.jpg" medium="image"/>
+</item>
+<item>
+<title>North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI</title>
+<link>https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi</link>
+<guid isPermaLink="false">5b4f70a7591b0f476afc05286655257ed91d29204f5b8424cfc3b3fac421fef4</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 13:18:36 +0000</pubDate>
+<description>The FBI said North Korea's TraderTraitor used fake job listings and "code review tests" to plant malware and steal crypto from companies.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Woman struggles to raise cash to keep elderly warm</title>
+<link>https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">824aa1a7dd180d46f67a1f860a82401f1e15e20fbe3d742cf78277a91077f99d</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 13:17:13 +0000</pubDate>
+<description>Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a741/live/03e944f0-fae5-11f1-a65d-436487679be5.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a741/live/03e944f0-fae5-11f1-a65d-436487679be5.jpg" medium="image"/>
+</item>
+<item>
+<title>Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas</title>
+<link>https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas</link>
+<guid isPermaLink="false">30178001a4bba0dbe70d1075a9bda73c41e7d4e3ceb6c94c0d4e25beb1d305b1</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 13:07:43 +0000</pubDate>
+<description>The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-claude-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-claude-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'</title>
+<link>https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend</link>
+<guid isPermaLink="false">4872ec1f52541c57623e4287a12a376e44e482202639251a8056af4032b22521</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 12:55:58 +0000</pubDate>
+<description>Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg" medium="image"/>
+</item>
+<item>
 <title>Cartel of building firms overcharged for schools and hospitals, regulator says</title>
 <link>https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">16b8e88af6ccf38cc81923a2c4aca349e5e2d5a363a88a2d328ee9a5c69339bb</guid>
@@ -24,17 +255,6 @@
 <description>Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg" medium="image"/>
-</item>
-<item>
-<title>We have never seen this many cyber-attacks. This is why they're happening</title>
-<link>https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">e53cf84bf1adf7cdec04c24eb2fb0c408eb5b747386b23b96985fa6bf1a4baee</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 11:56:13 +0000</pubDate>
-<description>There has been an explosion in hacking in the last two months, hitting services and big brands alike.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg" medium="image"/>
 </item>
 <item>
 <title>Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'</title>
@@ -70,7 +290,7 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/11/alice-huang-decrypt-style-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Flood of console sales for GTA 6 drives up UK retail activity</title>
+<title>Huge demand for Grand Theft Auto VI drives up shop sales</title>
 <link>https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">f25a8e18e1c96522ef719a769a6976107d00a3cb86411a315b8359a23b9db8ad</guid>
 <source>BBC Business</source>
@@ -134,17 +354,6 @@
 <description>The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d6e6/live/3431e7f0-fab0-11f1-857b-116d6e26972c.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d6e6/live/3431e7f0-fab0-11f1-857b-116d6e26972c.jpg" medium="image"/>
-</item>
-<item>
-<title>Here’s what happened in crypto today</title>
-<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
-<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
-<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
 </item>
 <item>
 <title>Crypto firms make case for flexibility in Ethereum’s quantum upgrade</title>
@@ -477,17 +686,6 @@
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png" medium="image"/>
 </item>
 <item>
-<title>Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva</title>
-<link>https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva</link>
-<guid isPermaLink="false">1aab6d504338bfaa732a7b52556ec3ab14d9171cf94f6a31a08f8667135da41e</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 18:35:29 +0000</pubDate>
-<description>▶ Bitcoin Magazine Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin community feels like it is in an existential crisis. He says post-AI and post-quantum fears, plus the recent Coldcard and Ledger news, have even longtime holders panicking and selling. Corva credits AnchorWatch’s Rob Hamilton for explaining that Bitcoin’s elliptic curve is not about to break tomorrow, while preparation is still needed. He argues developers taking the quantum threat seriously is exactly what worried holders need to hear right now. Cash App: For a limited time, new customers can get $21 added to their balance. Just use the code BMTV21 when you sign up, and send at least $5 to a friend in the first two weeks. Terms apply. Bitcoin services by Block, Inc. See the Bitcoin disclosures at cash.app/legal/podcast. Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 0:00 Introducing Frank Corva and the Bitcoin Sell-Off 0:54 Existential Crisis in Bitcoin Over Quantum and AI Fears 2:36 Core Developers and the Need for Clear Messaging 4:14 Why Frank Called the Dip Early at the 200-Week Average 7:08 Ueno Bank Collapse in Paraguay 11:05 Quantum-Resistant Upgrade Proposals and Developers 15:01 Fed Governor Waller and the Trustless World 16:24 Bitcoin Adoption in Malawi, Kenya and Beyond DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
-<enclosure url="https://img.youtube.com/vi/Rx_RkcfdUjc/hqdefault.jpg" type="image/jpeg"/>
-<media:content url="https://img.youtube.com/vi/Rx_RkcfdUjc/hqdefault.jpg" medium="image"/>
-</item>
-<item>
 <title>Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?</title>
 <link>https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming</link>
 <guid isPermaLink="false">7e70896a4e5a13c27dbaa7452710e6146749021e043ab8272f0067e889496686</guid>
@@ -576,17 +774,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin</title>
-<link>https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england</link>
-<guid isPermaLink="false">3fa05b3e6e516ca4d8e3043dd802d83e0ff242dffcffcd6fe3e7903302e58c43</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 16:55:00 +0000</pubDate>
-<description>Bitcoin Magazine European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin The European Central Bank raised its three key interest rates by 25 basis points on Thursday, citing an energy shock that “has proved more persistent over recent months,” while the Bank of England held its benchmark rate at 4% in a 5-4 vote, with four members backing another increase and minutes saying a further hike “as soon as February is possible.” The decisions pointed to higher borrowing costs on both sides of the Atlantic, adding to a global tightening cycle that has weighed on bitcoin, an asset that pays no interest. The ECB’s move was its third quarter-point increase since June. The ECB said the deposit facility rate will rise to 2.75%, the main refinancing rate to 2.90% and the marginal lending rate to 3.15%, effective Dec. 23. The deposit rate stood at 2.50% before the decision. “Today’s decision will help to contain the pass-through from higher energy prices to broader inflation, by contributing to tighter financing conditions and keeping longer-term inflation expectations well anchored,” the Governing Council said in its statement. The bitcoin price showed little reaction to either decision, trading near $45,700 at 7 a.m. ET, when the Bank of England announced its hold, and near $45,550 at 8:15 a.m. ET, when the ECB released its decision. It fell to $45,094.80 at 9:35 a.m. ET, after the U.S. stock market opened, and jumped above $46,000 after 9:50 a.m. ET to a high of $46,223.24 at 9:54 a.m. ET. Higher inflation forecasts from ECB staff New Eurosystem staff projections see headline inflation averaging 3.1% in 2026 and 2027, 2.3% in 2028 and 2.0% in 2029. For inflation excluding energy and food, staff expect 2.4% in 2026, 2.8% in 2027, 2.4% in 2028 and 2.3% in 2029. The ECB said the inflation path was revised up from the September projections, reflecting higher energy prices. Euro area inflation eased to 3.7% in November from 4.0% in October, and energy price inflation slowed to 17.9% from 21.0%, ECB President Christine Lagarde said in her monetary policy statement . Headline inflation “is expected to rise further over the coming months, before declining markedly over the course of 2027,” she said. The Governing Council said it is “not pre-committing to a particular rate path,” and that risks to inflation “have become more balanced.” The euro edged above $1.07 after the decision, Reuters reported, though it remained near its weakest level against the dollar in more than 18 months. A split vote at the Bank of England The Bank of England’s Monetary Policy Committee voted 5-4 to keep Bank Rate at 4%, the bank said . Governor Andrew Bailey, Sarah Breeden, Swati Dhingra, Dave Ramsden and Alan Taylor voted to hold, while Megan Greene, Clare Lombardelli, Catherine L Mann and Huw Pill voted to raise the rate by a quarter point, to 4.25%. “Having increased Bank Rate in November, the Committee judges that the evidence since then doe</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/European-Central-Bank-Raises-Rates-and-Bank-of-England-Holds-at-4-Adding-to-Pressure-on-Bitcoin.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/European-Central-Bank-Raises-Rates-and-Bank-of-England-Holds-at-4-Adding-to-Pressure-on-Bitcoin.jpg" medium="image"/>
-</item>
-<item>
 <title>Most Marketing Plans Are Built on Habit. This 3-Question Test Fixes That.</title>
 <link>https://www.entrepreneur.com/building-a-business/most-marketing-plans-are-built-on-habit-this-3-question-test-fixes-that</link>
 <guid isPermaLink="false">b5d1e07bb265ec13ad4c38eec9d68bc4d4eaf6123abb38ed124410e59104a44e</guid>
@@ -596,17 +783,6 @@
 <description>Your marketing plan should start from next year's revenue target. Here's how to stop funding programs out of habit.</description>
 <enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/marketing-habits-to-break-1226_g2196235593.jpg" type="image/jpeg"/>
 <media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/marketing-habits-to-break-1226_g2196235593.jpg" medium="image"/>
-</item>
-<item>
-<title>Why Do Some People Become Entrepreneurs While Others Don’t? New Research Examines 10 Million Founders: ‘Lost Edisons’</title>
-<link>https://www.entrepreneur.com/building-a-business/why-do-some-people-become-entrepreneurs-while-others-dont-new-research</link>
-<guid isPermaLink="false">337bf4ce09304071f7bad6aeacfdf8e6c54a6c7d11d12306b290243584340a01</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 16:30:30 +0000</pubDate>
-<description>One factor in particular has a large impact on if someone becomes an entrepreneur.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/entrepreneurship-1226-g-2221661921.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/entrepreneurship-1226-g-2221661921.jpg" medium="image"/>
 </item>
 <item>
 <title>US lawmakers vote to ban Chinese vehicle sales until 2042</title>
@@ -631,17 +807,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000</title>
-<link>https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000</link>
-<guid isPermaLink="false">cba9c488bb789bfba5acdbbd0caa0ee9586d54adbee0d9e54849c92f3854217f</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 15:45:00 +0000</pubDate>
-<description>Bitcoin Magazine US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000 Initial jobless claims in the U.S. fell by 14,000 to 181,000 in the week ended Dec. 12, the Labor Department said on Thursday, while November housing starts dropped 7.1% and a Philadelphia Fed survey showed slower growth in regional factory activity, a mixed batch of data as traders weigh another Federal Reserve rate hike. The claims figure matched the lowest weekly count of 2026, first reached in the week ended Nov. 28, and came in below the 195,000 economists had expected, according to Bloomberg. The prior week’s level was revised up by 2,000 to 195,000. The four-week moving average fell by 5,250 to 187,000. The Labor Department release did not mention any disruption to claims filings. Bloomberg linked the drop to fallout from state cybersecurity incidents, after cyberattacks hit unemployment systems in at least 17 states this month and several states took their benefits websites offline. The bitcoin price showed no clear reaction at 8:30 a.m. ET, when the reports came out. It traded near $45,540 before the release, dipped to $45,423.58 at 8:31 a.m. and held between about $45,400 and $45,520 for the next half hour, according to Coinbase data. Housing starts and permits fall in November Housing starts fell 7.1% in November to a seasonally adjusted annual rate of 1.191 million, from a revised 1.282 million in October, the Census Bureau and the Department of Housing and Urban Development said . Starts were 9.7% below their level of a year earlier. Economists polled by Reuters had forecast a rate of 1.254 million. Single-family starts, which make up most homebuilding, fell 6.5% to a rate of 786,000, the lowest since May 2020, and were down 15.4% from a year earlier, Reuters reported. Starts on buildings with five units or more fell 8.9% to 389,000. Census noted that the monthly change in total starts carried a margin of error of 12.6 percentage points. Building permits, a sign of future construction, fell 8.2% to a rate of 1.191 million and were 15.8% below the November 2025 rate. Single-family permits dropped 4.4% to 743,000. Higher mortgage rates have weighed on builders. The average rate on a 30-year fixed mortgage has come down from a three-year high of 7.40% in mid-October but remains about 125 basis points above its level at the end of February, Reuters reported, citing Freddie Mac. A National Association of Home Builders survey released Wednesday showed sentiment among single-family builders at a 15-year low in December. Philadelphia Fed index falls for a fourth month The Philadelphia Fed’s manufacturing index fell to 2.3 in December from 6.3 in November, its fourth straight decline, the regional Fed bank said in its Manufacturing Business Outlook Survey. Economists had expected a reading of 10, CNBC reported. Other parts of the survey were stronger. The new orders index jumped 22 points to 21.5 after falling for four months, and the shipments in</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/US-Jobless-Claims-Fall-to-181000-as-Housing-Starts-Slide-Bitcoin-Tops-46000.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/US-Jobless-Claims-Fall-to-181000-as-Housing-Starts-Slide-Bitcoin-Tops-46000.jpg" medium="image"/>
-</item>
-<item>
 <title>Interest rates held at 4% in knife-edge vote but February rise possible</title>
 <link>https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">4f21fcb6ccbf1a8d4dbce380ab920cb6652855ceaaaee1df869a7cfc09261159</guid>
@@ -664,28 +829,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws</title>
-<link>https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending</link>
-<guid isPermaLink="false">4356e1da07a71ad680a663f0fe620dca4555e36899f012cc298edfff82e6c5eb</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 14:58:00 +0000</pubDate>
-<description>Bitcoin Magazine SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws The Securities and Exchange Commission’s Division of Corporation Finance said Wednesday that supplying and borrowing bitcoin and other non-security crypto assets through permissionless onchain lending pools does not involve the offer and sale of securities, as long as no one can change the terms that decide what lenders earn. The statement covers pools that lend non-security crypto assets on a permissionless basis through smart contracts, meaning anyone can supply or borrow without third-party approval or identity checks. The staff used bitcoin as its example of an asset a separate pool might lend. The statement is the staff’s view and not a rule. “It is not a rule, regulation, guidance, or statement of the U.S. Securities and Exchange Commission,” a footnote says, adding that it “has no legal force or effect.” The staff also said its view does not settle the status of any specific pool, because a definitive answer depends on the facts of each case. What the statement covers and what it leaves out The staff said a supplier’s share of a covered pool is a pro rata ownership interest in the pool’s assets rather than a debt instrument, and it applied the Howey test, which asks whether investors expect profits from the essential managerial efforts of others. The answer turns on control. The statement covers pools that use fixed smart contracts no one can change after deployment, and pools whose access controls do not let anyone take actions that affect returns. Those actions include changing interest rate parameters, adding or removing assets, changing loan-to-value ratios, changing the share of interest the pool keeps, or moving assets to another pool. Maintaining or securing a pool counts as administrative rather than managerial, the staff said, including technical upgrades, bug fixes, security patches, changing the price feed known as an oracle, and running the user interface. The staff added that the ability to take actions that affect returns is not, on its own, decisive, and it left open how time locks, the waiting periods some pools place between announcing and making a change, affect the analysis. The statement does not address pools that lend tokenized securities, pools that accept securities as collateral, pool tokens that give suppliers other rights, or the Investment Company Act and the Investment Advisers Act. “Big win for DeFi today,” Aave founder Stani Kulechov wrote on X . He said the statement distinguishes permissionless lending from centralized lending because suppliers hold a share of the pool’s assets rather than a debt claim against a counterparty. From BlockFi enforcement to staff clarity The statement contrasts with the SEC’s earlier crypto lending cases. In February 2022, the agency charged BlockFi with failing to register its retail lending product, and BlockFi agreed to pay $100 million in penalties to the SEC and 32</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/SEC-Staff-Says-Permissionless-Onchain-Lending-Pools-for-Bitcoin-Fall-Outside-Securities-Laws.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/SEC-Staff-Says-Permissionless-Onchain-Lending-Pools-for-Bitcoin-Fall-Outside-Securities-Laws.jpg" medium="image"/>
-</item>
-<item>
-<title>Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds</title>
-<link>https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence</link>
-<guid isPermaLink="false">5942b825f16fc07c10f08409b5623de0295beb75e8cc289c153ef24c0ecb7e46</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 14:25:00 +0000</pubDate>
-<description>Bitcoin Magazine Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds Brazil’s Senate approved a bill on Tuesday that requires crypto exchanges and other virtual asset service providers to keep customer money and bitcoin apart from company assets, so those funds cannot pay company debts and must go back to customers if a firm goes bankrupt. The full Senate plenary passed PL 4.932/2023 after party leaders won an urgency request that brought the bill to the floor without a prior vote in the Economic Affairs Committee. The bill amends Brazil’s 2022 crypto framework, Law 14.478/2022, and the Senate record says it goes to President Luiz Inácio Lula da Silva for sanction, with the Chamber of Deputies, which approved it in November 2024, to be informed. The Senate’s official account on X said the approved rules protect “the money and virtual assets of investors in the event of bankruptcy of companies in the sector” (translated from Portuguese). What the ring-fence covers Under the approved text , customer account balances and virtual assets that a provider holds in custody, itself or through a third party, form a separate estate. That estate “does not mix with the assets of the virtual asset service provider,” and customer funds do not answer for any obligation of the firm (translated from Portuguese). Courts cannot freeze or seize those funds over debts of the provider, and the funds cannot serve as collateral for the provider’s obligations. They stay out of the firm’s assets in a bankruptcy or liquidation and must go back to their owners. If a provider causes losses by breaking laws or rules, by negligence, by reckless management or by misusing the separate estate, its entire patrimony answers for those losses. The bill adds a second rule for cash. Any transfer in reais or foreign currency must pass through an account in the customer’s name at a firm authorized by the Central Bank of Brazil. It amends a 2017 law on administrative penalties to cover virtual asset services that break the rules of the central bank or the Securities and Exchange Commission of Brazil (CVM). The Senate approved the bill with one drafting amendment from Sen. Esperidião Amin, which removed a set of temporary anti-money laundering duties for providers. The rapporteur’s report said those duties lost their purpose after the central bank issued its rules for the sector in November 2025. A second amendment was rejected. “One of the main innovations brought by the bill is the establishment of rules that guarantee segregation between the assets of virtual asset service providers and the assets of their clients,” said Sen. Irajá, the rapporteur, in a statement quoted by G1 (translated from Portuguese). Sen. Jorge Seif presented Irajá’s report on the floor. Segregation left out of the 2022 law The bill grew out of a Chamber of Deputies inquiry into crypto pyramid schemes, known as the CPI on Financial Pyramids, which ran in 2023. Segregation was part of the debate over Brazil</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Brazil-Senate-Passes-Bill-to-Ring-Fence-Crypto-Customer-Funds.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Brazil-Senate-Passes-Bill-to-Ring-Fence-Crypto-Customer-Funds.jpg" medium="image"/>
-</item>
-<item>
 <title>Poundland rescued in last-minute deal that will save more than 10,000 jobs</title>
 <link>https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">220b463477aa4ea42ac54a223f17482966c003002c1e0b2e6a390cf4d0785fbe</guid>
@@ -706,17 +849,6 @@
 <description>The social media platform said it strongly disagreed with the decision and would be appealing.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg" medium="image"/>
-</item>
-<item>
-<title>Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally</title>
-<link>https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from</link>
-<guid isPermaLink="false">e5c0f178c5f90d477096ea5c6682fccb036734f7cdc116bb104dfb5c24567c3e</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 14:00:50 +0000</pubDate>
-<description>Bitcoin Magazine Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally The bitcoin price climbed to $45,800 at 6:10 a.m. ET on Thursday, its highest level since Tuesday afternoon, after rebounding about 7.9% from a low of $42,450 at 1:18 p.m. ET Wednesday, as a chip-led rally in U.S. stocks carried into a second day and bitcoin-linked shares jumped in premarket trading. The high came about 17 hours after the low, bitcoin’s lowest level since Dec. 5. The slide began early Wednesday, when the price fell to $43,359.64 at 4:18 a.m. ET . Bitcoin price traded near $44,960 at midnight ET Thursday and has gained about 1.7% since then. It sits about 64% below its all-time high of $126,296, set on Oct. 6, 2025. Buyers took control after the low. Bitcoin price climbed above $43,000 at 1:46 p.m. Wednesday and reached $43,817.01 at 2:49 p.m., then held between about $43,640 and $44,230 through the stock market close and the early evening. A Wednesday afternoon rebound that stretched into the night U.S. stocks reversed early losses Wednesday. The S&amp;P 500 closed 1.17% higher at 6,974.08, and the Nasdaq Composite gained 1.48% to 23,448.50, led by chipmakers after an $8.5 billion deal between Apple and Micron Technology and reports that President Donald Trump told Chinese President Xi Jinping the U.S. would export more chips to China. Strategy CEO Phong Le played down quantum fears in a Fox Business interview Wednesday afternoon. “There is no proof that the cryptography that runs Bitcoin, runs banks, runs technology companies in defense has any threat to it mathematically or physically,” Le said, according to a transcript posted by Strategy. Bitcoin would “upgrade our cryptography,” he added. Le posted the interview on X at 4:21 p.m. ET, and bitcoin jumped from about $43,850 to $44,112.58 at 4:26 p.m. The bigger moves came after dark. Bitcoin price rose from $43,810.55 at 7:25 p.m. to $44,555.30 at 7:35 p.m., broke above $45,000 at 8:36 p.m. and reached $45,332.43 at 8:43 p.m., its high for Wednesday evening. It then slipped toward $45,000 and held between about $44,650 and $45,280 into the early morning. Data from OKX points to forced buying by traders who had bet on lower prices. Short liquidations on OKX’s bitcoin perpetual swaps totaled about $15.7 million from 11 a.m. Wednesday through 7 a.m. Thursday, compared with about $6.3 million in long liquidations. On Deribit, the funding rate on bitcoin perpetual futures was negative through Wednesday afternoon, meaning short sellers were paying to hold their positions, and turned positive by Thursday morning. Chip stocks and bitcoin price rise before the open Bitcoin price dipped to $44,753.37 at 4:10 a.m. Thursday, its low for the night, and began climbing after 5 a.m. It jumped from about $45,230 at 5:30 a.m. to $45,637.86 at 5:31 a.m., breaking above $45,500, and reached the $45,800 high at 6:10 a.m. It has held between about $45,610 and $45,790 after the high. U.S. stock futures ro</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg" medium="image"/>
 </item>
 <item>
 <title>Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis</title>
@@ -840,17 +972,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg" medium="image"/>
 </item>
 <item>
-<title>Rising demand for charity's food and fuel vouchers</title>
-<link>https://www.bbc.co.uk/news/articles/c59vwz90pwvlo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">a1074f6ba144b1b0d60336fa25873996afab546762811ef3c5538e4759dd38cc</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 09:36:04 +0000</pubDate>
-<description>The charity Caring Cooks says an increasing number of working families are asking for support.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/43cc/live/39ae7c80-f9fb-11f1-b462-6bbda1ac84cb.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/43cc/live/39ae7c80-f9fb-11f1-b462-6bbda1ac84cb.jpg" medium="image"/>
-</item>
-<item>
 <title>Zcash activates quantum-resistant payments in latest network upgrade</title>
 <link>https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade</link>
 <guid isPermaLink="false">d6a21ffaa85c1205cfb6f4849bc467c3fc31d94c429433613fa0d3d5377ba304</guid>
@@ -871,17 +992,6 @@
 <description>Bitcoin rose alongside technology stocks, but the Crypto Fear &amp; Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg" medium="image"/>
-</item>
-<item>
-<title>What we know about Andy Burnham's 10-year plan</title>
-<link>https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">88e65b73180c766bc5a5b2d8d1ac66692d8e78121358a47606d4f80d23734041</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 07:10:05 +0000</pubDate>
-<description>Further announcements are expected today as Andy Burnham unveils his "10-year plan".</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93f0/live/cfc2b910-f9e8-11f1-a427-219a16e113e9.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93f0/live/cfc2b910-f9e8-11f1-a427-219a16e113e9.jpg" medium="image"/>
 </item>
 <item>
 <title>India and EU sign 'mother of all deals' as Trump reshapes global trade</title>
@@ -1005,17 +1115,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png" medium="image"/>
 </item>
 <item>
-<title>Commodity markets split on 24/7 trading as crypto platforms gain ground</title>
-<link>https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground</link>
-<guid isPermaLink="false">d7ce7d5fa2ff5d6f4b1e3eddecb8d94d74cde2472d1b1045def05ae3df9e7d76</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 16 Dec 2026 21:19:53 +0000</pubDate>
-<description>Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png" type="image/png"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png" medium="image"/>
-</item>
-<item>
 <title>Google to pay record $1bn over 'pushing' AI tools on children and schools</title>
 <link>https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">eb1bb2ceb1f4ed38b2e59198c43fe6fbb87e4da421565791be837c9b65f7719e</guid>
@@ -1038,17 +1137,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Drift Foundation says recovery efforts will continue despite Velocity closure</title>
-<link>https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity</link>
-<guid isPermaLink="false">e30b2954b855e100d53488af2a42040c1cb643349a7b037008b10b50d4e4e345</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 16 Dec 2026 20:20:56 +0000</pubDate>
-<description>Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png" type="image/png"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png" medium="image"/>
-</item>
-<item>
 <title>Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence</title>
 <link>https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers</link>
 <guid isPermaLink="false">9b60ba680e435417819748b1539cced943d4983385b034a36342b195bfaac841</guid>
@@ -1069,17 +1157,6 @@
 <description>The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Gemini seeks $50M debt raise, flags potential Bitcoin sales</title>
-<link>https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales</link>
-<guid isPermaLink="false">5ad39c316c454bc14886932a252f4968216c7c6d8c908a037a656b790d74bfdf</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 16 Dec 2026 18:54:11 +0000</pubDate>
-<description>The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png" type="image/png"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png" medium="image"/>
 </item>
 <item>
 <title>US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw</title>
@@ -1225,17 +1302,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Evolve to pay NY AG $1.1M over data breach</title>
-<link>https://www.bankingdive.com/news/evolve-pay-ny-ag-1-1m-data-breach/885956</link>
-<guid isPermaLink="false">23223486c858a186e700caf4e48c6972345713209361f33b7da2b1e88dd457e1</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 19:42:50 +0000</pubDate>
-<description>The West Memphis, Arkansas-based bank reviewed only some of the files it believed to be compromised following a 2023-24 data breach, according to New York’s attorney general.</description>
-<enclosure url="https://imgproxy.divecdn.com/JS1DtbjpRAiz9R3xL-6bqPV89z4X-hNqF25BnZxd3tQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQyNDAwMTY0LmpwZw==.webp" type="image/webp"/>
-<media:content url="https://imgproxy.divecdn.com/JS1DtbjpRAiz9R3xL-6bqPV89z4X-hNqF25BnZxd3tQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQyNDAwMTY0LmpwZw==.webp" medium="image"/>
-</item>
-<item>
 <title>Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal</title>
 <link>https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal</link>
 <guid isPermaLink="false">237fd3809e2a965bca7088743ee8adee9b0af98761cdb748dc242feecaef8031</guid>
@@ -1278,17 +1344,6 @@
 <description>Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/12/most-traded-assets-on-decrypt-gID_7.png" type="image/png"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/12/most-traded-assets-on-decrypt-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Huntington investigates ‘social engineering’ incident</title>
-<link>https://www.bankingdive.com/news/huntington-investigates-social-engineering-incident/885921</link>
-<guid isPermaLink="false">093884b62d76726f92bd96d20b1a25c8a149a6f85fff80c63ad946e03f0283cd</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 17:24:53 +0000</pubDate>
-<description>Reports of the cyber incident dragged the bank’s stock to its lowest value in 18 months.</description>
-<enclosure url="https://imgproxy.divecdn.com/IIsuwqYzpIdiIUJ5o7GEiC7RV2r8DNXBSHa4QWlVO1g/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMjAyOS5qcGc=.webp" type="image/webp"/>
-<media:content url="https://imgproxy.divecdn.com/IIsuwqYzpIdiIUJ5o7GEiC7RV2r8DNXBSHa4QWlVO1g/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMjAyOS5qcGc=.webp" medium="image"/>
 </item>
 <item>
 <title>Bitcoin Is Now Down 64% From Its Peak: What Happens Next?</title>
@@ -1346,28 +1401,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims</title>
-<link>https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims</link>
-<guid isPermaLink="false">e60e43b9fc3e0e5b2dbfc6dec36d7d23a87cfe5757938c3f5eafd5f2437343c4</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 11:11:07 +0000</pubDate>
-<description>French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-crime-decrypt-style-1-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-crime-decrypt-style-1-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto</title>
-<link>https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto</link>
-<guid isPermaLink="false">600b64c8fbf513293d4853a26c293dbc4767bafdaf32193967145b5155d561fa</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 10:40:27 +0000</pubDate>
-<description>Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg" medium="image"/>
-</item>
-<item>
 <title>Will the Nvidia scandal help rival chip makers?</title>
 <link>https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">9b3f5107501d4776cd668bd7be8e8ec413f15c826b71e841a49d55f534b15b3e</guid>
@@ -1377,28 +1410,6 @@
 <description>With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg" medium="image"/>
-</item>
-<item>
-<title>Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.</title>
-<link>https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto</link>
-<guid isPermaLink="false">19b75dd810a0aea6db10ef9116416ea343feb47902b0db13ed14498a2f47885c</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 14 Dec 2026 22:36:03 +0000</pubDate>
-<description>Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a "family member" raised concerns about potential harassment.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/12/Homem-Pensativo-em-Estilo-Pop-Art-gID_7.png" type="image/png"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/12/Homem-Pensativo-em-Estilo-Pop-Art-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors</title>
-<link>https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors</link>
-<guid isPermaLink="false">5217326a153b78640213ae82d398f75589b845080f09d093114860783396671b</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Mon, 14 Dec 2026 22:09:44 +0000</pubDate>
-<description>Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 compliance deadline.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg" medium="image"/>
 </item>
 <item>
 <title>A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'</title>

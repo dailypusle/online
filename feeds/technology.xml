@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Meta can use your Muse conversations to personalize ads on Facebook and Instagram</title>
+<link>https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram</link>
+<guid isPermaLink="false">17a342e24c60f88c1f1ece648633700747d236fcf6529d3724e3e25297a72e8a</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 02:24:49 +0000</pubDate>
+<description>Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.</description>
+<enclosure url="https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg" medium="image"/>
+</item>
+<item>
 <title>Linux app support fixes one of the Googlebooks’ biggest problems</title>
 <link>https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab</link>
 <guid isPermaLink="false">1169268bea83ed9d7ca3a0cedb489dda7dc6e5bf1e9fbaabb47d4d0d9c30fc35</guid>
@@ -684,17 +695,6 @@
 <description>VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in the company’s flagship ESX hypervisor and Cloud Foundation suite, plus the Workstation and Fusion desktop hypervisors. It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host. The culprit is a virtual SVGA device, and the flaw is only present in VMs that have 3D graphics enabled. If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host. VMware has updated its software to address the issues. If it’s not possible to install that new code – VMware acknowledges that the pre-holiday timing of its advisory is “not optimal” – users can disable 3D graphics in a VM. VMware warns that doing so “requires a guest operating system reboot for every virtual machine that has 3D graphics enabled.” CVE-2026-149557 affects only Workstation and Fusion. It’s also a 9.3-rated heap-overflow vulnerability that can allow attackers to execute code on the host. The vulnerability is in the Plan 9 Filesystem Protocol, which enables communication between guest and host and is disabled by default. CVE-2026-149558 also earned a 9.3 rating and only impacts Workstation and Fusion. It’s an easier one to handle as it is only present in the VMXNET3 virtual network adapter. No other vNIC has the problem. Also on Thursday, VMware addressed CVE-2026-126533, a 9.9-rated Kubernetes flaw present in its vSphere Supervisor, Data Services Manager, vSphere Kubernetes, Cloud Foundation, vSphere Foundation and VMware Telco Cloud Platform products. The flaw is present in Kubernetes' kube-controller-manager and k8s.io/client-go tools, which expose the garbage collector's privileged service account and grant cluster-wide access across every namespace of an affected cluster and of any Kubernetes clusters it manages. VMware’s products aren’t immune to that, so the Broadcom business unit has recommended mitigation strategies that we can’t see as Virtzilla’s knowledge base articles are only accessible to those with appropriate product licenses. The Kubernetes project advises upgrading to patched versions of kube-controller-manager and k8s.io/client-go v0.37.4. At a guess, VMware offers the same advice, with some details on how to do the upgrade for its products. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=5305212&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5305212&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'</title>
-<link>https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money</link>
-<guid isPermaLink="false">5ce3efefc574eccab2190222570acb84b94c4146c4dd7211d3d41d9225235c34</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 06:11:10 +0000</pubDate>
-<description>The Justice Department has charged Block for allowing bad actors to use Cash App for suspicious or criminal transactions worth billions of dollars.</description>
-<enclosure url="https://www.engadget.com/img/gallery/block-is-fined-nearly-1-billion-for-allowing-cash-app-to-become-a-fast-lane-for-dirty-money/l-intro-1797573968.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/block-is-fined-nearly-1-billion-for-allowing-cash-app-to-become-a-fast-lane-for-dirty-money/l-intro-1797573968.jpg" medium="image"/>
 </item>
 <item>
 <title>Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already</title>

@@ -4,15 +4,70 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>Powerful Northeast storm expected to bring rain, snow, gusty winds</title>
+<title>Nor'easter could disrupt travel as millions head home after Christmas</title>
+<link>https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm</link>
+<guid isPermaLink="false">aab7b7a967471c566d67033b13c887a7d989d85da809eae65ce1c067325165a7</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Sat, 26 Dec 2026 23:30:51 +0000</pubDate>
+<description>The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country. (Image credit: Yuki Iwamura)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x5635+0+0/resize/8453x5635!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x5635+0+0/resize/8453x5635!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg" medium="image"/>
+</item>
+<item>
+<title>US Navy warship spotted near Cuba</title>
+<link>https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986</link>
+<guid isPermaLink="false">d8fb1a3e4c612eeaff79ba22e7a8f06531fa8c37f506eb78669cf278fc3dc108</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 26 Dec 2026 23:01:29 +0000</pubDate>
+<description>The Pentagon said the U.S. is conducting "training events" in the area.</description>
+<enclosure url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Four killed, including three children, in stabbing in Florida apartment</title>
+<link>https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590</link>
+<guid isPermaLink="false">7b35830520afcfc2823a1d38fb8f489a40a33e4cdb540ba5a0a6d73ea9affb96</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 26 Dec 2026 22:10:19 +0000</pubDate>
+<description>Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said</description>
+<enclosure url="https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Powerful storm heads towards the Northeast this weekend</title>
 <link>https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676</link>
 <guid isPermaLink="false">b838d444a21338b4592cb9af310aa1a0be22b96bb9043f71bef3457aa9942bb4</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Sat, 26 Dec 2026 20:34:41 +0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 22:02:34 +0000</pubDate>
 <description>A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday.</description>
 <enclosure url="https://s.abcnews.com/images/US/storm-new-york-ap-jt-261226_1798314208183_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/storm-new-york-ap-jt-261226_1798314208183_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Iran live updates: Iran-backed group in Iraq appears to threaten US embassy</title>
+<link>https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait?id=139085063</link>
+<guid isPermaLink="false">82f8b157734aa042bbad725115538a771cbdd96394edd5950ce011edeeaf2d3e</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 26 Dec 2026 21:57:41 +0000</pubDate>
+<description>President Donald Trump told Axios on Wednesday that he is "thinking" about resuming operations, but "nothing urgent. Nothing quick."</description>
+<enclosure url="https://s.abcnews.com/images/International/us-embassy-baghdad-gty-jt-260311_1773265001107_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/us-embassy-baghdad-gty-jt-260311_1773265001107_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends</title>
+<link>https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends</link>
+<guid isPermaLink="false">7784cd4d137bd5835185a2b17aaa8403e3c20f1c19b1445794f81cc87e8432f9</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 26 Dec 2026 21:11:33 +0000</pubDate>
+<description>Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a "massive" new strike.</description>
+<enclosure url="https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg" medium="image"/>
 </item>
 <item>
 <title>Hezbollah supporters keep up Beirut airport roads blockade in fresh protests</title>
@@ -24,28 +79,6 @@
 <description>Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are seeking to disarm the Iran-backed group.</description>
 <enclosure url="https://s.france24.com/media/display/87041980-0163-11f2-bfbb-216aed18483f/w:1024/p:16x9/767e9919e183a89bef29e738fa1a66829d035ae4.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/87041980-0163-11f2-bfbb-216aed18483f/w:1024/p:16x9/767e9919e183a89bef29e738fa1a66829d035ae4.jpg" medium="image"/>
-</item>
-<item>
-<title>US Navy warship spotted near Cuba</title>
-<link>https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986</link>
-<guid isPermaLink="false">d8fb1a3e4c612eeaff79ba22e7a8f06531fa8c37f506eb78669cf278fc3dc108</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sat, 26 Dec 2026 19:27:14 +0000</pubDate>
-<description>The Pentagon said the U.S. is conducting "training events" in the area.</description>
-<enclosure url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Four killed, including three children, in stabbing in Florida apartment</title>
-<link>https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590</link>
-<guid isPermaLink="false">7b35830520afcfc2823a1d38fb8f489a40a33e4cdb540ba5a0a6d73ea9affb96</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sat, 26 Dec 2026 19:17:00 +0000</pubDate>
-<description>Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said</description>
-<enclosure url="https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Israeli strikes on Gaza kill at least 11, including child</title>
@@ -422,26 +455,15 @@
 <media:content url="https://s.france24.com/media/display/fdc85f1c-00fb-11f2-b51c-b345180e84f4/w:1024/p:16x9/AFP-20260507-B23Q2JB-v1-HighRes-ChadArmedForces.jpg" medium="image"/>
 </item>
 <item>
-<title>Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat</title>
+<title>Polish army says airspace breached by Russian drone</title>
 <link>https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends</link>
 <guid isPermaLink="false">6479ae4635145ab66a167d3de8f57f4d1963b1297be54314289a89deafb98530</guid>
 <source>France 24</source>
 <category>world</category>
 <pubDate>Sat, 26 Dec 2026 06:05:34 +0000</pubDate>
-<description>More than 3,000 residential apartment blocks in Kyiv were left without heat in near-freezing temperatures after Russia launched an attack "less than an hour" after a 48-hour Christmas ceasefire ended, President Volodymyr Zelensky said on Saturday. The strikes on Ukraine's capital killed at least one person and wounded 13 others. Follow our liveblog for the latest developments.</description>
-<enclosure url="https://s.france24.com/media/display/8b2557e8-012e-11f2-b9ac-216aed18483f/w:1024/p:16x9/2026-12-26T092113Z-1638305501-RC2KFPAYBRHA-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/8b2557e8-012e-11f2-b9ac-216aed18483f/w:1024/p:16x9/2026-12-26T092113Z-1638305501-RC2KFPAYBRHA-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg" medium="image"/>
-</item>
-<item>
-<title>Heavy rain and possible flooding on way after very mild Christmas Day</title>
-<link>https://news.sky.com/story/very-mild-christmas-day-gives-way-to-heavy-rain-and-possible-flooding-13627433</link>
-<guid isPermaLink="false">9602bfc3e04f44ceddcb850c7fc44a8a1c83f025f9129e5b89eafc82522451f3</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sat, 26 Dec 2026 03:22:00 +0000</pubDate>
-<description>Heavy rain will follow one of the mildest Christmas Days on record, as forecasters warn of possible flooding on Boxing Day.</description>
-<enclosure url="https://e3.365dm.com/26/08/1920x1080/skynews-tynemouth-uk-weather_7313532.jpg?20260804111117" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/08/1920x1080/skynews-tynemouth-uk-weather_7313532.jpg?20260804111117" medium="image"/>
+<description>A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on NATO's eastern ​flank after ‌a series of similar incidents. Earlier, Russian strikes on Ukraine's capital Kyiv killed at least one person and wounded 13 others after a 48-hour Christmas ceasefire ended. Read about the day’s events as they unfolded on our liveblog.</description>
+<enclosure url="https://s.france24.com/media/display/ef1ae1a0-0165-11f2-838b-dda51d11c6f2/w:1024/p:16x9/2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/ef1ae1a0-0165-11f2-838b-dda51d11c6f2/w:1024/p:16x9/2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg" medium="image"/>
 </item>
 <item>
 <title>'Huge uptick' in scams to come as cyber attacks could get worse, experts say</title>
@@ -488,17 +510,6 @@
 <media:content url="https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg" medium="image"/>
 </item>
 <item>
-<title>Iran live updates: Tanker hit off Saudi coast, UKMTO says</title>
-<link>https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait?id=139085063</link>
-<guid isPermaLink="false">82f8b157734aa042bbad725115538a771cbdd96394edd5950ce011edeeaf2d3e</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 25 Dec 2026 18:56:33 +0000</pubDate>
-<description>President Donald Trump told Axios on Wednesday that he is "thinking" about resuming operations, but "nothing urgent. Nothing quick."</description>
-<enclosure url="https://s.abcnews.com/images/International/Oman-DB-261224_1798113341628_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/International/Oman-DB-261224_1798113341628_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>Storms continue to disrupt travel as the holidays provide no break from winter's grasp</title>
 <link>https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp</link>
 <guid isPermaLink="false">528e6321fbd2add0c164b2a52b3abe5afb9a60e461ff70589767805bc724297b</guid>
@@ -521,17 +532,6 @@
 <media:content url="https://s.france24.com/media/display/60435426-0093-11f2-bb16-c96e65c7c051/w:1024/p:16x9/08b64fcb6d2ec2f7abfcb46217fcd6eaf04d2745.jpg" medium="image"/>
 </item>
 <item>
-<title>Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult</title>
-<link>https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult</link>
-<guid isPermaLink="false">59a668fe52aa3d0f63efb6af39f296f87692ef8b96dc012d717de58d5a98fdf8</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Fri, 25 Dec 2026 17:33:44 +0000</pubDate>
-<description>New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste. (Image credit: arlutz73/Getty Images)</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2121x1414+0+0/resize/2121x1414!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2F51%2F2f54115e43aab8f43fe2407bedfa%2Fgettyimages-1334543280.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2121x1414+0+0/resize/2121x1414!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2F51%2F2f54115e43aab8f43fe2407bedfa%2Fgettyimages-1334543280.jpg" medium="image"/>
-</item>
-<item>
 <title>WATCH: "Frozen" sculptures come to life in ice</title>
 <link>https://abcnews.com/video/139180814</link>
 <guid isPermaLink="false">f7e376b7e747827fbdcec14b1bb4067cb46b414df179d99d0a56f5409b88d208</guid>
@@ -552,17 +552,6 @@
 <description>Britain's King Charles III warned that new technologies must not be allowed to "eclipse" the "light of humanity" and described the desire to help those in need as "the very essence ... of what it means to be human" in his annual Christmas Day broadcast.</description>
 <enclosure url="https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1024/p:16x9/AP26357626118681.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1024/p:16x9/AP26357626118681.jpg" medium="image"/>
-</item>
-<item>
-<title>Ex-PM Hasina plans to enter Bangladesh</title>
-<link>https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh</link>
-<guid isPermaLink="false">ceffda6dd7ed7ab3b6eceeafe23863e97c3c20cd4112e717bb1048062d46c696</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 25 Dec 2026 16:42:59 +0000</pubDate>
-<description>Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in India, her potential return has heightened political tensions in Bangladesh, where at least 26 people have been killed in clashes since November. Jack Pownall reports.</description>
-<enclosure url="https://s.france24.com/media/display/e2af9f76-0081-11f2-bdcd-b345180e84f4/w:1024/p:16x9/EN-20261225-160728-160919-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/e2af9f76-0081-11f2-bdcd-b345180e84f4/w:1024/p:16x9/EN-20261225-160728-160919-CS.jpg" medium="image"/>
 </item>
 <item>
 <title>WATCH: The stories that made us smile this holiday season</title>
@@ -662,6 +651,17 @@
 <description>Dr. Tina Wismer with the ASPCA Poison Control discusses what to know about keeping every member of the household safe this holiday season.</description>
 <enclosure url="https://s.abcnews.com/images/US/261224_abcnl_4p_aspca_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/261224_abcnl_4p_aspca_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Sir Ranulph Fiennes's stepson says visiting him for first time in two years is 'best Christmas present'</title>
+<link>https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333</link>
+<guid isPermaLink="false">d1c03f6b38515db569ce3adf2d9423aaf1427cec63c337fc6ee21090fd1e287c</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Thu, 24 Dec 2026 22:39:00 +0000</pubDate>
+<description>Sir Ranulph Fiennes received a Christmas visit from his stepson for the first time in more than two years after a judge suspended the adventurer's wife's lasting power of attorney.</description>
+<enclosure url="https://e3.365dm.com/26/09/1920x1080/skynews-ranulph-fiennes-explorer_7364602.jpg?20260930034701" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/09/1920x1080/skynews-ranulph-fiennes-explorer_7364602.jpg?20260930034701" medium="image"/>
 </item>
 <item>
 <title>Administration must restore names of ICE detainees that 'disappeared' from database</title>

@@ -4,6 +4,149 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Here's how much a cell phone plan cost in 2016 vs 2026</title>
+<link>https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026</link>
+<guid isPermaLink="false">e69628c22adaa1089e30dc4f66de589fea848a041f75edd8b4831a8f48f94369</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 01:30:00 +0000</pubDate>
+<description>While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years.</description>
+<enclosure url="https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg" medium="image"/>
+</item>
+<item>
+<title>What actually happens when an EV runs out of battery power while you're driving?</title>
+<link>https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens</link>
+<guid isPermaLink="false">56f4b62f17a121e76ca62a647f4277bfe5bb59654074032cc1ea3b329bfdd0ba</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 00:30:00 +0000</pubDate>
+<description>Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-actually-happens-when-an-ev-runs-out-of-battery-power-while-youre-driving/l-intro-1797013897.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-actually-happens-when-an-ev-runs-out-of-battery-power-while-youre-driving/l-intro-1797013897.jpg" medium="image"/>
+</item>
+<item>
+<title>What causes your phone to get hot while charging and when should you be worried?</title>
+<link>https://www.engadget.com/2354132/causes-phone-hot-while-charging</link>
+<guid isPermaLink="false">0197b1c75ffcd77852d44d4224b7e76dea8872a8a531a66ab90141c110c3fc80</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-causes-your-phone-to-get-hot-while-charging-and-when-should-you-be-worried/l-intro-1797000077.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-causes-your-phone-to-get-hot-while-charging-and-when-should-you-be-worried/l-intro-1797000077.jpg" medium="image"/>
+</item>
+<item>
+<title>What is Sleep Mode on your Fitbit and when should you use it?</title>
+<link>https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit</link>
+<guid isPermaLink="false">0efa7cc3a7e2b8384bbfc221506a71a6e5831dfa367dffc51c95edd0422cc0cd</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 23:30:00 +0000</pubDate>
+<description>Keep your screen dim when you toss and turn.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-is-sleep-mode-on-your-fitbit-and-when-should-you-use-it/l-intro-1797015375.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-is-sleep-mode-on-your-fitbit-and-when-should-you-use-it/l-intro-1797015375.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic under fire for hoovering up metadata on Claude users</title>
+<link>https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</link>
+<guid isPermaLink="false">e5ab1b481c7352a3c591980ac975b49b5db3e6ab4ec8dbc327656492b75b46e9</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 22:03:09 +0000</pubDate>
+<description>If you use Claude Desktop or the Claude Code CLI, Anthropic might have collected a treasure trove of metadata about your system. A company employee has acknowledged that some of the data collection was part of a test. It is not unusual for large software developers to collect anonymized metadata from users' computers – the keyword here being anonymized. But the volume of data Anthropic's applications were reportedly capable of collecting could be enough to build a detailed profile of a customer, including their username, regional settings, activity, and system configuration. Posting to the social network formerly known as Twitter, a Chinese-language user with the handle @WildVariable01 highlighted reports of a device inspection module called Umber Finch in Claude Desktop and a separate data collection mechanism in the Claude Code CLI. The user listed 128 data points and checks across the two apps, including: Regional and language settings Unique device identifiers Computer hardware information Network and proxy information User activity Windows system and security status Virtual machine and cloud server environments Client and runtime environment Account and Git repository information from the Claude Code CLI The post also linked to a GitHub repo detailing the findings. In response to the post, Addy Osmani, a member of Anthropic's technical staff who works on Claude Code, wrote : "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention." Following the post, the devs behind the GitHub repo confirmed that Umber Finch had been removed from the latest Windows and macOS builds of Claude Desktop. "Confirmed: The Windows and macOS versions of Claude Desktop 20.3155.2 no longer contain the Umber Finch device inspection module. The official installation packages no longer contain umber-finch.bin, and all related code has disappeared from app.asar. We found no trace of it in the Linux version's app.asar either," the devs wrote in a post translated from Chinese. However, it is necessary to remind everyone that this functionality could still be added back at some point in the future, or could appear in a different guise. While Osmani was the first to acknowledge the extent of Anthropic's snooping, he emphasized in a separate post that he had "zero involvement in this change being shipped and pushed for it to be removed as soon as I learned what happened." "I feel it was overzealous in what was being collected. For folks who have followed me, I deeply care about developer experience and have asked that we hold a way higher bar here," he said. El Reg has reached out to Anthropic for comment regarding the extent of its metadata collection scheme, how it used the data collected, how many users were affected, and whether metada</description>
+<enclosure url="https://image.theregister.com/?imageId=5318509&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318509&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Trump's attempts to prop up coal aren't working</title>
+<link>https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working</link>
+<guid isPermaLink="false">9f47467b07da427d19f866c6085670ef94ef6b04e938cd01bd6e8c21c97b024c</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 21:06:04 +0000</pubDate>
+<description>Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the same period a year before. The added demand is being met by a mix of generating sources—though despite the Trump administration's promises, coal use is down by over six percent, dropping it to just 15 percent of the overall generation. (You can always find the most recent month's data, along with links to past months, at the EIA website .) If you look at the fraction of the grid derived from each source of power, then not a lot has changed compared to the same period a year before. Natural gas, nuclear, hydro, and wind were all within a fraction of a percent of where they were the year prior, with any apparent differences due rounding to the nearest integer. The exceptions are solar, which is up over a percent, and coal, which is down by 1.5 percent. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481.jpg" medium="image"/>
+</item>
+<item>
+<title>Don't throw away your old Fitbit: Here's what still works after the Google Health switch</title>
+<link>https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit</link>
+<guid isPermaLink="false">2e030e145b57032331c8d4dc335ee27cd4d107d3193f5f180b61a54a52a5374f</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 21:00:00 +0000</pubDate>
+<description>Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app. Here's what works, what doesn't and how to reconnect third-party apps.</description>
+<enclosure url="https://www.engadget.com/img/gallery/dont-throw-away-your-old-fitbit-heres-what-still-works-after-the-google-health-switch/l-intro-1796919501.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/dont-throw-away-your-old-fitbit-heres-what-still-works-after-the-google-health-switch/l-intro-1796919501.jpg" medium="image"/>
+</item>
+<item>
+<title>Starlink praised for quick patch of RCE vuln in Dishy terminal</title>
+<link>https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495</link>
+<guid isPermaLink="false">b5fb43e3f7b4fcd6dfc0e0f439b9b103a83da9d9fc9ed0b783fc73d00902beb7</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 20:40:38 +0000</pubDate>
+<description>Millions of people rely on SpaceX’s Starlink satellite internet service, which, as you might expect, has made it a target for ne'er-do-wells looking to disrupt said access. This week at the Chaos Communication Congress in Hamburg, Germany, a pair of Vienna University of Technology researchers, Georg Felber and Johannes Berndorfer, demonstrated a remote full-chain exploit which enabled them to gain full control of a Starlink user terminal, which you may recognize by its nickname, Dishy. But before you get too concerned, the ISP patched it back in March after the researchers pointed it out confidentially. Exploiting the Starlink network, Berndorfer notes, is of particular interest to Russian and Chinese militaries, which have highlighted the strategic importance of the network. That’s hardly surprising given that both the US and Ukrainian militaries use the Elon-net for certain comms functions. The exploit was not trivial. Berndorfer, an embedded systems security researcher, and Felber, a binary and kernel exploit wizard, took months to find it. To start, they disassembled the dishes and extracted their firmware. Then they patched QEMU, a popular emulation platform, to run the firmware kernel. This, Felber says, took months of work on its own before they were able to get the kernel running. Eventually, they discovered a network service called sxtftpd running on the user terminal that delivers firmware updates to Starlink’s advanced power supply unit (APSU) – essentially a glorified PoE injector. Felber goes into gratuitous detail on the software exploit in his CCC presentation, which you can find here , but in a nutshell, by impersonating the file server’s client, the researchers were able to trigger a stack overflow, corrupting the terminal’s memory in such a way as to gain remote code execution. The exploit is notable in that it didn’t rely on physical access to the Dishy itself. Instead, hijackers needed direct network access to the terminal, either over Ethernet or through the supplied Starlink router operating in bypass mode. That’s a considerably lower barrier to entry than physically cracking open the dish, but simply gaining access to the target’s Wi-Fi network wouldn’t necessarily have been enough. The initial exploit was developed using a pair of first-gen Dishies, but was later found to work on the entire lineup of Starlink terminals. Felber and Berndorfer informed SpaceX when they discovered it – before they told the public – and SpaceX almost immediately issued a patch that closed the hole. Berndorfer offered high praise for the company's reaction. “That’s not normal. Colleagues of ours have reported flaws to other companies and those flaws stayed open for months,” he said in a university blog post this week. The duo say that, in addition to patching its Starlink terminals, the company invited them to discuss the exploit with its engineers, paid out a “substantial bug bounty,” and provided them with security hardware and research acces</description>
+<enclosure url="https://image.theregister.com/?imageId=243874&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=243874&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Scientists turned fish cells into lasers</title>
+<link>https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers</link>
+<guid isPermaLink="false">3b483c9d0e744e98bab1807d8937bb95df9d4b76fe075fc87deba30f9e489e30</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 19:35:02 +0000</pubDate>
+<description>Last year, we told you about the discovery that iridescent peacock feathers can emit laser light when dyed multiple times—the first example of a biolaser cavity within the animal kingdom. Now the same team has produced laser emissions from the cells of neon tetras (a colorful aquarium fish), according to a new paper published in the journal APL Photonics. As previously reported , the bright iridescent colors in things like peacock feathers and butterfly wings don’t come from pigment molecules but rather from how the materials are structured. The scales of chitin (a polysaccharide common to insects) in butterfly wings, for example, are arranged like roof tiles. They form a diffraction grating that produces the entire spectrum of light, much like a prism. In the case of peacock feathers, it's the regular, periodic nanostructures of the barbules —fiber-like components composed of ordered melanin rods coated in keratin—that put out the iridescent colors. Different colors correspond to different spacing of the barbules. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg" medium="image"/>
+</item>
+<item>
+<title>There's a good reason why USBs have decimal point formats</title>
+<link>https://www.engadget.com/2354156/why-usb-have-decimal-point-formats</link>
+<guid isPermaLink="false">e286e9f5f04609b428bebb47fbdef69bce4ac9f681952fa4ccd5a3dbc761e709</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 19:30:00 +0000</pubDate>
+<description>Not all USB cords, ports and peripherals are created equal. But there's an easy way to tell which ones are better. Here's the DL on USB numbers.</description>
+<enclosure url="https://www.engadget.com/img/gallery/theres-a-good-reason-why-usbs-have-decimal-point-formats/l-intro-1796923703.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/theres-a-good-reason-why-usbs-have-decimal-point-formats/l-intro-1796923703.jpg" medium="image"/>
+</item>
+<item>
+<title>The simple way to stop videos from automatically playing in any browser</title>
+<link>https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser</link>
+<guid isPermaLink="false">483dfbd681f35c2c841b8f7173e5256be10745e7c405a76470404e684d52ad23</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+<description>Tired of your watch habits becoming public knowledge? See which browsers allow you to disable video autoplay and which set you up for awkward moments.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-simple-way-to-stop-videos-from-automatically-playing-in-any-browser/l-intro-1796834392.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-simple-way-to-stop-videos-from-automatically-playing-in-any-browser/l-intro-1796834392.jpg" medium="image"/>
+</item>
+<item>
+<title>5 disadvantages of using an OLED monitor (other than burn-in)</title>
+<link>https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor</link>
+<guid isPermaLink="false">a4c6776d3344ed18bafa289e7af51de7e0d6f288d5fbb5836ec7740140043b39</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 18:15:00 +0000</pubDate>
+<description>Looking to make the upgrade from LCD to OLED on your monitor? Whether its for work or play, there are some things to consider.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-disadvantages-of-using-an-oled-monitor-other-than-burn-in/l-intro-1797002757.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-disadvantages-of-using-an-oled-monitor-other-than-burn-in/l-intro-1797002757.jpg" medium="image"/>
+</item>
+<item>
+<title>The clever trick Costco and other retailers use to sell TVs</title>
+<link>https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else</link>
+<guid isPermaLink="false">9012413275abed2b0e04062aec4e8668defdbe0dbe8a3549fcc4c57e9d15573d</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 17:45:00 +0000</pubDate>
+<description>Costco's TVs look just like the ones at Walmart or Best Buy, but one small detail changes how you shop. Here's what to check before you buy.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-clever-trick-costco-and-other-retailers-use-to-sell-tvs/l-intro-1797285500.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-clever-trick-costco-and-other-retailers-use-to-sell-tvs/l-intro-1797285500.jpg" medium="image"/>
+</item>
+<item>
 <title>Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate</title>
 <link>https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate</link>
 <guid isPermaLink="false">0924ac1c22a37094c3ce1b5d127a92217f8cb8f9114d46ae8b070f6442b3fc74</guid>
@@ -310,105 +453,6 @@
 <description>Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.</description>
 <enclosure url="https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg" medium="image"/>
-</item>
-<item>
-<title>The One UI 9 features missing from the Samsung Galaxy S24 Ultra</title>
-<link>https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra</link>
-<guid isPermaLink="false">379908904e488ee11a4351de2a57dc2f5bc832ad76dfae490e9708ce2c1fce39</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 01:30:00 +0000</pubDate>
-<description>Despite having the hardware capabilities, the S24 isn't getting several of the new features.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/l-intro-1797089613.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/l-intro-1797089613.jpg" medium="image"/>
-</item>
-<item>
-<title>The sound system setup mistakes you do not want to make</title>
-<link>https://www.engadget.com/2354144/sound-system-setup-mistakes</link>
-<guid isPermaLink="false">1afb0c2feb41a7c32cbb474c3b12ab3728c69bbec73ee123bee36827116ea619</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 01:00:00 +0000</pubDate>
-<description>Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-sound-system-setup-mistakes-you-do-not-want-to-make/l-intro-1796932013.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-sound-system-setup-mistakes-you-do-not-want-to-make/l-intro-1796932013.jpg" medium="image"/>
-</item>
-<item>
-<title>5 creative ways to use iOS Shortcuts on your iPhone</title>
-<link>https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone</link>
-<guid isPermaLink="false">7fa2b42e688c76c86945ec802f573b618005da41cda118c7bac9d60d22751544</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 00:30:00 +0000</pubDate>
-<description>The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-creative-ways-to-use-ios-shortcuts-on-your-iphone/l-intro-1796830636.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-creative-ways-to-use-ios-shortcuts-on-your-iphone/l-intro-1796830636.jpg" medium="image"/>
-</item>
-<item>
-<title>The best small ereaders that aren't a Kindle</title>
-<link>https://www.engadget.com/2352447/best-small-ereaders</link>
-<guid isPermaLink="false">69322528d3992a5d42c49c7d3e26f9f70dc7540d8efc78ea3f7d7a0b27aa8579</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 00:15:00 +0000</pubDate>
-<description>If you're looking to jump ship from the Kindle, here are the best small ereaders out there.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-best-small-ereaders-that-arent-a-kindle/l-intro-1797503762.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-best-small-ereaders-that-arent-a-kindle/l-intro-1797503762.jpg" medium="image"/>
-</item>
-<item>
-<title>Your Apple AirPods can warn you when you leave them behind – here's how</title>
-<link>https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind</link>
-<guid isPermaLink="false">0272261179bc27a50321415f0f3334b04237232f8487452441ef1da89018cad9</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-<description>AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.</description>
-<enclosure url="https://www.engadget.com/img/gallery/your-apple-airpods-can-warn-you-when-you-leave-them-behind-heres-how/l-intro-1796939174.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/your-apple-airpods-can-warn-you-when-you-leave-them-behind-heres-how/l-intro-1796939174.jpg" medium="image"/>
-</item>
-<item>
-<title>The pros and cons of using dual SIM instead of two separate phones</title>
-<link>https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones</link>
-<guid isPermaLink="false">a3d669723f6be579f0683417799a193cbf9cae6babcca0a41f4a853a4dbcc713</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 27 Dec 2026 23:30:00 +0000</pubDate>
-<description>Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/l-intro-1797014008.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/l-intro-1797014008.jpg" medium="image"/>
-</item>
-<item>
-<title>What is a SATA drive and how long do they typically last?</title>
-<link>https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated</link>
-<guid isPermaLink="false">a10796581a3e2efbe5ea782959d0ce0cc8014816c906877f84d77869e21a78c9</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
-<description>Whether you're connecting a SATA drive directly to your PC or inside a USB-connected enclosure, it's important to keep drive's average lifespan in mind.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-is-a-sata-drive-and-how-long-do-they-typically-last/l-intro-1797875786.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-is-a-sata-drive-and-how-long-do-they-typically-last/l-intro-1797875786.jpg" medium="image"/>
-</item>
-<item>
-<title>4 cool ways to use your Android phone with your Googlebook laptop</title>
-<link>https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop</link>
-<guid isPermaLink="false">131c73746a3bd6a96e06a8fd5548e67be02a2d90cf0e483807fb601cdbf804e5</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
-<description>Googlebooks work best with an Android phone. Here's what they can do, together.</description>
-<enclosure url="https://www.engadget.com/img/gallery/4-cool-ways-to-use-your-android-phone-with-your-googlebook-laptop/l-intro-1797346494.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/4-cool-ways-to-use-your-android-phone-with-your-googlebook-laptop/l-intro-1797346494.jpg" medium="image"/>
-</item>
-<item>
-<title>Why some TSA checkpoints make you take your laptop out of your bag</title>
-<link>https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why</link>
-<guid isPermaLink="false">885da3865e20323759dfc426222e20a485d2b769637f97e404268d25c26bc039</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 27 Dec 2026 22:30:00 +0000</pubDate>
-<description>It all has to do with the type of scanners being used.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-some-tsa-checkpoints-make-you-take-your-laptop-out-of-your-bag/l-intro-1796850116.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-some-tsa-checkpoints-make-you-take-your-laptop-out-of-your-bag/l-intro-1796850116.jpg" medium="image"/>
 </item>
 <item>
 <title>Former Microsoft tester recalls the bugs that kept Windows printing on hold</title>
@@ -763,28 +807,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401.jpg" medium="image"/>
 </item>
 <item>
-<title>Starship’s triumph in Texas this week is a victory for NASA, too</title>
-<link>https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too</link>
-<guid isPermaLink="false">53cfc2c5e08f0d4686d4a3693d595bee55c6e682c44a9ee3c52a4dbcebf7446b</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 15:34:47 +0000</pubDate>
-<description>SpaceX took another key step this week toward full and rapid reusability with the safe return of both the first and second stages of its massive Starship rocket. Now nearly a quarter of a century old, SpaceX has spent every year bending its every effort toward this goal. And what an effort it has been. Seeking to build not just the most powerful rocket in the world but to optimize it to launch, land, and launch again in short order is akin to taking the steepest path up the tallest mountain. And on Tuesday, after decades of swimming against a raging current, the company reached its goal. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16.jpeg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16.jpeg" medium="image"/>
-</item>
-<item>
-<title>We found the crypto wallets used to funnel hundreds of millions to Trump and his sons</title>
-<link>https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons</link>
-<guid isPermaLink="false">24d2d1ab8e9a9830050d4a0b9eec5389e7cc74d5da7512cdc76b4f2a20b3feca</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 15:30:14 +0000</pubDate>
-<description>Digital records uncovered by ProPublica show how the cryptocurrency firm Donald Trump started with his sons has served as a conduit to rapidly move hundreds of millions of dollars to the president and his family, sometimes from people with checkered pasts or who needed a favorable ruling from his administration. Trump’s financial disclosure told the world how much he made from the company, World Liberty Financial. But neither the firm nor the president has explained exactly who the funds came from or when they ended up in his pocket. The records, a trail of public crypto transactions, detail when investments in World Liberty reached digital accounts ProPublica linked to the Trumps and reveal how the company worked almost like a Venmo account for the president and his sons. Until now, it has been impossible to track how the timing of the payouts aligned with the president’s public statements and actions. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>SpaceX ticks full recovery off its Starship list</title>
 <link>https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272</link>
 <guid isPermaLink="false">56499dfb685660d684f37f2bd1db27e4cd16e5d982296e5a6e490f8d971f6f99</guid>
@@ -1135,28 +1157,6 @@
 <description>The chipmaking industry logged a huge rise in revenue last quarter thanks to AI, but a bumpier road lies ahead thanks to growing US export restrictions and high prices killing consumer demand. According to market intelligence firm TrendForce, the semiconductor industry is swelling its coffers thanks to the continuing craze for AI infrastructure. This is good news for shareholders, but bad news for buyers, who face inflated prices all round. Its latest figures address the IC design industry, meaning companies that develop and sell chips but have them manufactured by other companies, such as contract manufacturing giant TSMC. This category includes well-known brands such as Nvidia and AMD, but not others such as Intel that own and operate their own chip factories. TrendForce says that this segment saw its revenue increase by 81 percent during the third quarter of 2026, compared with the same period last year, reaching $168.57 billion. The market watcher has used revenue figures adjusted to calendar year periods - some of the firms report earnings to a fiscal year. Two of the largest firms – Nvidia and Broadcom – saw triple digit year-on-year growth, it claims. Nvidia’s performance is partly due to its Vera Rubin datacenter AI platform turning over $20 billion in revenue for the firm during its first quarter of shipments, but the GPU giant’s networking business also contributed more than $21 billion. As for Broadcom, its performance is largely due to its XPU custom AI accelerator ASIC portfolio, which accounted for approximately 75 percent of it $24.6 billion revenue during the quarter, TrendForce claims. Three of its XPU designs entered mass production in 2026, with one additional design scheduled to enter production in each of 2027 and 2028. The Register covered Broadcom’s fiscal Q4, which ended on November 1, here . The Taiwanese market intelligence firm notes that the US has expanded existing geographical restrictions on advanced technology exports to also cover remote access to AI chips . This means that cloud operators that provide AI compute resources have to limit who is allowed to access them. The new restrictions came in the wake of allegations about Nvidia GPUs being smuggled into China , and have set many companies back in the country , formerly one of the largest markets for Nvidia. But it could have wider implications, such as affecting future datacenter construction, TrendForce says. Qualcomm recently cut jobs in its Alphawave datacenter subsidiary , for example. Demand for key equipment such as switches and optical modules could be impacted, as well as other components. And for chip design firms with more exposure to the consumer market, there may be disruption stemming from falling demand in areas such as the PC market. Analyst IDC recently forecast that PC shipments will fall 13.9 percent to 255 million units by the end of 2026, while smartphone shipments will decline 14 percent to 1.09 billion. Both markets are expected to shrink</description>
 <enclosure url="https://image.theregister.com/?imageId=259509&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=259509&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs</title>
-<link>https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236</link>
-<guid isPermaLink="false">419c961fd321dcde2edc51d2fb006dcbffe281ce33f54a9ea2ecd51c174cdb59</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
-<description>For the past three years – since its acquisition by Broadcom – VMware customers have been obliged to undergo successive waves of disruptive change. First came price hikes – driven by the shift from perpetual to bundled subscriptions – followed by rising support costs, technology and channel partner ecosystem shrinkage, and then divisive overhauls to partner programs. On top of these impositions comes the October 2027 deadline ending general support (including bug fixes and security patches) for VMware vSphere 8. After that date, customers face the prospect of shifting to a bundled subscription model widely seen as pricier and geared toward enterprise installs. These pressures have not occurred in isolation. At the same time IT teams are having to keep pace with relentless business demands. Most pressingly, they are tasked with facilitating deployment of agentic AI and cloud-native applications alongside modern containers and existing workloads running on traditional or virtualized infrastructure. And all of this while working around limitations in new hardware availability due to the global memory shortages causing higher prices, supply chain chokes and fulfillment uncertainty. IDC’s latest ‘ Enterprise Storage Systems Market Insights ’ tracker, for example, shows enterprise storage demand and spending increasing due to the surge in AI workloads. New and evolving compliance requirements in highly regulated sectors are also heightening data storage requirements. Mandates such as GDPR, HIPAA and SOX require companies to retain more sensitive records for longer. Traditional refresh model limitations For IT planners this string of industry upheavals means that traditional storage hardware refresh cycles – which once served as a predictable concomitant to VMware migrations – are becoming untenable. In such a high-stakes scenario enterprises can no longer expect scheduled delivery of backordered hardware. Instead, they are exploring alternative approaches to serve as both immediate stopgaps and longer-term strategic solutions. “Traditional, rigid storage models can’t keep pace – especially where their scalability and flexibility remain restrictively coupled to processors,” according to Ketan Shah, Vice President of Products at Nutanix. “With supply chain constraints and new urgencies affecting a VMware exit strategy, enterprises are thinking twice about replacing perfectly functional server and storage infrastructure,” Shah says. Importantly, adds Shah, they are realizing that they do not necessarily need to extensively refresh their hardware infrastructure in order to replatform their software infrastructure. “With the architectural flexibility of decoupled compute and storage, organizations can replatform the virtualization layer while extending the lifecycle of their installed storage arrays,” Shah says. Decoupling as evolution of replatforming In enterprise IT terms, decoupling compute and storage means separating where data is processed from where</description>
-<enclosure url="https://image.theregister.com/?imageId=5317398&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317398&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Failed December update install? Microsoft suggests the nuclear option: reinstall Windows</title>
-<link>https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933</link>
-<guid isPermaLink="false">6a8edc9e1bdfe50290c5ee977116727aa8dd27f45dbef7dd25cad818c93cab26</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 15:39:00 +0000</pubDate>
-<description>Microsoft has a solution for customers struggling to install the December 2026 security update – reinstall Windows, and the problem might go away. The reinstallation option appears at the end of a list of possible solutions , where devices encounter errors such as 0x800f081f during the update installation. According to Microsoft, "Devices that encounter this issue now initiate an automatic repair through Windows Update, allowing updates to be installed successfully." If that doesn't work? Do not worry, there's the built-in Windows Update recovery option to repair Windows without removing apps, personal files, or settings. And if that isn't there? Well, then there's the nuclear option – reinstall the current version of Windows. For many longtime users of Windows, the "nuke it from orbit" option has long been the fallback position when Windows gets its knickers in a twist after prolonged usage, or if (as in this instance) something has gone amiss related to an update. As for fixing the problem itself, Microsoft wrote it "plans to resolve the problem that is triggering the installation error in a future Windows update." The installation problem is connected to the October 2026 preview update. Unlike the December 2026 security update, this was not a mandatory update, but users who installed it might be affected by the subsequent issues. Initially, Microsoft stated it was investigating reports from affected users. Things have now moved on somewhat, and the Windows behemoth has admitted there is indeed a problem that requires attention from the company's automatic repair functionality or, worst case, a reinstall. 2026 was supposed to be the year Microsoft dealt with longstanding quality and stability issues in Windows. Judging by the relentless flow of problems, some of which required emergency out-of-band updates to fix, the company has yet to succeed. Microsoft is not as nimble as it once was, and changing the trajectory of a product like Windows can be likened to adjusting the course of a supertanker. However, letting users move the taskbar around the screen again is a poor substitute for a distinct lack of update quality. Particularly when those updates are mandatory. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=228060&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=228060&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>Happy Linux 7.4 release to all who celebrate: What’s inside</title>

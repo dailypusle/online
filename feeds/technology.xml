@@ -4,6 +4,28 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>How to block any website on Chrome</title>
+<link>https://www.engadget.com/2355973/how-to-block-websites-on-chrome</link>
+<guid isPermaLink="false">8c47526a56ff7dd231003651f723a2b8e6df85f72818b01276a11ee1e69e0f26</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 01:00:00 +0000</pubDate>
+<description>The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" medium="image"/>
+</item>
+<item>
+<title>The reason why some USB ports are white</title>
+<link>https://www.engadget.com/2354142/reason-why-usb-ports-white</link>
+<guid isPermaLink="false">0932f90e2a5fabe737825162aeca5a9865ac683d7955e6831e7ba40bf5061b56</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<description>Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg" medium="image"/>
+</item>
+<item>
 <title>Trump’s strikes on Cuba put key energy shipping routes at risk</title>
 <link>https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs</link>
 <guid isPermaLink="false">86f0d9a90acb306dfdfda13c16ec2cb5e9a739f0d0a8aa58b2c530295a40ba77</guid>
@@ -13,6 +35,17 @@
 <description>Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The White House has tried to frame its strikes on Cuba as necessary for "securing the Western Hemisphere" - including the Straits of Florida and Yucatán Channel through which 94 percent of LNG pass, according to a map it posted on X Monday. But the safety of those shipping routes didn't become a tangible concern until … Read the full story at The Verge.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Google cries thief as attacker steals code from two AI models</title>
+<link>https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581</link>
+<guid isPermaLink="false">4b47b9fd497a9b24af0cfbbbda593424e51fa180c1f1fd6257206934f59125fe</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 23:24:30 +0000</pubDate>
+<description>Google said in a government filing on Tuesday that an unidentified attacker broke into a cloud testing environment and obtained copies of code from two of its proprietary AI models, Gemini 4 Hydrogen and Carbon. This is a particularly embarrassing gaffe as, like most proprietary software companies, the Chocolate Factory jealously guards the source code for its most important commercial products, even as it makes open source contributions where advantageous to do so. Indeed, the transformer architecture that sparked the current AI boom was first described in a paper by Google researchers in 2017, and the company released some early versions of code used to train LLMs under open source licenses. Google also has its own open-weight model family, Gemma. But these are two of its most advanced models meant to compete with the latest from frontier labs Anthropic and OpenAI. Google unveiled Carbon in late October, whereupon it scored top marks in several benchmarks. In a touching bit of irony, the company boasted of Carbon's "state-of-the-art" capabilities in cybersecurity, as well as its ability to succeed in long-running tasks. Hydrogen followed two weeks later, with a focus on "rapid execution across diverse agentic workflows." The SEC filing said the intrusion occurred over Christmas Eve and Day, and that the attacker got in by exploiting a "vulnerability involving an employee credential." The company's security gurus blocked the attacker's access to the test environment, and Google said there are "no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data." It did not say whether the intruder accessed the models' weights, the learned numerical parameters that help determine how they turn inputs into outputs. A third party could potentially use those weights to build or improve its own models, or strip out some of the original models' safeguards. But if we were to guess, this looks like a calculated IP heist by an adversarial company or nation-state. In a blog post , the Chocolate Factory said it had seen a number of attempts to "access, distill, or exfiltrate" code from AI models belonging to Google and other companies. We'll note, however, that distillation – essentially training one AI model to mimic another, often larger one – is different from breaking in and stealing code and is not inherently illegal. Frontier labs, particularly Anthropic, have often complained about Chinese companies trying to distill their models. The FBI has been called in to investigate the heist, according to the FT . ®</description>
+<enclosure url="https://image.theregister.com/?imageId=5318585&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318585&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>What Apple's iCloud link checks could mean for your security</title>
@@ -343,28 +376,6 @@
 <description>Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train "artificial intelligence and machine learning models," with the changes effective from September 29th, 2026. Here's the full notification that was emailed out to PlayStation users: We want to let you know that we are updating our user Privacy Policy, e … Read the full story at The Verge.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>5 smartphone releases you can expect in 2027</title>
-<link>https://www.engadget.com/2358549/expected-smartphone-releases-in-2027</link>
-<guid isPermaLink="false">8e7fdfdfb35fc1f97c58852743dcd1074c9b384891def7d0cc7841d89a9dc680</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 13:45:00 +0000</pubDate>
-<description>A new year, as ever, brings with it a range of new smartphones vying for your hard-earned dollar. Here are some standouts to look out for in 2027.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-smartphone-releases-you-can-expect-in-2027/l-intro-1798522190.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-smartphone-releases-you-can-expect-in-2027/l-intro-1798522190.jpg" medium="image"/>
-</item>
-<item>
-<title>How you can give your old router new life as a guest network access point</title>
-<link>https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point</link>
-<guid isPermaLink="false">e3327b19e9ddc0c02992dbb7af8f155643c4dd5800358e0a2a966257323aeadf</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 13:15:00 +0000</pubDate>
-<description>Instead of rotting in a landfill, your old router's new life will be generating a wireless guest network that people visiting your home can log into.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-you-can-give-your-old-router-new-life-as-a-guest-network-access-point/l-intro-1797960832.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-you-can-give-your-old-router-new-life-as-a-guest-network-access-point/l-intro-1797960832.jpg" medium="image"/>
 </item>
 <item>
 <title>A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.</title>
@@ -1102,17 +1113,6 @@
 <description>Strip away the festive magic, and Christmas is really just a massive data problem. Someone has to control the ingestion of billions of messy wish lists, keep the naughty-or-nice ledger consistent, and run split-second predictions from a super-fast sleigh. The Register asked a few top database experts how they would build the North Pole's system. Yesterday we heard from Hannes Mühleisen, co-creator of DuckDB, Co-Founder and CEO at DuckLabs, and former professor of data engineering at Holland’s Radboud University. Today we have the spirited calculations of Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune, a leading company driving advancements in AI. ________________________________________________________________________ Santa has a big job. This is the ultimate SLA: one night, every child, no second chances. You want to try to make it as smooth as possible. You might have around 2 billion children, but that is not really the scary part. It is the seasonality. All year, Santa receives signals saying whether children are behaving well or not, and the workshop builds toys to a forecast, because it can't wait for the final list. Then in December the analytics peak: scores are settled, the list is checked twice, and every present is assigned. The final bit is Christmas Eve, when Santa jumps on the sleigh, flies south from the North Pole to the date line, then chases midnight west across 30-plus time zones. The database settings that are perfect in March are wrong in December and dangerous on Christmas Eve. Nobody can retune a database that fast by hand, so it has to tune itself. With maybe a kilobyte per kid and two billion rows, that is a two or three-terabyte database, which Santa could fit in one node, a single PostgreSQL instance. The letters are handwritten, so a junior elf first digitizes them. Each wish is then pulled out of the letter and turned into an embedding, a vector that captures what the child means rather than the exact words. The pgvector PostgreSQL extension then finds the closest toy in the workshop's catalogue. So 'a blue dinosaur that roars' matches a real toy even if the letter says 'dinasor' (sic). But Santa also needs to find each chimney and the right spot to deliver each present. This is where PostgreSQL extension PostGIS will help. If you add all the embeddings, you're looking at six to seven additional terabytes. That's still in the ten-terabyte ballpark, so it could run on one node. But Santa can't have any downtime whatsoever, so he'd run replicas that take over instantly. I'd also partition the tables by time zone, because that's how the work moves on Christmas Eve. If he ever outgrows one machine, those partitions become shards to make it a distributed PostgreSQL system with multiple nodes. This needs to run on an open-source database because Santa cannot get locked in. I took the liberty of mocking up such a system, using a stack with a Python/FastAPI backend, React frontend, and Postg</description>
 <enclosure url="https://image.theregister.com/?imageId=250810&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=250810&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter</title>
-<link>https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089</link>
-<guid isPermaLink="false">9921b1688f8a4f426fe611bdc1aa2e75afb21a16c4c1e97687eaedd0847f9b4d</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 00:02:45 +0000</pubDate>
-<description>A US grand jury indictment unsealed on Monday names two alleged ShinyHunters members, 23-year-old Adel Zohair El Mainy and 27-year-old Rafael Lenoir. The two men, both French nationals, were arrested in France in 2025 and face prosecution. Also on Monday, another suspected ShinyHunter – one of the cybercrime gang’s alleged leaders, Pepijn van der Stap – appeared in a Dutch court where prosecutors reportedly named two intended victims of an alleged murder-for-hire plot that Van der Stap is accused of masterminding. Van der Stap allegedly hired a thug named “Alex” to kill Austin Larsen, a prominent security researcher who tracked ShinyHunters and associated threat group The Com for Google’s threat intelligence team. Wired first reported that Larsen was one of the two targeted individuals. The other alleged target was identified by Dutch news outlet RTL as “Adel E,” a French former member of ShinyHunters, who appears to be El Mainy. Larsen, who was first made aware of the murder plot against him in September, told The Register: “I am proud of my work tracking and disrupting cybercriminal groups and helping impacted organizations respond to their intrusions. Even after facing repeated threats and harassment from these groups over the years, the allegations in this case represent a serious escalation, and I am grateful to the FBI and Dutch authorities for their work.” Van der Stap, according to RTL, said the murder orders were “not meant to be taken seriously.” A ShinyHunters spokesperson previously told The Register, “we don't attack human beings.” According to the indictment , El Mainy and Lenoir were key members of ShinyHunters between 2020 and 2021, during which time they and other criminals victimized more than 60 companies in the US and abroad, stealing data and demanding ransom payments. In June 2023, the two men allegedly established BreachForums v2 as ShinyHunters’ primary data leak site and an online marketplace where other crooks could buy and sell stolen access credentials and hacking services. “El Mainy also profited by selling stolen data himself to forum members who reached out to him through the forum,” the court documents allege. “For example, in or about January 2024, El Mainy sold a database containing data that he had hacked from a telecommunications company that contained more than 70 million customer records, including the customers’ Social Security Numbers, dates of birth, and other PII to a member of BreachForums v2 for $10,000.” While the court documents don't name the victimized telecom firm, the date and 70 million customer record count match up with the massive AT&amp;T breach , which has been attributed to ShinyHunters. By 2023, El Mainy had allegedly begun using the name ShinyHunters for his own cybercrime activities and extorting victim companies by demanding ransom payments in exchange for promising to destroy stolen data. In some cases, those promises were false, according to the court documents. “Not only did El Mainy lie</description>
-<enclosure url="https://image.theregister.com/?imageId=252487&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=252487&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new</title>

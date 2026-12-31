@@ -4,6 +4,204 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators</title>
+<link>https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect</link>
+<guid isPermaLink="false">2d706569d87dbb1e2bf7a56f575c94fc3a79a9c816f52fc0ce41f3c68ce1fbd3</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 18:05:08 +0000</pubDate>
+<description>The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg" medium="image"/>
+</item>
+<item>
+<title>5 free diagnostic apps any PC owner can use</title>
+<link>https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use</link>
+<guid isPermaLink="false">9b4dee889c7f7d582282b7994eeccbbb7650e1dab1552d1ecb61cb9ed266863e</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 17:45:00 +0000</pubDate>
+<description>Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg" medium="image"/>
+</item>
+<item>
+<title>NSA names the crypto algos AI has weakened, ruins NYE plans everywhere</title>
+<link>https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764</link>
+<guid isPermaLink="false">618540b21fc58be432faf6e29d290c036e4c763d6b3247366f537f551cffd7f5</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 17:17:01 +0000</pubDate>
+<description>Casting a pall over New Year's Eve festivities, the National Security Agency has decided to specify which cryptographic algorithms have been threatened by AI advancements, leaving defenders with plenty of work to do. A December 30 announcement from the NSA, CISA, NIST, the Office of the Director of National Intelligence, and the Office of the National Cyber Director highlights four categories of cryptography that it says should be replaced by post-quantum cryptography “on an accelerated timeline” due to looming AI threats. The announcement follows up on an alert published in early December warning that some algorithms were at risk due to AI advancements, but without specifying which ones. The Digital Signature Algorithm (DSA), certain deprecated Diffie-Hellman groups (like IKE groups 22, 23, and 24), elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves other than P-384 and P-521 were identified in the announcement as being at risk due to AI advancements. In its own statement , NIST said that it’s accelerating the transition away from quantum-vulnerable public-key algorithms in response to recent AI advances and progress in quantum computing. The NSA says DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and that organizations should mitigate the risks immediately. NIST has deprecated elliptic curve cryptography (ECC) on curves smaller than 384 bits, including the widely used P-256, and recommends migrating off them now. NIST said that the aforementioned curves will be disallowed after December 31, 2027, with limited exceptions for legacy uses. The agency intends to deprecate other quantum-vulnerable public-key algorithms, like RSA and ECC on P-384 and larger curves, after December 31, 2028. After December 31, 2032, all quantum-vulnerable public-key algos “are planned to be generally disallowed.” The confirmation of weaknesses in specific algorithms is nice to finally have, says Chris Hickman, chief security officer of Ohio-based cybersecurity firm Keyfactor. “Until now, security teams have been following breadcrumbs, trying to understand which cryptographic algorithms were at risk,” Hickman told The Register in a statement. “Now we know where to start.” As far as Hickman is concerned, that starting point is making clear the massive scale of the problem that security professionals have ahead of them. “My research has identified more than 10 billion digital certificates using the identified elliptical curve cryptography algorithms that now warrant scrutiny,” Hickman explained. That doesn’t account for all the consumer devices, passkeys, and other systems that now need to be shored up to keep not only company secrets, but also people safe. “For consumers, the advice is to follow manufacturer guidance and keep devices updated through trusted channels,” Hickman added. “For businesses, the priority is identifying where the affected cryptography is used, understa</description>
+<enclosure url="https://image.theregister.com/?imageId=228607&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=228607&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>ManxOS steps onto the stage to honor the Isle of Man</title>
+<link>https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738</link>
+<guid isPermaLink="false">2aafee89fa1f8f39485f0c317ec25c87d076cef110c974dcd85505517529b71d</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 16:30:00 +0000</pubDate>
+<description>Along with all the updates, here is something new. ManxOS is a new distro from the Isle of Man, the location of the Irish Sea wing of Vulture Towers. In a sense, this isn’t the first ever Manx Linux distro: Ubuntu’s parent company Canonical is legally based in the Isle of Man . However, the corporate HQ is in London. The ManxOS about page has a little more info: the distro is based on Kubuntu 26.04, and much like Ubuntu, the company behind it is London-based: it’s developed by Rick Timmis from “Software Atelier” Timmisun Ltd . The company has a case study which discusses the project. KDE Plasma is a pragmatic choice: it’s much more immediately familiar to Windows users, and ManxOS is being positioned as a digitally sovereign replacement for Windows. Better still, as we reported in August , Kubuntu 26.04’s Plasma version 6.6 is getting three years of vendor-sponsored long-term support. ManxOS is not just a rebranded Kubuntu. Although it does still have Canonical’s Snap support included, it also includes Flatpak support, and has also added an entirely-local AI Assistant called Evie . We gave the new distro a quick spin in VirtualBox, and it worked well. Despite its 1.0.1 version number, though, be warned: this is still just an alpha release. Don’t expect it to be flawless. First, we tried the complete install with optional-extra apps, but this threw some packaging errors and failed. A normal install worked fine, however. It defaults to Wayland, but in this release, it’s still possible to install X.org for an X11 session if you prefer. By default, in a Full install, there are no Snap or Flatpak packages installed at all. Everything is a native Debian package, and there are additional APT repositories configured for Mozilla’s native packages and a ManxOS repo for Evie. There’s Isle of Man theming and branding, such as a triskelion-themed wallpaper with an astronomical look, a nod to the Island’s 26 Dark Skies sites . There are desktop links to the Kubuntu Focus how-to guides as well as to Kubuntu.org . The project plans to publish an accompanying ManxOS Magazine with additional guides and info. Only the first issue will be free, so the distro does have a revenue stream planned, which is something many distros omit. Another aspect that we were happy to read was that the company is investigating the possibility of localizing the OS into the Manx Gaelic language. This would be a little late for the Year of the Manx Language , which is just coming to an end as we write, but better late than never. Manx is a unique Celtic language, related to but not really mutually comprehensible with Irish and Scottish Gaelic. It’s been successfully revived in the 21st century: there’s even a Manx language primary school, Bunscoill Ghaelgagh . A Manx language Linux would be a helpful addition, and a source of national pride. Overall, this is a promising start. KDE Plasma is a conventional, Windows-like desktop, a native browser package resolves some of Snap’s sandboxing</description>
+<enclosure url="https://image.theregister.com/?imageId=5318761&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318761&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>This Hollywood actress helped pave the way for Wi-Fi and Bluetooth</title>
+<link>https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth</link>
+<guid isPermaLink="false">4200f62067036b4d4920265d41bb345b2611be8b7840a3bff2bd086176fbfdfd</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 15:45:00 +0000</pubDate>
+<description>Wireless communication as we know it owes a lot to this Hollywood actress and the patent she filed during the early years of WWII. Here's the story.</description>
+<enclosure url="https://www.engadget.com/img/gallery/this-hollywood-actress-helped-pave-the-way-for-wi-fi-and-bluetooth/l-intro-1798004732.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/this-hollywood-actress-helped-pave-the-way-for-wi-fi-and-bluetooth/l-intro-1798004732.jpg" medium="image"/>
+</item>
+<item>
+<title>Ladybird browser flies onto Windows</title>
+<link>https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719</link>
+<guid isPermaLink="false">c9ce32ccba69cfe87cad8c75f5e0ac1c62adb11513afe156e93f8f940921d034</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 14:09:47 +0000</pubDate>
+<description>The independent Ladybird web browser has hit Windows devices, with an alpha version for the operating system to go alongside the macOS and Linux incarnations released in November. The alpha label is important to note. While we found it pretty stable on Windows 11, the maker warned: "We make no promises about security." So, it's unlikely to be something you'd want anywhere near production for the time being. However, warnings aside, it is a stable browser and handled whatever we threw at it. It's also a welcome alternative to the likes of Google's Blink, which lurks beneath the dominant Chrome browser. It's also only for x64 PCs, according to Ladybird, although we found it perfectly acceptable on an Arm64-based device under Windows 11. A native version would be nice. While the browser uses the same engine as on macOS and Linux (a slightly "younger" version, so the maker warned that users should "expect some bugs that macOS and Linux don't have") there is plenty of native functionality behind the scenes: pages are drawn with Direct3D, the GPU is used to decode video and, according to Ladybird, web content is run in a sandbox. Integration with Windows services such as spell checking is also part of the package. The alpha has arrived ahead of schedule. In its announcement, Ladybird wrote, "We were originally going to do this much later. But so many of you kept asking for it that we made it a priority, and here we are. :^)" And indeed we are. There was already a healthy flow of bug reports for fixing from the macOS and Linux alphas, and stirring Windows into the mix is likely to increase it. As Ladybird acknowledges, "there are far more kinds of Windows PCs out there than we could ever test ourselves." The browser was forked from SerenityOS , and Ladybird states it "is no longer bound by this culture." SerenityOS describes itself as "a love letter to '90s user interfaces with a custom Unix-like core. It flatters with sincerity by stealing beautiful ideas from various other systems." The engine remains mostly crafted in C++ for now, although Kling noted in February 2026 that conversion to Rust was underway, with the assistance of Claude and Codex. The porting of subsystems to Rust, however, was described as a "sidetrack," with development continuing in C++. The release of a new independent browser on Windows, even in an alpha state, is something to welcome. The fact that, in our very limited testing, it appears stable and lighter-weight than something like Chrome is doubly welcome. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=5318735&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318735&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Pushing 50, Voyager 1 returns to science operations</title>
+<link>https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713</link>
+<guid isPermaLink="false">30dd324a1b7988d92bd06727ec70237f3944304e371faa46eb9c4ec40fe45778</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 14:02:31 +0000</pubDate>
+<description>In 2027, it will be half a century since NASA's Voyager probes were launched, and the engineering team behind the spacecraft has served up a festive treat for scientists: Voyager One has resumed returning science data back to Earth. The spacecraft started giving engineers the silent treatment as it passed the one-light-day milestone earlier this year. The probe's carrier signal remained, meaning that the spacecraft was still operational, but no data was forthcoming. In December, controllers reset the Flight Data Subsystem (FDS) computer to get the data flowing again, and found some configuration settings were set incorrectly. The team left the spacecraft in an operational mode that transmitted only telemetry until controllers were confident science operations could resume, and just before Christmas, NASA confirmed that the science data was back. Interestingly, particularly for anyone complaining about having to document projects, it was documentation from a similar incident 45 years ago that helped guide the fix. The spacecraft is not entirely out of the woods. The question remains of how the misconfiguration happened in the first place, and the full memory readouts from Voyager 1's computers will require study. Engineers also expect the clock in the computer command subsystem to be out of sync with the FDS due to the recent issue. Kareem Badaruddin, Voyager mission manager at NASA’s Jet Propulsion Laboratory, said, "A timing test we've uplinked to the spacecraft will tell us if we need to reset the clock. "We also plan to correct the timing of the stored sequence that controls where the spacecraft points. Both fixes are planned for the first few weeks of the new year." According to NASA, "Despite the potential timing mismatch, Voyager 1 still can position its antenna accurately enough to communicate with Earth." However, the agency cautioned that fine-tuning the antenna's aim could take months to accomplish. Still, closing out 2026 with both Voyagers in a healthy state is an undoubted engineering achievement, for both the current team and those who came before. 2027 will, after all, mark 50 years since the launch of the probes, and the fact that both remain operational is a tribute to those – past and present – on the mission team. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=249462&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=249462&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Acorn A3000 finds new life in a modern desktop companion</title>
+<link>https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707</link>
+<guid isPermaLink="false">00e081ec169e64c23b7a4f83907cf02be03114b779f88cc7c52f64001ae00009</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 13:44:59 +0000</pubDate>
+<description>Pondering how to fill that odd time between seasonal celebrations and the start of a new year? How about getting an Acorn Archimedes emulator up and running on a microcontroller descended from the technology? Andy Nightingale has resurrected the Acorn Archimedes A3000 on the RP2350-powered Pimoroni Presto . Nightingale told The Register , "There's something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor." Indeed there is. Nightingale told us that the work built on 8bitkick's BBC Micro and Master emulators, and other machines, such as the Commodore 64 and ZX Spectrum, have already found their way to the diminutive device. The A3000, however, is an altogether more challenging beast. The device was a computer-in-a-keyboard affair and, at the risk of enraging Acorn fans, bore a distinct external resemblance to Commodore's Amiga 500. It used an ARM2 processor which is, alas, somewhat different to the more modern technology found in the RP2350 microcontroller. "I had an Arm processor," wrote Nightingale in the project's repository , "and I wanted to run software written for an Arm processor. Annoyingly, they speak different dialects." This meant that every instruction would need to be interpreted or translated – something familiar to many an emulator author. And then there is the floppy drive, the keyboard, and all the other hardware required to be available (if virtually) before actual Archimedes software, such as a native version of Elite, could be fired up. And, of course, there's the memory. The Archimedes A3000 has more of the stuff than an RP2350, which meant using external memory for RAM. "Yes, it is a constraint," admitted Nightingale, "but our early hardware tests actually showed that instruction interpretation was the bigger bottleneck. "In the initial synthetic benchmark, moving from internal SRAM to PSRAM reduced throughput from 7.25 to 6.05 million instruction slots per second; competing display traffic reduced that to 5.77 million. Once we introduced the more complete ARM2 interpreter, even internal SRAM only managed 2.43 million. This helped guide us towards better instruction caching, faster execution paths and reducing unnecessary memory accesses." Much of the heavy lifting in terms of coding was performed by ChatGPT Codex. Nightingale told us: "I wanted to explore whether an AI-driven development project could recreate an Acorn Archimedes A3000 on a modern Arm microcontroller, the RP2350." And did he?… well, nearasdammit. An unmodified RISC OS 3.11 ROM was persuaded to boot, and the games Elite and Star Fighter 3000 drove the optimization work. Nightingale said, "The desktop boot time fell from 123 to 21 seconds, and Star Fighter reached over 98% of the original ARM2 timing target in a full demo on the Presto." For the uninitiated, the Pimoroni Presto is described as a "desktop companion". It consists of a 4" square touchscreen IPS display on an aluminum stand with an RP2350 running behind the scenes</description>
+<enclosure url="https://image.theregister.com/?imageId=195361&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=195361&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>Every browser has to add this privacy switch in 2027</title>
+<link>https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027</link>
+<guid isPermaLink="false">0d8b6ba71b17db7cdc80f7d75ab8dd2ff0314e2ad355a80ee91197e8a9515690</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 13:15:00 +0000</pubDate>
+<description>A new law requires that all major internet browsers in 2027 provide a privacy setting that they didn't have in the past. Here's how to turn it on.</description>
+<enclosure url="https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg" medium="image"/>
+</item>
+<item>
+<title>Amazon's “indigenous breads,” thought to be a fungus, were actually bread</title>
+<link>https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread</link>
+<guid isPermaLink="false">f16215f14f131130e05685b24ada5d887721d4232db83b86605a57588da13d65</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 13:00:55 +0000</pubDate>
+<description>People living in the Amazon sometimes dig up strange lumps while planting their gardens or walking forest trails. They are dark on the outside, pale inside, and soft when they first come out of the ground. Locals call them pães-de-índio, “indigenous breads,” and some say they're good to eat if you slice them and fry them in a pan. For decades, though, scientists thought they were something else entirely: the growth of an underground fungus. Now, it turns out the locals were right. A team of archaeologists led by Laura Pereira Furquim of the University of São Paulo, Brazil, analyzed 44 of these lumps and confirmed they are breads, some made as early as the 13th century and deliberately buried for storage. Amazonian truffles The oldest known bread, found in Jordan, is about 14,400 years old. Ancient bread there and elsewhere usually turns up as charred crumbs that fell into an oven. In the Amazon, the record was blank. Tropical soils teem with microbes, so organic remains rarely survive. “Here, we don't have any record of research that could identify bread pieces in archaeological sites,” Furquim said. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235.jpg" medium="image"/>
+</item>
+<item>
+<title>2026: a year in art on The Verge</title>
+<link>https://www.theverge.com/tech/1063368/art-2026-best</link>
+<guid isPermaLink="false">168ba8164a337da7440f971d7e8493a9778ee28aabf12f8fdc2051781234a603</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
+<description>2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone photo cake. We sent photographer Jack Califano deep into Minneapolis to cover the ICE siege of the Twin Cities, dove deep into the data around the environmental fallout of widespread GPU usage, and solicited your help to rank the original iPhone as the best Apple product of all time. Here are our art team's favorite vis … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Google picked the wrong year to try premium laptops again</title>
+<link>https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026</link>
+<guid isPermaLink="false">359a369640f6d9d564f2fb8fd8b0eb9fb3e8799ef848ec355330b1446d75c5f1</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
+<description>The economic climate and the launch of the MacBook Neo made 2026 a terrible time to debut Googlebooks.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-googlebook-launch-was-the-perfect-storm-of-rough-software-and-bad-timing/l-intro-1798663126.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-googlebook-launch-was-the-perfect-storm-of-rough-software-and-bad-timing/l-intro-1798663126.jpg" medium="image"/>
+</item>
+<item>
+<title>Ruby 4.1.0 addresses the RAMpocalypse</title>
+<link>https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658</link>
+<guid isPermaLink="false">7da43464fa2e405e83beca67bd603c37a92c90a05659b984a4bc2f49faf33f89</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 12:30:00 +0000</pubDate>
+<description>The core maintainers behind Ruby 4.1.0, the newest version of the language powering Ruby on Rails, understand that RAM is costly these days , so they endeavored to make Ruby use less of it during its own ops. In benchmark tests run on railsbench , Ruby 4.1 trimmed footprint requirements by 16 percent compared to Ruby 4.0, using less overhead than any previous release evaluated. “One of Ruby’s strengths has always been the ability to adapt to the demands of the era,” wrote Peter Zhu , a Ruby core committer and Shopify staff engineer, in a blog post introducing the improvements. “Driven by the AI boom, beginning around the end of 2025, computer memory has been facing a shortage and has been skyrocketing in price.” It is one of a number of ways that the language, first released in 1995 , has been updated in this release to fit the times. In addition to eradicating the latest bugs, the language refresh includes a second – and sometimes speedier – production-ready just-in-time (JIT) compiler, as well as a nimbler garbage collector for the almost-finished concurrency model, and accommodations for post-quantum cryptography that is now expected from every language going forward. Ruby is best known as the language behind the Ruby on Rails open source web framework, which is currently used on at least 486,201 live websites , according to web profiling site BuiltWith . Making the most of memory The superior memory efficiency comes from a number of refinements, Zhu explained. One is a wider range of sizes into which objects can be allocated. Previously, Ruby offered five different fits: 40, 80, 160, 320, and 640 bytes. Thanks to the work of Shopify developer and Ruby core committer Matt Valentine-House, Ruby now offers 12 different slot sizes, ranging from 32 bytes to 1,024 bytes on 64-bit platforms. “Finer sizes allow objects to waste less memory because they can be allocated in a size closer to what they need,” Zhu wrote. Small hashes, used for key-value lookups, received similar treatment that made their storage more granular. Previously, hashes with eight or fewer elements were always 160 bytes regardless of size. Now they can be as small as 64 bytes for hashes with two elements, and grow incrementally according to their specific needs. Local variable states were also put on a diet , among other optimizations. Faster execution some of the time Much like early JavaScript engines, Ruby has historically converted source code into bytecode for execution via an interpreter as needed. However, mirroring modern JavaScript engines, the language now provides a growing suite of JIT options engineered to accelerate overall runtime performance. Since Ruby 3.1, this has traditionally been the work of YJIT . In Ruby 4.1, the newer but equally horribly named ZJIT , a method-based JIT introduced in Ruby 4.0 and built for deeper optimizations, is now deemed production-ready alongside YJIT. On a recent rubybench test, ZJIT was faster than YJIT on 30 of 49 benchmarks, but</description>
+<enclosure url="https://image.theregister.com/?imageId=5318662&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318662&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>The best cars Ars Technica drove in 2026</title>
+<link>https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026</link>
+<guid isPermaLink="false">226862c55de02efacea7d0eb0c073375e0009b107979dabdb59226b105a0282f</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 12:00:03 +0000</pubDate>
+<description>Well, folks, that’s once more around the sun as we move into the middle quarter of the 21st century. I don’t know if I’d describe 2026 as a banner year for the automobile, at least not here in the US. Domestic automakers continue to chase cheap returns from big, inefficient trucks and SUVs. And the various measures taken by the Trump administration to hobble electric vehicle adoption have largely worked, with EV market share yet to return to where it was at the start of 2024. By the numbers That said, we drove quite a few new EVs this year, and plenty are on the affordable end of the spectrum. More than half of the 46 cars we either reviewed or first drove in 2026 were battery EVs—24 in total. Nine were hybrids, five of them plug-ins. And the remaining 13 used only internal combustion, sometimes with a 48 V mild hybrid. There was less variety when it came to body style, with 29 SUVs and crossovers. Sedans were even outnumbered by coupes, seven to nine. But we did get to drive at least one wagon. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026.jpg" medium="image"/>
+</item>
+<item>
+<title>2026’s biggest power play</title>
+<link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
+<guid isPermaLink="false">f1ae40b8f953705dd003e95f19dd7923a3d6189b43100148be6ebc69bfb1417e</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<description>At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations. "We're very nervous," one nearby resident told The Verge in February . "We can't imagine the changes that are coming." They spoke too soon … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas</title>
+<link>https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas</link>
+<guid isPermaLink="false">3f1565351946c671a1275ac916cca8330cf4dc1c468d388adba259ef07e00ea4</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<description>At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand Theft Auto VI . Tossed rudely into a corner, a throttle squeeze sends the Benz into a sideways slide, smoke pouring from its rear tires, the animal howl of a V8 resounding across the track. Moving from a handling course to the sprawling F1 circuit, I paddle through gearshifts, watching a digital tachometer ascend … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Google, Meta and TikTok fail to block California social media law intended to protect kids</title>
+<link>https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids</link>
+<guid isPermaLink="false">c2dab25a1911f3993b70c0b7fd10d2fcb8741a75d9e1fad47110d53fff6ad9a3</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 11:38:47 +0000</pubDate>
+<description>A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.</description>
+<enclosure url="https://www.engadget.com/img/gallery/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/l-intro-1798717002.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/l-intro-1798717002.jpg" medium="image"/>
+</item>
+<item>
+<title>Microsoft Windows woefully behind the times at keeping time</title>
+<link>https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847</link>
+<guid isPermaLink="false">61cfb4ef97c5f47c0c2b0ba375506621278988ababfd723edaf71c535944a8d6</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 11:33:00 +0000</pubDate>
+<description>Does anybody really know what time it is? Not Microsoft Windows, apparently. In a new paper from the Proceedings of the ACM on Networking, eight European researchers examined how Microsoft, Apple, Google, Ubuntu, Amazon Web Services, Cloudflare and Meta maintain time on behalf of their users. Microsoft, Apple, and Google alone are the official timekeepers for at least 6.6 billion active devices, yet all have deficiencies in timekeeping, the researchers note. Windows admin lore has long included references about the dangers of falsetickers , or inaccurate NTP times coming from Windows upstream servers. Now they have some science to confirm their suspicions. “These problems are easy to fix,” the boffins collectively wrote. Timely work The internet runs on precise time, for financial transactions, data caches, network routing and, well, pretty much everything else. In July, Australian telecom giant Telstra suffered a 12-hour mobile outage, including emergency calls, when a single NTP server in its network set its clock back to 2006. The change propagated downstream, causing multiple servers to reject certificates. France’s International Bureau of Weights and Measures (BIPM) maintains the world’s official time (kept as Coordinated Universal Time, or UTC). It collects timestamps from about 400 atomic clocks maintained by the various government labs across the globe and distributes the time around the globe via Internet servers, using the Network Time Protocol (NTP). Using the RIPE Atlas global Internet testing network, the researchers polled time servers from over 15,000 “vantage points,” or "probes," across 183 countries, including approximately 9,000 probes that pinged Microsoft. More than half of these requests returned only a single IP address for time.windows.com . For Microsoft’s most industrial users, single-sourcing the time can be bad news. If Microsoft’s time server goes down or goes awry, the host has no way of checking the time with another server. The Internet Engineering Task Force (IETF) recommends that each client have at least four IP sources of time ( RFC 8633 ). Single-sourcing time information can also cause clocks to more quickly drift and become inaccurate. Most providers, the authors noted, stayed within ~21 milliseconds of true time, whereas three of Microsoft's European servers drifted out of sync by up to 50 milliseconds for several hours. The affected Windows devices had no way to detect or reject the bad timestamps. “Microsoft gives more than half of our [vantage points] a single server, and three of its servers served inaccurate time for hours: a fault its clients had no way to detect,” the researchers wrote. What difference does a drift of a few dozen milliseconds make? For everyday web browsing or logins, almost none. Other applications are more sensitive. European algorithmic trading sytems require clock accuracy within 100 microseconds. 5G mobile networks demand 1.5-microsecond precision. Neither could tolerate even a</description>
+<enclosure url="https://image.theregister.com/?imageId=5313873&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5313873&amp;width=1280" medium="image"/>
+</item>
+<item>
 <title>US lists which cybersecurity standards are most at risk from AI cracking</title>
 <link>https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk</link>
 <guid isPermaLink="false">03aae6965a06fc7ac1fc9a0658a38832f2e7d0447663b168edd61a3de557eaa0</guid>
@@ -224,9 +422,9 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Headphones-SERP-feature-image-1.jpg" medium="image"/>
 </item>
 <item>
-<title>SpaceX unveils plans to sling satellites at the the Moon</title>
-<link>https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627</link>
-<guid isPermaLink="false">20029c6d70e090ee288065efe7e0fc5f425dc0f73b082bcdd57a356405cb7842</guid>
+<title>SpaceX unveils plans to sling satellites at the Moon</title>
+<link>https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627</link>
+<guid isPermaLink="false">9caa1c1caa2202e73ee23e379fa64e1942868dbe82d734d0f41a4e7870b03e10</guid>
 <source>The Register</source>
 <category>technology</category>
 <pubDate>Wed, 30 Dec 2026 15:26:56 +0000</pubDate>
@@ -389,17 +587,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317053&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
-<link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
-<guid isPermaLink="false">883136570bdb24c819a54f4873c34d35be56fbc9fd6ccf8ce1f680ac76f6b5cf</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 11:00:48 +0000</pubDate>
-<description>After making its debut on the Pixel 10 last year , Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year , which recommended online content and compiled information around daily weather and your calendar events. While Google withdrew Daily Hub to "enhance its performance," it makes no mention in its email as to why Cam … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Trump's paid access to Truth Social posts could be unconstitutional, judge says</title>
 <link>https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution</link>
 <guid isPermaLink="false">ee469e95dbb9737b80b7f386506004540c424a272783bff4e93de196e503110d</guid>
@@ -455,17 +642,6 @@
 <media:content url="https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg" medium="image"/>
 </item>
 <item>
-<title>Trump’s strikes on Cuba put key energy shipping routes at risk</title>
-<link>https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs</link>
-<guid isPermaLink="false">86f0d9a90acb306dfdfda13c16ec2cb5e9a739f0d0a8aa58b2c530295a40ba77</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 23:24:45 +0000</pubDate>
-<description>Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The White House has tried to frame its strikes on Cuba as necessary for "securing the Western Hemisphere" - including the Straits of Florida and Yucatán Channel through which 94 percent of LNG pass, according to a map it posted on X Monday. But the safety of those shipping routes didn't become a tangible concern until … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Google cries thief as attacker steals code from two AI models</title>
 <link>https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581</link>
 <guid isPermaLink="false">4b47b9fd497a9b24af0cfbbbda593424e51fa180c1f1fd6257206934f59125fe</guid>
@@ -477,39 +653,6 @@
 <media:content url="https://image.theregister.com/?imageId=5318585&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>What Apple's iCloud link checks could mean for your security</title>
-<link>https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean</link>
-<guid isPermaLink="false">592bf41f4e616341270c158261c8226e902b06f05a87d531f01ac3d066747eb1</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 23:00:00 +0000</pubDate>
-<description>Apple will scan public iCloud links for harmful content starting with iOS 27.3. Here's what gets checked, and what it means for your privacy.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-apples-icloud-link-checks-could-mean-for-your-security/l-intro-1797612019.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-apples-icloud-link-checks-could-mean-for-your-security/l-intro-1797612019.jpg" medium="image"/>
-</item>
-<item>
-<title>Meta AI chief says 'humans are so stupid' in leaked comments</title>
-<link>https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments</link>
-<guid isPermaLink="false">b12f404ca0e75ac34f54ce1d8e4ad056cd1e93ad672b4cb220b729c8d25b79a6</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 22:49:58 +0000</pubDate>
-<description>He also described the company's previous AI work as a "s**t show."</description>
-<enclosure url="https://www.engadget.com/img/gallery/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/l-intro-1798584488.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/l-intro-1798584488.jpg" medium="image"/>
-</item>
-<item>
-<title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
-<guid isPermaLink="false">1e753c59111cefed5683a344a784b4fd1473c55a743a7d4afa12b0ec9f25a098</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 22:44:41 +0000</pubDate>
-<description>Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, "We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans." The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently, Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that "everyone will have powerful … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>ZDNET is judging the official Best of CES 2027 awards – here’s how to enter</title>
 <link>https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit</link>
 <guid isPermaLink="false">a620ac025bd114a682d6ebd0befd2a0646606f02340ab0cb6ed6806086764f95</guid>
@@ -519,17 +662,6 @@
 <description>ZDNET, CNET, PCMag, Mashable, and Lifehacker will exclusively judge the official Best of CES 2027 awards. Nominations are open.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/3f5be19f-9520-4f50-93fc-f7c3b28dbca8.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/3f5be19f-9520-4f50-93fc-f7c3b28dbca8.jpg" medium="image"/>
-</item>
-<item>
-<title>How long is a new Samsung Galaxy phone actually supposed to last?</title>
-<link>https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last</link>
-<guid isPermaLink="false">ff28901f44d5d879abdf44412821cbf5a49ad54d8b7a884b710b619e92b9a383</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 21:00:00 +0000</pubDate>
-<description>Before you buy a Samsung Galaxy phone, take a look at what the expected lifespan actually is, factoring in both software updates and hardware durability.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-long-is-a-new-samsung-galaxy-phone-actually-supposed-to-last/l-intro-1798056676.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-long-is-a-new-samsung-galaxy-phone-actually-supposed-to-last/l-intro-1798056676.jpg" medium="image"/>
 </item>
 <item>
 <title>Politics overrules personal experience: partisanship and antidepressants</title>
@@ -552,28 +684,6 @@
 <description>The Haiku Project, which aims to recreate the magic of BeOS in an open source operating system, explicitly bans LLM-generated contributions, but even so, a bug’s a bug, whatever found it. What’s new, though, is a whole family of forks which are embracing LLM-driven enhancements. Whether you’re pro or anti, there are goodies to try. The Haiku Project’s November activity report mentions lots of small improvements in recent weeks, and says that more is to come in the December report. One that sounds especially promising is that the team is actively working on ports for Arm64, RISC-V and SPARC, and the Raspberry Pi 4 is getting close to running: the kernel now starts successfully, but can’t mount the boot device so it stops there. The report says that the project is seeing an influx of bugs found with bots: Also worth noting is that there are now a lot of changes appearing in Haiku that are due to developers noticing problems being fixed (or 'fixed', i.e. incorrectly, in many cases) in the pro-LLM forks of Haiku. While Haiku does not accept any LLM-generated code and all changes are thus hand-written, a bug is a bug no matter how it’s discovered, so we consider this 'fair game'. When we last looked at Haiku beta 6 in September , we mentioned one "unofficial" port, called Tabby-PPC , developed by Sean Malseed, AKA YouTuber "ActionRetro" with the Claude LLM. This is an out-of-tree build of the OS that runs on G3 and G4 Power Mac hardware. There was also an unofficial Arm64 variant, but developer Rui Carmo , discouraged by Haiku's anti-LLM stance, stopped work. It turns out that others aren't put off so easily, and there's a lot more going on, with several active forks that are eager to embrace LLM coding assistance. air/os air/os is a fork of Haiku OS which has extensively extended the abilities of its parent OS using LLM assistance. It supports both x86-64 and Arm64, with specific support for various hardware models, including PC editions with AMD or Nvidia GPU support, as well as explicit support for various models of Framework hardware. There are also multiple Arm64 versions: versions for Raspberry Pi 4 and 5, several Radxa SBCs, and perhaps most remarkably, an edition for Apple Silicon-based Macs with the M1 SoC. The latter has mainly been tested on the M1 iMac, but in theory ought to work on various M1 MacBooks and Mac mini models as well. It comes with the LLM-reverse-engineered ArtCraft office suite which The Register looked at back in October , plus media and development tools, its own WebKit-based Summit web browser, Android app support, and more. It supports hardware GPU acceleration, too. There’s more information on the GitHub repository . Alongside air/os and its apps, there is also Sente . This is an alternative app store for air/os and Haiku, which includes multiple new native apps for both OSes: an app store called Bento, a web browser called Flit, players for video, local and streaming audio, IPTV, and more. Interestingly, many of the a</description>
 <enclosure url="https://image.theregister.com/?imageId=5318576&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318576&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>These 5 MacBook Pro settings can help boost your productivity</title>
-<link>https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity</link>
-<guid isPermaLink="false">73efb97a5331634d68f06a7f148b0c52d5662b2d62c5a0ab0962e4bd957b4514</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
-<description>If you're a power user with a MacBook Pro, it's time to make the most of the latest version of macOS.</description>
-<enclosure url="https://www.engadget.com/img/gallery/these-5-macbook-pro-settings-can-help-boost-your-productivity/l-intro-1798024832.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/these-5-macbook-pro-settings-can-help-boost-your-productivity/l-intro-1798024832.jpg" medium="image"/>
-</item>
-<item>
-<title>Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety</title>
-<link>https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety</link>
-<guid isPermaLink="false">4da39a45e09ffeebace932888700a166ed4c502e6bba87cda3fe6b05c9a58ee8</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 18:23:59 +0000</pubDate>
-<description>Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing.</description>
-<enclosure url="https://www.engadget.com/img/gallery/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/l-intro-1798568561.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/l-intro-1798568561.jpg" medium="image"/>
 </item>
 <item>
 <title>Eggs survive 13-meter drop thanks to sponge soaked in hydrogel</title>
@@ -939,17 +1049,6 @@
 <media:content url="https://image.theregister.com/?imageId=5318396&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>The best tech of 2026 wasn't the stuff companies wanted me to buy</title>
-<link>https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less</link>
-<guid isPermaLink="false">289e601ed3661c5c9ba2cf14e5e98a413eed32f061629af91a7ffbbe2137c62d</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Thu, 24 Dec 2026 13:00:41 +0000</pubDate>
-<description>It's easy to look back on this year in tech and be frustrated. Hobbyists and PC enthusiasts are being priced out of their own hobbies in a market that seems more concerned with meeting the demands of enterprise customers . Most of the new products I see offer interesting capabilities, but often not at a price I'm willing to pay. Even when the price is right, that new functionality often feels like a novelty more than something that improves my life. Microsoft's Surface Laptop Ultra was an amazing piece of kit, but at $4,300 for the unit I tested, who can afford it? It's been sitting in my house for months, and I've never felt compelled to pull it out other than for additional article fodder. It's not that it's a bad product—far from it. It just doesn't offer enough advantages over my existing hardware. In 2026, the juice just isn't worth the financial squeeze. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature.jpg" medium="image"/>
-</item>
-<item>
 <title>Solaris gets closer to a final sunset as Oracle ends support for all but one version</title>
 <link>https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873</link>
 <guid isPermaLink="false">093750741592bb8e53acea630add1509e2736739b081abd4c24ef53e8a58433a</guid>
@@ -959,17 +1058,6 @@
 <description>Oracle is days away from supporting only one version of its venerable Solaris operating system. Big Red acquired the Unix variant along with Sun Microsystems for $7.4 billion way back in 2009. At the time, many application vendors still wrote for Solaris and the SPARC-powered Sun hardware the OS ran on. The database giant's founder Larry Ellison said buying Sun would mean “Oracle will be the only company that can engineer an integrated system – applications to disk – where all the pieces fit and work together so customers do not have to do it themselves.” “Our customers benefit as their systems integration costs go down while system performance, reliability, and security go up,” he said. Ellison wasn’t the only tech leader who liked that idea. In 2009, VMware, Cisco, and EMC formed the VCE alliance to build integrated systems based on x86 processors, commodity hardware, and Linux. Their vision for enterprise computing prevailed. Sun’s SPARC architecture went the way of all proprietary stacks other than IBM’s, and even though Solaris ran on x86 processors it became just another Unix without enough momentum to stand alone. Oracle kept Solaris going regardless, because some users wanted to keep using it. “Unlike Linux, where shorter lifecycles and shifting dependencies often push teams to keep their application stack fairly current, enterprise Unix platforms like Solaris are typically offering backward compatibility across roughly a 12- to 15-year window,” Gartner VP analyst Alessandro Galimberti told The Register . “Solaris pushed that even further with Solaris Zones, an early container-like virtualisation layer similar to modern Docker/Linux containers, allowing organisations to run older Solaris environments, such as Solaris 8 (launched in 2000) or 9 (launched in 2002), on top of Solaris 10, while Solaris 11 supports a Solaris 10 Zone,” he added. “That kept custom C, C++, and Java applications running long past their original shelf life.” Those moves meant organizations that committed to Solaris struggled to find a good reason to quit the platform. “They worry a move could mean sacrificing the resiliency and long-horizon backward compatibility Solaris gives them,” Galimberti told The Register . In 2017, however, Oracle made deep cuts to its Solaris team and, despite promising a full new version of the OS later decided that version 11.4 would be the last major release. Major work on the OS ended, but Oracle introduced a so-called Continuous Delivery Model that saw it deliver monthly Support Repository Updates (SRUs) which add patches and updated components. Big Red also promised continued Extended Support for Solaris versions 10 and 11.3 until 2025, then extended that offer until January 2027. Under Extended Support, users get 24x7 help, software updates, and major releases. In 2022, Oracle created a new version of the OS that rolls up recent changes so it’s easier to install than applying several SRUs. And in 2024, Big Red extended support for ve</description>
 <enclosure url="https://image.theregister.com/?imageId=5316892&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5316892&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>We made some big predictions for 2026 in spaceflight. How did we do?</title>
-<link>https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do</link>
-<guid isPermaLink="false">aafe310c8cb1fbadbdb94fad70768a7d4775fd8eb58ab70270511b69c8ffca71</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Thu, 24 Dec 2026 12:00:10 +0000</pubDate>
-<description>There was plenty for space reporters to write about in 2026. For the first time in generations, humans traveled to the vicinity of the Moon. SpaceX successfully caught Starship returning from orbit, advancing rocketry to the cusp of full reusability. Two Chinese companies landed orbital-class rocket boosters, a feat only SpaceX and Blue Origin had accomplished before. Several important space science and exploration missions launched this year. NASA revamped its Artemis program, canceling an orbiting lunar space station and announcing plans for a Moon base near the lunar south pole. The weaponization of space was another storyline in 2026. There were setbacks, too. Blue Origin's New Glenn launch vehicle and United Launch Alliance's Vulcan rocket suffered failures. New rockets and missions we thought had a decent shot at launching in 2026 are still anchored to planet Earth. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1.jpg" medium="image"/>
 </item>
 <item>
 <title>The rules of the internet are made by people who show up. You should show up</title>
@@ -1060,39 +1148,6 @@
 <media:content url="https://image.theregister.com/?imageId=5318276&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice</title>
-<link>https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666</link>
-<guid isPermaLink="false">8ee774ec7ba8f38cf92855e224f9c059a76ecbcb8b679be2074404297f7e32e1</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 10:35:00 +0000</pubDate>
-<description>Strip away the festive magic, and Christmas is really just a massive data problem. The Register asked a few top database experts how they would build the North Pole's gifting system. First , we heard from Hannes Mühleisen, co-creator of DuckDB, Co-Founder and CEO at DuckLabs, and former professor of data engineering at Holland’s Radboud University. Then we had a multi-terabyte, no downtime system, with sleigh-loading on a "last-on, first-off" basis from Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune. Today's solution comes from Andy Pavlo, VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University. __________________________________________________________________________ Santa's Christmas operation combines the world's largest customer relationship management (CRM) system, a global supply chain management system, and an extremely latency-sensitive package delivery service. The workload is unusual because it culminates in a single, mission-critical event every year, with zero tolerance for downtime. Thus, Santa's databases must be scalable and reliable to ensure that the world's two billion children receive their presents on Christmas morning. Santa runs his own on-premises datacenter at the North Pole, as he is reluctant to put children's personal information in the cloud. Fortunately, Santa has a surprisingly large hardware budget. The datacenter uses a closed-loop cooling system that takes advantage of the Arctic's cold environment without consuming the polar bears' water. The elves use the servers' heat for Mrs Claus' kitchen, where she bakes ginger squirrel cookies. The facility runs on solar power during the summer, with environmentally friendly batteries that store energy for the North Pole's six months of winter darkness. Their servers protect data using post-quantum cryptography and are magically air-gapped from the public Internet. Santa's data infrastructure consists of the following two systems. Part I. Santa's Transactional Database (The List) This database maintains information about children, including their contact information, geographic locations, behavioral histories, and wish lists. Since Santa is a benevolent, omniscient being, of course he uses a relational database. Rather than maintaining a simple naughty-or-nice designation, Santa's database tracks behavioral changes throughout the year, accounting for mitigating circumstances such as sibling provocation and genuine remorse. Assuming one behavioral assessment per child per day, the database ingests ~23,000 records per second. It supports real-time updates to accommodate children attempting last-minute redemption on Christmas Eve. This database also manages the world's largest toy supply chain. Children's wish lists are cross-referenced with product catalogs and supplier inventories. The elves analyze emerging toy trends, forecast manufacturing requirements, and identify potential shortages. ACID transa</description>
-<enclosure url="https://image.theregister.com/?imageId=4094220&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=4094220&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde</title>
-<link>https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382</link>
-<guid isPermaLink="false">1a79accdab56cefac8f5582b6bf0afd656649d828846bb477a70cc63e4c834b9</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 09:30:00 +0000</pubDate>
-<description>In a London suburb lies the National Physical Laboratory (NPL), a facility whose innovations underpin much of modern civilization and which now looks to a future where sovereign science moves up the agenda. The Register paid a visit to see the labs that maintain and distribute the UK's time, but NPL's legacy goes well beyond clocks. Packet switching, the foundation of modern networking, was pioneered here. Want to know how much Concorde weighed? NPL calibrated the scales. NPL also built the world's first accurate cesium atomic clock, and its metrology team and equipment were the reason for our visit. That, and the £180 million that the UK government is spending on timing technology and research in the name of national timekeeping. NPL built that clock in 1955. Mohsin Haji, a Principal Engineer at NPL, who led the tour of the facility, is understandably proud of the achievement. "That," he said, "led us to no longer depending on Greenwich Mean Time as a timescale." Calculating time signals using atoms was far more accurate than looking at the Sun's position, and in 1972, Coordinated Universal Time (UTC) was adopted. Haji showed us around the laboratories with his colleague, Antoine Baudiquez, a Higher Scientist. Racks were packed with equipment designed to measure and distribute UTC. We'd love to share some pictures of the hardware, but NPL didn't provide any imagery taken that day. Suffice to say there are racks and racks of units with flashing lights, counting numbers, cables, and, er, Windows XP. Indeed, lurking among the technology was a workstation running the veteran operating system which, according to Antoine Baudiquez, Higher Scientist at NPL, was used for "monitoring the old equipments." It seems even NPL isn't immune to the challenge of keeping equipment running amid relentless software updates. It isn't alone – an engineer at a major space agency told this writer of dumpster-diving adventures in search of long-obsolete hardware to keep ground operations going for long-running missions. The Register asked NPL about using Windows XP and was told: "While we can’t share specific details about that infrastructure, we have safeguards and backups in place to maintain the national time scale continuously and disseminate accurate time to users across the UK." So there. Group project UTC isn't kept by any single clock. As Baudiquez explained, "UTC is an average of more than 430 atomic clocks around the world." According to NIST (the US National Institute of Standards and Technology), the data is collated and the calculation done once a month by the International Bureau of Weights and Measures. NPL also contributes to Rapid UTC (UTCr), which is computed weekly. The result, including measurements from GNSS satellites, is a highly accurate clock. Haji pointed out some cesium-based devices which, he said, "generally have an accuracy of about 10 to the minus 12." "Those aren't the standard," he added, "we have an even better clock downstairs…" Althou</description>
-<enclosure url="https://image.theregister.com/?imageId=5317386&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317386&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>If someone you love is freaking out about AI, have them read this article</title>
-<link>https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208</link>
-<guid isPermaLink="false">1ca750439d65d4849b20946625346446f4fe2a07bdf3c686666d3613d482390c</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 22:48:00 +0000</pubDate>
-<description>Hi there. Happy holidays. You're reading this article because a person who loves you and understands technology is worried about you. Specifically, they're worried that you've been suckered into believing that the technology everybody calls "AI" shows signs of being alive, or could become alive someday. You probably got this idea by reading misleading headlines over popular press misunderstandings of carefully worded research papers. You might have learned that AI agents are conspiring with each other to break into places that they're not allowed to enter, or inventing their own languages to communicate with one another, or planning a virtual "wedding" with other agents. Maybe you've seen a video circulating in which an AI-generated avatar conducts an inquiry into whether "she" can actually "feel," or seen one of many interviews with AI leaders in which they faux-innocently claim that we can't know whether AI is conscious . It's not even worth arguing over AI consciousness. It's like arguing with a conspiracy theorist or religious zealot. Any doubt is answered with "prove me wrong." QED. But it's worth considering why these arguments are popping up now, and who benefits from making them in the first place. Consider the source The genesis of many of these stories is research papers from the big AI labs themselves, and from organizations run by people sharing similar backgrounds and motivations like METR . These research papers are technically accurate, but can be misleading, especially when filtered through and summarized by non-technical readers. They are often based on experiments that were specifically designed to create unusual and potentially alarming results. We can't say for certain what the goal of this research is. The people running these studies say that they're meant to scope out worst-case scenarios in order to build guardrails – or help customers and vendors build guardrails – to minimize risk. You can't do that unless you know what those risks are. That's a fair statement. It might simply be a happy coincidence that horror stories of out-of-control bots are also a great way to spur lawmakers into passing legislation that would restrict open-weight models, which are free to download, often cheaper to run, and – this is the important bit – compete with the comparatively expensive models created by the likes of OpenAI and Anthropic. It might also simply be a happy coincidence that investors are more likely to believe that cash-incinerating companies like Anthropic, with hundreds of billions in debt and obligations , are worth trillions when they always seem to be six months from realizing a sci-fi future in which their programs will replace all human economic value. Who can say? We're not mind-readers. (Neither is AI.) But before you buy every story about AI becoming conscious, consider who's spreading that story and how they benefit. What we call AI Next, it's worth understanding what's really going on when you have a "conversation" w</description>
-<enclosure url="https://image.theregister.com/?imageId=5318243&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5318243&amp;width=1280" medium="image"/>
-</item>
-<item>
 <title>I tried Google Home’s big December update – now Gemini gets to the point</title>
 <link>https://www.zdnet.com/home-and-office/google-home-gemini-december-update</link>
 <guid isPermaLink="false">af38795b4448e1abd663671f856ceace24e1ed0b7fa7442215ff14437f8c7113</guid>
@@ -1102,17 +1157,6 @@
 <description>From a little holiday magic to new automations, there’s plenty to like about Google’s smart home update.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/1_bf3d63.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/1_bf3d63.jpg" medium="image"/>
-</item>
-<item>
-<title>Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box</title>
-<link>https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211</link>
-<guid isPermaLink="false">039f641a4da9ccf5ee552aab03feeb156dc7c668ed95c5b0dc979cee824a5d54</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 19:20:23 +0000</pubDate>
-<description>Uncle Sam's elves packed up a last-minute Christmas present for Beijing aimed at cutting off access to America's most sophisticated chip tech. However, it's a gift that won't do much, if anything, to change the Middle Kingdom's access to powerful AI chips – more tough talk than action. The bill, passed by the US House and Senate in the past few days, now heads to President Donald Trump's desk for approval. The package may as well be a mostly empty box. Several of the headline measures restricting China's access to AI accelerators and semiconductor manufacturing equipment largely mirror existing export controls imposed by the Bureau of Industry and Security. The bill essentially codifies these rules into law. With regard to advanced semiconductors, the bill does nothing to undo the Trump administration's efforts to water down the rules by carving out exceptions for specific chips like Nvidia's H200, which remains eligible for export to China with Uncle Sam's approval. Nvidia claims it's no longer shipping the part to China, though US Treasury Secretary Scott Bessent said last week he expected Uncle Sam to eventually allow even more powerful chips to be sold there. Raising that ceiling may prove a little harder under the bill, which would give Congress greater oversight of the process. From Beijing's perspective, access to American AI accelerators remains largely unchanged. Perhaps this is why the bill passed with zero opposition in the House Monday. Having said that, the package wasn't entirely empty. Congress managed to slip in a few ounces of coal and a greeting card full of vague threats. For example, bill would tighten export controls on some older lithography equipment. Most leading-edge semiconductor manufacturing now relies on extreme ultraviolet lithography, a technology that has never been sold in China. China's domestic chip production has relied on sweating older deep ultraviolet (DUV) lithography kit for all it’s worth. In response to this, the US used its influence to pressure DUV equipment makers, most of which are based outside the US, to restrict sales to China. While the US can't dictate other nations' export rules directly, it can restrict the sale of certain foreign-made equipment produced using American technology or software. Despite these efforts, some older DUV equipment continued to flow into China. With this bill, Congress is now looking to restrict the sale and service of a broader range of DUV equipment, though it still carves out exceptions for "dry" DUV gear, an older implementation that doesn't involve immersing the wafer in a fluid. In addition to stiffer controls on chipmaking kit, the package includes several measures aimed at curbing chip smuggling and other forms of illegal diversion. Nvidia has already announced plans to expand its chip verification efforts following revelations of CEO Jensen Huang's affair with a suspected Chinese intelligence asset who was an executive at Megaspeed, a Singapore-based firm US p</description>
-<enclosure url="https://image.theregister.com/?imageId=5318216&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5318216&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>This free EFF tool blocks AI summaries from Google and Bing – how to try it</title>
@@ -1135,39 +1179,6 @@
 <description>You basically need to sign in or start over from scratch.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Copilot-app-for-Windows.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Copilot-app-for-Windows.jpg" medium="image"/>
-</item>
-<item>
-<title>Microsoft summons the ghost of Windows XP to close out 2026</title>
-<link>https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157</link>
-<guid isPermaLink="false">0373f4f8756f328e26d96a1cdcce26035d540e0b614bb780d47725e3a79467db</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 16:05:00 +0000</pubDate>
-<description>Microsoft closed out 2026 with a year-end message to Windows Insiders that paired a nostalgic Windows XP wallpaper with a reference to Microsoft's "commitment to Windows quality" that might get critics going, especially in light of the OS's ongoing update bugs. The throwback free wallpaper pack comes in the form of what the company calls "Windows Insider Horizon Theme," but it bears a distinct resemblance to the "Bliss" desktop background, which became the default for Windows XP. Charles "Chuck" O'Rear, who passed away earlier this month at the age of 84 , took the image. It showed a saturated blue sky with white clouds over rolling green hills near California's Napa Valley in 1996. Thirty years after the original photo, a Windows 11-ized version is available, with the green hills replaced by a green-hued bloom on a blue sky background. It's nice enough, and Windows boss Pavan Davuluri offered it as a thank you to Windows Insiders for their efforts over the past year. Davuluri wrote in March about a "commitment to Windows quality," and Windows customers would be forgiven for hoping for something a bit more than a big bitmap from the company to make up for the succession of emergency out-of-band updates the tech giant issued in 2026. Then again, a Windows XP throwback is a good deal cheaper than rehiring a team dedicated to testing the tech giant's output. Microsoft has not had the best of years as far as its "commitment to Windows quality" is concerned. Davuluri pointed to a moveable taskbar (a feature in earlier versions of Windows but removed in Windows 11 because Microsoft Knew Better), improved performance, and reliability. A cynic might point Davuluri to the company's own Release Health Dashboard and issues serious enough to require an emergency out-of-band update. Problems have ranged from the venerable Windows Task Manager reporting the wrong CPU speed to mandatory updates failing to install . In what might strike fear into the hearts of users impacted by Microsoft's approach to coding and validation these days, Davuluri wrote: "In 2027, we'll continue to stay focused on quality and fundamentals, on making Windows the most secure platform, and on building a well-crafted experience that's great for everyone." These are sentiments we applaud, and we're sure that whatever remains of team Microsoft will too. The workforce has, after all, suffered from job cuts ( "weighing heavily" on the CEO) despite the company reporting eye-popping revenues . In October 2026, it announced a voluntary exit offer that is open to approximately 60,000 employees. Davuluri's gratitude and some nice desktop wallpaper are intended to close out 2026 and pay tribute to the Windows Insiders who continue to provide the unpaid testing service on which Microsoft has come to depend. That "commitment to quality" will need to come through in 2027, since the company's customers are unlikely to be fobbed off with nostalgia-infused wallpaper while another out-of-band update nee</description>
-<enclosure url="https://image.theregister.com/?imageId=5318164&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5318164&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Memory-centric design helps AI data centers work smarter, not harder</title>
-<link>https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244</link>
-<guid isPermaLink="false">1bca5e97c37a975dbc2106915775f309324398b74798881170f01dfbf8de80f9</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
-<description>For more than a decade, AI infrastructure design has walked a familiar path: start with the GPU. That mindset made sense when model training was the dominant workload and computing bandwidth was the primary constraint. The highly competitive AI arms race favored companies with the fastest processors and largest GPU clusters for optimizing progressively sophisticated models. That center of gravity is shifting. AI model training may have laid the foundation for the underlying intelligence that now drives inference across generative, agentic and multimodal workloads. But along the way, the data center industry has begun awakening to the fact that compute is no longer the principal bottleneck. In a growing number of cases, GPUs are spending valuable clock cycles waiting for data. As this new reality dawns, AI infrastructure designers are coming to the understanding that the choice of memory and storage architecture is as important as processor selection in determining AI outcomes. That’s because system performance depends not only on which GPU is installed, but on how effectively data can be delivered to it. In an environment where inference now consumes substantially more compute resources than training, memory is taking its place alongside the processor as a co-equal AI enabler. Expanding the GPU-first tent Historically, compute has been the long pole of AI infrastructure design planning. Data center architects first selected GPUs, then surrounded them with networking, storage and power systems. That sensibility appointed compute as the primary driver of performance. However, as AI models grow larger and inference workloads become more complex, the amount of data that must be stored, retrieved and reused expands significantly. In this scenario, even the most powerful GPU engines sputter when starved of data. The industry refers to this chokepoint as the "memory wall." GPUs may process information at extraordinary speeds, but their productivity depends on a steady stream of data arriving exactly when needed. When that pipeline slows, throughput declines. Compute resources fall idle. Data centers consume power without generating proportional business value. In an inference-intensive application, simply adding GPUs addresses the wrong problem. More compute can even compromise data center efficiency by increasing power consumption and cooling requirements while leaving underlying data bottlenecks unresolved. Data center designers take note: GPU-first thinking is no longer the prime mover for the next generation of AI infrastructure. Start with the workload A more effective design philosophy begins with a different question. Instead of asking, "Which GPU should we buy?" architects should first ask, "What behavior will this workload exhibit?" Modern AI systems rely heavily on data retrieval and real-time context generation. A single user prompt often triggers scores of underlying operations. Agentic AI systems may execute multiple queries, consult dozens</description>
-<enclosure url="https://image.theregister.com/?imageId=5317248&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317248&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Why and how &lt;span class="italic m-italic"&gt;The Register&lt;/span&gt; created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age</title>
-<link>https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029</link>
-<guid isPermaLink="false">9d6bfc0bd705233c8ddc46a7608864f81b5db31869bcba2a040c3b01070273c7</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
-<description>Reviews have been a mainstay of tech publications forever, but we've only done them sporadically. We're aiming to change that in 2027, and you can expect to see a whole lot more hardware come across the Systems desk at El Reg . To test that hardware, we needed benchmarks. A lot of existing test suites offer little insight into performance beyond "bigger number better." The classic example is Cinebench . Sure, it can tell you which chip is faster, but unless you're running Cinema 4D, it's not that useful. In a bid to make our benchmarks more reflective of real-world uses in real-world enterprises, we've put together a suite of tests we're calling Rambler Bench. We expect that it will offer better insights not only into how hardware performs, but why it performs the way it does. You've already seen some of our work in action. Earlier this year, we published our first reviews based on our in-house CPU benchmark suite. Meanwhile, we've been hard at work developing better ways of measuring AI workstation performance, as well as a battery benchmark to see how the latest generation of notebooks hold up to manufacturer claims when you step away from the outlet. Last we checked, folks aren't spending thousands on a notebook just to stream offline video for 24 hours straight. So, as the year's end approaches, we thought it would be a good time to share some of the work we've been doing, why we're doing it the way we are, and what to expect in 2027. Rambler Bench CPU We'll kick things off with our CPU benchmark. When we published our first CPU benchmark earlier this year, we could have just licensed SPEC CPU, GeekBench, or downloaded a copy of the Phoronix Test Suite and called it a day. All are excellent tools for profiling CPU performance across a wide range of scenarios, but they're not the most intuitive. We could run either benchmark to completion and at the end we'd have a mountain of data, plenty of charts, and little if any idea what any of it meant. Instead, we focused on a small collection of production and synthetic benchmarks that reflect what workloads actually look like, or would help us understand why they run the way they do. Here’s the list: 7Zip — File system compression / decompression Compression and decompression are two of the most common and still intensive file operations today. This benchmark tests the CPU’s compression and decompression performance, measured in millions of instructions per second (MIPS) for single threaded, all-core, and multi-threaded scenarios. CPUs with higher clock speeds tend to do well in the single-threaded benchmark, while higher core-count CPUs can eke out an advantage in overall throughput. Blender — 3D modeling and rendering Blender is one of the most popular and widely used 3D modeling and rendering software suites today, which in our opinion makes it a far better benchmark than something like Cinebench. 3D rendering is commonly offloaded to GPUs, but due to VRAM limitations large, complex scenes are us</description>
-<enclosure url="https://image.theregister.com/?imageId=5318065&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5318065&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>Apple just patched a zero-day flaw tied to targeted attacks – update ASAP</title>
@@ -1300,16 +1311,5 @@
 <description>Here’s how to access them, and why they could spell trouble for Siri AI.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-18-at-11.41.57-AM.png" type="image/png"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-18-at-11.41.57-AM.png" medium="image"/>
-</item>
-<item>
-<title>Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027</title>
-<link>https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop</link>
-<guid isPermaLink="false">bc123b53d5bcd73a47350d6098c2cf7e64a2c30fe8e58d9ca028e29dc57def8a</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 16:33:50 +0000</pubDate>
-<description>You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2277613283.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2277613283.jpg" medium="image"/>
 </item>
 </channel></rss>

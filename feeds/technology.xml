@@ -4,6 +4,28 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Linux Mint and Deepin both turn 27 amid distro release flurry</title>
+<link>https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731</link>
+<guid isPermaLink="false">fa331eadb92591a7443d149bfbd1d7d36de6152845baac1fd7ab8a0b297fd2b7</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 03:55:00 +0000</pubDate>
+<description>It's not just the end of the working week, it's the end of the working year, and a lot of projects are pushing to prod before they knock off. First and probably set to be the most popular was Linux Mint 27. The new version débuted a week before Christmas , and the project has pages describing what's new in the release nicknamed "Adrien " and more detailed release notes which also include some caveats and gotchas. We looked at the beta at the start of the month and detailed what we thought were the most important changes. Sharing a version number, the Chinese Deepin 27 is also out, as is an updated installation guide . This restores the superficially Mac-like Fashion Mode desktop layout, now offers a Wayland desktop session via its own Treeland compositor, and includes a desktop AI Assistant. It can also take dictation in English. We last looked at Deepin 25 in January and if you're not worried about running a Chinese OS, this is one of the shiniest and most attractive desktops in the Linux world. It does recommend slightly newer, higher-spec hardware than many distros, though. There's also a new release of the Arch-based EndeavourOS, with its new Triton release . This is moving away from X11 in the direction of Wayland: this release includes the COSMIC desktop, replaces i3 with Sway, and drops MATE and LXDE. We last looked at EndeavourOS back in 2022 and found it considerably easier than Arch – and it also stays rather closer to its upstream than, for instance, Manjaro. Kali Linux 26.4 is also here, for the pentesters as well as wannabe elite hackers. Since we last looked at it a few years ago , it has switched from Xfce to GNOME. As we said then, we’re not qualified to check out its security-testing functionality. It supports even more platforms than before: the NetHunter edition supports various phones and even smartwatches. Zo rin OS 1 8.2 is also out, now including WINE 11 for better Windows app compatibility, and an 80 percent larger built-in database of over 430 Windows applications for which it can automatically suggest alternatives. This is especially helpful for newbie users who download Windows installers. It also now includes eight more Microsoft-compatible FOSS fonts. Last year, Zorin OS 17.3 switched its default browser to Brave, a move that we criticized at the time – although Zorin disables Brave’s more egregious features. Now, this version switches to the cut-down Brave Origin browser, which appeared in June and is a paid product on Windows and macOS. Existing Zorin users upgrading from 18.1 will keep what Zorin calls its streamlined version of Brave , but new installs get Origin instead. Several smaller projects have updated after long intervals. LinuxConsole 2026 is the first major release of this independent distro aimed at kids and recreational use since its 2019 release. Although it's built on the foundations of LinuxFromScratch , it supports upgrades from older releases as well as installing Flatpak and Debian packages. Its</description>
+<enclosure url="https://image.theregister.com/?imageId=5318758&amp;width=1280" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318758&amp;width=1280" medium="image"/>
+</item>
+<item>
+<title>FCC grants second approval for an orbital AI data center</title>
+<link>https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center</link>
+<guid isPermaLink="false">48218bd0cc442747b7f8fa25d996376606f3eee68db34b9f53f6b8ba99452045</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 03:39:33 +0000</pubDate>
+<description>The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.</description>
+<enclosure url="https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg" medium="image"/>
+</item>
+<item>
 <title>Are Googlebooks powerful enough to replace your daily laptop?</title>
 <link>https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop</link>
 <guid isPermaLink="false">d126647b22890edea85ca8aad064911fd19e80c015f664af82c7680967a4d650</guid>
@@ -642,17 +664,6 @@
 <media:content url="https://image.theregister.com/?imageId=5313444&amp;width=1280" medium="image"/>
 </item>
 <item>
-<title>How to block any website on Chrome</title>
-<link>https://www.engadget.com/2355973/how-to-block-websites-on-chrome</link>
-<guid isPermaLink="false">8c47526a56ff7dd231003651f723a2b8e6df85f72818b01276a11ee1e69e0f26</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 01:00:00 +0000</pubDate>
-<description>The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" medium="image"/>
-</item>
-<item>
 <title>Google cries thief as attacker steals code from two AI models</title>
 <link>https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581</link>
 <guid isPermaLink="false">4b47b9fd497a9b24af0cfbbbda593424e51fa180c1f1fd6257206934f59125fe</guid>
@@ -1146,17 +1157,6 @@
 <description>Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/c1b073ab-3a3a-490e-b11e-6347a0c4b6c9.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/c1b073ab-3a3a-490e-b11e-6347a0c4b6c9.jpg" medium="image"/>
-</item>
-<item>
-<title>SpaceX ticks full recovery off its Starship list</title>
-<link>https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272</link>
-<guid isPermaLink="false">56499dfb685660d684f37f2bd1db27e4cd16e5d982296e5a6e490f8d971f6f99</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 14:12:53 +0000</pubDate>
-<description>SpaceX has demonstrated that it can completely recover its Starship launch system, setting up the potential for full reusability of the monster rocket in the near future. The rocket launched on Monday, December 21. After successfully catching the Flight 16 Super Heavy Booster and wheeling it away, SpaceX repeated the feat by catching the Starship's second stage after approximately 22 hours in orbit. The achievement is the first time the company has managed to catch both parts of the launch system. On Flight 15, it caught the Starship second stage for the first time using the "chopsticks" on the launch tower, but was forced to send the Super Heavy Booster into the Gulf. It had demonstrated booster recovery in earlier tests, but the entire system was recovered on Flight 16 - an undoubted milestone for the company. For full reusability, the company will need to relaunch both parts of the system, but recovering both vehicles is still a feat of engineering prowess. According to the company's boss, Elon Musk, "Both ship and booster are in good shape and will be reflown." Other orbital launch systems have been partially reusable at best. NASA's Space Shuttle, for example, was mostly reusable but discarded its external propellant tank and required considerable time between missions for refurbishment. Blue Origin's New Shepard is fully reusable, but only suborbital. There were a few relatively minor issues during the mission, in which 24 Starlink V3 satellites were deployed. One of the Raptor engines on the Super Heavy Booster appeared to fail during the return to the launch site, and it looked like heat shield tiles were lost during the launch. Neither prevented the successful recovery of the entire orbital launch system, but will give engineers something to think about before the next mission. Also requiring thought are a demonstration of propellant transfer between two vehicles, essential for NASA's Artemis plans, and a docking test for the Artemis III mission. Both are scheduled for 2027. NASA Administrator Jared Isaacman, doubtless heaving a sigh of relief at the milestone, gave SpaceX his congratulations and wrote , "An extraordinary threshold crossed in space exploration. What a way to end the year." ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5318276&amp;width=1280" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5318276&amp;width=1280" medium="image"/>
 </item>
 <item>
 <title>I tried Google Home’s big December update – now Gemini gets to the point</title>

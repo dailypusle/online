@@ -4,6 +4,61 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Plaud says a hacker may have accessed your private recordings and conversations</title>
+<link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+<guid isPermaLink="false">866a936d2cbc04786895d1e0037e935ccfb5c3f4248500764529aadb20b12f90</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 21:08:31 +0000</pubDate>
+<description>Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach , one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales . It sells AI pins and credit-card-shaped recording devices , as well as a new set of AI recording earbuds , and says it has over 3 million users worldwide. On December 15th, the company says it detected a "cybersecurity incident … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Exotic quantum vortexes can be modeled with soap bubbles</title>
+<link>https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles</link>
+<guid isPermaLink="false">833c886cffe13f7874f3f27a51f4b0277fabaafd7acd7d96c986a9c0d27dcb1a</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 19:01:50 +0000</pubDate>
+<description>In quantum fluids, huge numbers of particles share a single quantum state and behave as one, which allows them to flow without any friction. Most of these fluids exist only at temperatures close to absolute zero, and the waves that form in them usually span mere micrometers. In a new Science Advances study from Beijing, Tsinghua University researchers Yu Zhao and Haitao Xu recreated similar waves in something a bit more mundane: a film of water and dish soap running between two nylon wires. It turned out the ripples in the soap have the same distinctive shape observed in quantum fluids because, for small waves, both obey nearly the same math. The study authors suggest a relatively inexpensive tabletop experiment could tell physicists what to look for in systems that are much harder to study. A quantum wake The pattern an object leaves as it moves through a fluid depends on how fast waves of different lengths travel in that fluid. In air, all sound waves move at the same speed. When a jet flies faster than that, the waves pile up behind it into a neat cone, which we experience as a sonic boom. In deep water, long waves travel faster than short ones, and that gives boats their feathery, V-shaped wakes. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251.jpg" medium="image"/>
+</item>
+<item>
+<title>Bacterial debris can reset cells' internal clocks</title>
+<link>https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks</link>
+<guid isPermaLink="false">8c602ccee16405240e9e4e036febf7aa086493cf0f2550c733c41d68b1a7d280</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 17:01:02 +0000</pubDate>
+<description>In nearly every cell in the human body, a handful of proteins rise and fall in a cycle that takes about 24 hours and acts as an internal clock. These cellular clocks stay matched to the outside world by taking cues from things like light, temperature, and mealtimes. Now, a team led by biologists Priya Crosby and Jacqueline Kimmey at the University of Edinburgh and the University of California, Santa Cruz, found bacteria can also set those cellular clocks. In lab dishes, exposure to bacteria shifted the clocks of mouse cells by as much as 12 hours, even when the bacteria were dead. Human cells, plants, and algae also responded, though less dramatically. The team suggests that microbes, which live inside us and nearly everywhere around us, may be another timekeeping signal that has gone largely unrecognized. A cellular clock The body’s master clock sits in the brain, where it receives information about light from the eyes. It coordinates countless smaller clocks in the liver, lungs, skin, and other tissues. All of these clocks run on a feedback loop. One pair of proteins switches on the genes for two others, called PER and CRY. As PER and CRY build up, they shut down the pair that started the process, which stops their own production. As these proteins gradually break down, the block lifts, and the cycle starts over, roughly once a day. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+<guid isPermaLink="false">84992e71ae9fb1443ab546729297dc653b2d94e607aebc76d54cb3f338c72210</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 16:56:47 +0000</pubDate>
+<description>Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday , Anthropic wrote that "Sift doesn't need all this data, and we shouldn't have sent it," as reported earlier by Axios and Business Insider . Sift's website says it collects information about how users interact with a platform. The admission comes just days after Anthropic removed a "Umber Finch" module from the Claude desktop app that gathered information about users' devices in the background. As reported by Axios , Anthropic recently removed a tool called "Glistening … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach</title>
+<link>https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident</link>
+<guid isPermaLink="false">3c2e048a89177d104bce958f3d706d92d405a5f4fe74084452327e28c05a23b9</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 16:50:29 +0000</pubDate>
+<description>The breach was discovered on December 15.</description>
+<enclosure url="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" medium="image"/>
+</item>
+<item>
 <title>Meet the NSA's top secret hidden figures: the Queens of Code</title>
 <link>https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code</link>
 <guid isPermaLink="false">38cf3dadcbeb78202845a486d8fc5ac71c00c05b1873716e87a95784724bc241</guid>
@@ -389,17 +444,6 @@
 <media:content url="https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg" medium="image"/>
 </item>
 <item>
-<title>The EPA won’t pull the plug on its online archive just yet</title>
-<link>https://www.theverge.com/policy/1063798/epa-web-archive-delay</link>
-<guid isPermaLink="false">e681fa02979704aeb607b7484413ebc1f347b37d9bf83d10e0ddc828f47ab0e5</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 22:59:07 +0000</pubDate>
-<description>The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive , which scientists and advocates rely on to track down the EPA's history of research and policies going back to the 1990s. As the Trump administration has worked to roll back environmental protections , it has also attempted to take down information from federal websites about climate change and public health disparities stemming from ind … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>How to use your Android phone one-handed: 6 settings that make it easier</title>
 <link>https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility</link>
 <guid isPermaLink="false">135748ad495a5876d2213ffc8681548b457378ccc91273f9cfedd7dd7b5fda1d</guid>
@@ -488,17 +532,6 @@
 <media:content url="https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg" medium="image"/>
 </item>
 <item>
-<title>Trump signs ban on prediction market gambling involving war and death</title>
-<link>https://www.theverge.com/news/1063637/death-bets-prediction-market-law</link>
-<guid isPermaLink="false">222bf6488e27452ecea41acee8fdf330d5eed2dbcaa6d8d2e55ceb59a20bdf85</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 18:25:25 +0000</pubDate>
-<description>On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the Death Bets Act (S.4035) codifies these specific restrictions and adds new language that widens the restriction to cover any contract that "at the time of listing, is reasonably expected to resolve principally based on a death of an individual." The move comes just weeks after a soldie … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?</title>
 <link>https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison</link>
 <guid isPermaLink="false">44ed1722ab4cad3f2a800940c34513717b498cf8a30af448ab458a261dd4c1a4</guid>
@@ -563,17 +596,6 @@
 <description>SpaceX has filed an application to create a Lunarlink constellation of satellites around the Moon, and has requested a waiver from the US Federal Communications Commission. According to SpaceX, "Lunarlink will provide connectivity in cislunar space, on the lunar surface, and back to Earth." Things are set to get rather busy on the lunar surface and around the Moon in the coming years, and connectivity will be a priority. SpaceX is jabbing a stick in the regolith with its waiver request, and the scale of Lunarlink is an order of magnitude larger than planned relays such as Altus from Intuitive Machines. The system will consist of 605 spacecraft, of which 288 will form a lunar constellation at an altitude between 300 and 1,800 km (up to 10 will go below 300 km for high-resolution imaging). The rest will be made up mainly of relay satellites and 48 cislunar cyclers in a 9-day elliptical Earth -Moon orbit. Never one for modesty, SpaceX posted , "Humanity is ready to establish a permanent presence on the Moon, and we're developing Lunarlink to connect with future explorers and self-growing cities," and included an image of a 2001-style obelisk with a Starlink dish attached. The company's boss, Elon Musk, added , "Important to have Internet &amp; GPS for the Moon civilization!" Longer, more complex lunar missions will require some form of relay network to maintain communication when there is no direct line of sight to Earth. Intuitive Machines plans to launch a network of satellites developed under the company's Near Space Network Services contract with NASA. The first, Altus-1, is due for launch next year along with the company's next attempt at a lunar lander – IM-3. SpaceX did not provide any timelines for its network, although it noted in its filing that the spacecraft would have a mass of 2,500 kg and a design life of five years. Starship would launch the satellites, which would be initially deployed in low Earth orbit below 300 km. The company also stated it would "work closely with NASA to determine the optimal parameters of Lunarlink to best serve while aligning with other planned lunar missions." One challenge will be avoiding lunar clutter. SpaceX plans either to send expiring spacecraft on a targeted collision course with the Moon or to leave spent satellites in a graveyard orbit. There's also the option of atmospheric reentry for the cislunar cyclers. Once they get launched, of course. It is, after all, only a few days since SpaceX managed to bring a complete Starship system back to Earth for the first time, and many developmental steps remain before the company can start firing Lunarlink satellites from the behemoth. Still, the ambition is clear. SpaceX called on the FCC to move swiftly to authorize the system "to ensure a mature, time-tested communications link is in place well in advance of a large-scale human presence on the Moon." ®</description>
 <enclosure url="https://image.theregister.com/?imageId=234630&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=234630&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Snapchat will add a 90-minute time limit for teens as part of child safety settlement</title>
-<link>https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement</link>
-<guid isPermaLink="false">ba7e50009db05936b3591e4be6a1db62e6efe1912a707b902b7fa08be9fe0fae</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 15:23:46 +0000</pubDate>
-<description>Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday , Snapchat says it will pay $350 million to the 39 states and territories that are participating in the nationwide lawsuit, but notes that it could reach $500 million if more states join the agreement. The lawsuit accuses Snapchat and other social media platforms, including Meta's Facebook and Instagram, Google's YouTube, and TikTok, of making their platforms "addictive" to kids by design. Meta ag … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/webp"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Got a new Oura Ring? 7 exceptional features I’d start using – from day one</title>
@@ -673,17 +695,6 @@
 <description>Where there was once code, now there is AI – and AI code, not all of it good. It's true in open source software as much as the proprietary stuff. According to a Linux Foundation survey in October, the time-saving upside to AI-assisted coding is winning back hours of work, but it also offers maintainers piles more substandard code. Open source communities are battling to respond. Among them is the MariaDB Foundation, the nonprofit custodian of the database system forked from MySQL in 2009. Speaking to The Register this month, CEO Anna Widenius said the advent of AI has boosted developer involvement. "We have never seen as many external contributions – from outside the Foundation or the PLC – as we have in the past year," says Widenius. "It is the combination of AI – because people write code more – but also our work with the community and hackathons that we are running and generally having more activity around engaging more contributions into the service." The new governance policy sets out a number of common-sense but important principles: stand behind your code, check its provenance, and so on. The Foundation is also working to make its contribution review process more transparent. "There was our collaboration track with the commercial companies, where they basically provide a certain amount of engineering resources to do in-depth reviews of everything that is being submitted to us," says Widenius. "On the coordination side, we have a team that does first-level review and reviews according to their subject matter expertise. Whenever something more complicated comes in, we reach out to subject matter experts, mainly on the contributor side, and we share with our contributors basically expectations on how fast they can get a review, so people don't lose motivation. We have been running a lot of tools and surveys that show that this actually has an effect and motivates people to contribute more," Widenius says. The foundation has come a long way in the three years since "dark clouds" lifted. MariaDB plc faced severe financial distress and stock delisting threats after going public via SPAC, creating uncertainty across the ecosystem. Then-CEO Kaj Arnö's comments concerned the Foundation's relationship with MariaDB plc, the commercial company built around the open source database. The plc launched its ill-fated SPAC-enabled IPO in late 2022, after which followed layoffs and "going concern" warnings, a sub-dollar share price warning, and a new management team. In October 2023, it ditched flagship products it had launched earlier in the year. Later that month, the plc also announced a new finance package to stabilize the company. K1 Investment Management subsequently took it private in September 2024. After all that, "sanity returned to MariaDB plc," Arnö told The Register at the time, and with it a better relationship with the Foundation. Earlier this year, the project got a vote of confidence from Adobe, which named MariaDB as the default and recomme</description>
 <enclosure url="https://image.theregister.com/?imageId=5317053&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317053&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Trump's paid access to Truth Social posts could be unconstitutional, judge says</title>
-<link>https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution</link>
-<guid isPermaLink="false">ee469e95dbb9737b80b7f386506004540c424a272783bff4e93de196e503110d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 10:49:52 +0000</pubDate>
-<description>Trump may not be able to sell early access to his Truth Social posts for much longer.</description>
-<enclosure url="https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg" medium="image"/>
 </item>
 <item>
 <title>Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee</title>
@@ -926,28 +937,6 @@
 <description>Launched in July 2026, ARTEX has only recently come onto the radar. As of December 2026, the offensive framework and cousins like CAIRN, CyberStrikeAI, HexStrike AI, and PentAGI have struck fear into the hearts of defenders everywhere with their ability to find and exploit vulns with minimal human involvement. This month alone, we saw digital intruders use ARTEX and other tools to run lightning-fast, automated attack chains against thousands of internet-facing Microsoft IIS servers , planting web shells on more than 80 US government servers, stealing credentials and other secrets from enterprises, and deploying ransomware and other malware across the globe. “We're in a period of SI-enabled attacks right now, with minimal human involvement, and ARTEX certainly being the most popular,” Michael Machtinger, deputy assistant director in the FBI's Cyber Division, told The Register . The FBI and the rest of the US federal government have been directed by President Trump to call the tech “super intelligence” and “SI” instead of artificial intelligence and AI. “We had been in a transition space where, a couple years ago, we saw malicious cyber actors, be they nation-state or criminal actors, using SI in the way that the rest of the population uses it: to help them write things, to help research things,” Machtinger said. Then, in September 2025, law enforcement and the rest of the world got a “preview of what was to come,” he added. This is when Anthropic detected a Chinese state-sponsored cyber-espionage campaign targeting about 30 high-profile companies and government organizations. The cyberspies used its Claude Code AI tool to automate 80 to 90 percent of tactical operations in the attacks, a handful of which succeeded. Since then, attackers’ use of AI to automate every step in their digital break-ins has moved into hyperdrive. By the end of 2026, “we’re at the end of that transition period,” Machtinger told us. “It’s certainly been a shift in tactics that we've had to wrap our arms around, the same way that the rest of the industry has.” This means additional challenges for both security teams defending their organizations from and responding to ARTEX-enabled attacks, and law enforcement hunting the criminals who are operating the AI tools. “For defenders: it's a matter of speed and the broadness of the attacks. Sometimes these attacks can seem like multiple attacks at the same time, when it's actually that the framework orchestration agents are taking different pathways to try to get into the systems,” Machtinger said. “From a law enforcement perspective, attribution is a challenge because these attacks are launched from residential proxies or other infrastructure that's difficult for us to trace back to the specific actor who's conducting it.” This should not come as a surprise to anyone, according to Vasu Jakkal, the chief strategy and business officer at Armadin, which is Kevin Mandia’s security startup that uses swarms of autonomous AI agents to</description>
 <enclosure url="https://image.theregister.com/?imageId=5318372&amp;width=1280" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318372&amp;width=1280" medium="image"/>
-</item>
-<item>
-<title>Pigeons in mo-cap gear show how attention spreads predator alerts</title>
-<link>https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts</link>
-<guid isPermaLink="false">2e125ccb62e6ad8665c9ba122500ed69dbb464fc5901423aae7379af0732a169</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 14:00:34 +0000</pubDate>
-<description>A flock of pigeons pecks at grain scattered on the floor of a large room. The scene would look downright bucolic if each bird weren't wearing a cluster of reflective markers on its head and back, as if it were about to play a small, feathery version of Gollum in The Lord of the Rings . At some point, the shadow of an approaching raptor looms on a monitor in one corner, and immediately afterward a plastic model raptor crosses the room, pulled by a motorized pulley. The birds scatter. The birds aren't movie actors, though—they're subjects in an experiment. Pigeons, like many other species, can pay attention to what others of their kind are watching, a form of collective intelligence that can help them get out of dangerous situations. A new study in PLOS Biology provides what may be the first quantitative, high-resolution evidence that pigeons use this behavior to figure out where a predator is. To get there, the researchers went back to data from experiments published a couple of years ago and analyzed them with a statistical method that tracks how information spreads through social networks. Look before you leap Escaping is costly. Every false alarm interrupts activities crucial for survival, such as feeding or courtship, and burns energy. One way to cut these false alarms is by following others' gazes to check whether a threat is real, allowing an animal to make better use of its resources. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834.jpg" medium="image"/>
-</item>
-<item>
-<title>2026 was the year that AI changed security forever</title>
-<link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever</link>
-<guid isPermaLink="false">ef8ec742d78d6dd3ff2b0021af89d06b0b1219cf70540c6333fef3ea08150b84</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 13:00:38 +0000</pubDate>
-<description>The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack. Muse: The poster child for AI insecurity Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent . Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration.jpg" medium="image"/>
 </item>
 <item>
 <title>Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud</title>
